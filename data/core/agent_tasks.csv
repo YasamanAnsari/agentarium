@@ -4,9 +4,8 @@ ag_00136a4dbf,handle_customer_support,https://aws.amazon.com/marketplace/pp/prod
 ag_0029efd8dd,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-esvw7kgyusbqa,"the system analyzes network telemetry, forecasts demand, and executes closed-loop actions"
 ag_0030ee847c,research_topic,https://aws.amazon.com/marketplace/pp/prodview-ysfnohl72bbgk,"Falconer's agent searches across your documents, code, and connected tools to answer your teams questions, citing each answer to the correct source."
 ag_0030ee847c,write_document,https://aws.amazon.com/marketplace/pp/prodview-ysfnohl72bbgk,"Prompt it to write new docs, draft runbooks and specs, file Linear issues, start working on meeting action items, and reorganize your knowledge structure into a clean hierarchy."
-ag_003c03ad44,review_code,https://github.com/cookieY/Yearning,the AI Review Agent inspects only **1 representative anonymized SQL per group**
-ag_0099b28aaf,analyze_data,https://github.com/AgriciDaniel/claude-seo,"Give it any website and it runs a full SEO audit in 10 to 15 minutes, then hands you a clear action plan, sorted by what matters most."
-ag_0099b28aaf,write_code,https://github.com/AgriciDaniel/claude-seo,"Finds, validates and writes Schema.org markup for rich results."
+ag_003c03ad44,review_code,https://github.com/cookieY/Yearning,AI Review Agent inspects only **1 representative anonymized SQL per group**
+ag_0099b28aaf,write_document,https://github.com/AgriciDaniel/claude-seo,"Give it any website and it runs a full SEO audit in 10 to 15 minutes, then hands you a clear action plan, sorted by what matters most."
 ag_00e9cffc77,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-7awkuzvbnij7q,ThreatHunter AI watches your CloudTrail activity.
 ag_00e9cffc77,review_code,https://aws.amazon.com/marketplace/pp/prodview-7awkuzvbnij7q,"Code analysis detects security antipatterns, injection flaws, authentication weaknesses and OWASP Top 10 issues in source across 12 languages"
 ag_00e9cffc77,write_code,https://aws.amazon.com/marketplace/pp/prodview-7awkuzvbnij7q,"Each proposed code change or version upgrade is validated before it is offered, and every action is auditable."
@@ -31,6 +30,7 @@ ag_021c8c226a,browse_web,https://github.com/Ne0nd0g/merlin,Configure a [listener
 ag_021c8c226a,operate_computer,https://github.com/Ne0nd0g/merlin,Start Merlin
 ag_021c8c226a,write_code,https://github.com/Ne0nd0g/merlin,Merlin is a cross-platform post-exploitation HTTP/2 Command & Control  server and agent written in golang.
 ag_021c8c226a,write_document,https://github.com/Ne0nd0g/merlin,View the [Blog Posts](https://merlin-c2.readthedocs.io/en/latest/misc/blogs.html) page for additional information
+ag_0232dcbe9c,review_code,https://github.com/Tencent/LoopForge,"Planning, implementation, review and testing each get their own prompt, executor, model, rules, Skills and MCP tools."
 ag_0232dcbe9c,write_code,https://github.com/Tencent/LoopForge,"Describe what you need to **Main Bot** in chat: it opens a Docker sandbox, checks out your repositories, delegates to project roles, and opens the PR."
 ag_023a6df955,write_code,https://github.com/FerroxLabs/wayland,"Cowork operates directly on your files with the built-in tools (Read, Write, Edit, Bash, Grep, Glob), processes real documents, and plans multi-step work."
 ag_023a6df955,write_document,https://github.com/FerroxLabs/wayland,"You cowork with the system to get whole jobs done: write the book, run the multi-week project, take an idea all the way to shipped."
@@ -101,6 +101,7 @@ ag_072757dc60,write_document,https://github.com/OpenCoworkAI/open-cowork,"genera
 ag_07294371e5,research_topic,https://aws.amazon.com/marketplace/pp/prodview-j7fiuonkehcdy,Streamline multi-step research processes—from hypothesis generation to execution—using AI agents that operate autonomously to accelerate discovery.
 ag_073e725e99,operate_computer,https://github.com/showlab/computer_use_ootb,"is an out-of-the-box (OOTB) solution for Desktop GUI Agent, including API-based (**Claude 3.5 Computer Use**)"
 ag_078043ff94,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-7fu5fq5vwef46,automates the analysis of suspicious financial transactions using a pipeline of 9 specialized AI agents
+ag_07bd37a674,research_topic,https://github.com/Anil-matcha/suparagent,Connect MuAPI under Settings → Integrations to give chosen agents data research tools:
 ag_07bd71a1a1,analyze_data,https://github.com/liangdabiao/easy_investment_Agent_crewai,基于AKShare和CrewAI的A股智能分析平台，通过多Agent协作提供专业的A股投资分析。
 ag_07ea8f7eb3,research_topic,https://aws.amazon.com/marketplace/pp/prodview-l23inp44vpbum,"research accounts using web, market and news sources"
 ag_0804fbc8dc,handle_customer_support,https://aws.amazon.com/marketplace/pp/prodview-bngyz4mrceoua,This solution with Salesforce autonomously resolves issues that may arise during the task without the need to call the support desk by
@@ -118,8 +119,7 @@ ag_093e8f2763,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-pmhbv3
 ag_0942da9d2a,review_code,https://github.com/21st-dev/1code,"Auto-review PRs, fix CI failures, and complete tasks - all configurable."
 ag_0942da9d2a,write_code,https://github.com/21st-dev/1code,"Point at a repo, give it a task - the agent runs in a sandbox and delivers a PR."
 ag_0953012997,write_code,https://github.com/nearai/ironclaw,"Describe what you need, and IronClaw builds it as a WASM tool"
-ag_0961684724,analyze_data,https://github.com/beenuar/AiSOC,"investigates each one with an AI agent whose
-every prompt and tool call is recorded, and proposes an action."
+ag_0961684724,analyze_data,https://github.com/beenuar/AiSOC,"It ingests your security telemetry, detects and correlates threats, investigates them with AI agents whose reasoning is fully auditable, and proposes responses a human approves."
 ag_09b27820fe,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-7hq5trt2tgjrm,"It automatically detects, validates, and refines entities across languages, domains, and content types."
 ag_0a363d0548,write_document,https://github.com/liliu-z/stashbase,"Ask your agent to draft a post, plan, or client update from"
 ag_0a4530f16b,write_code,https://github.com/math-ai-org/mathcode,Work on code and Lean proofs in your own workspace.
@@ -151,14 +151,13 @@ ag_0c46808163,write_document,https://aws.amazon.com/marketplace/pp/prodview-pypg
 ag_0c4ee3e88d,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-xbjuzk3gp2mmc,"Autonomous micro-agents handle interpretation, SQL generation, KPI computation, anomaly detection, and forecasting, coordinated by an EKS Orchestrator Agent."
 ag_0c5a3ad5e0,analyze_data,https://github.com/ygwyg/MAHORAGA,"uses AI (OpenAI, Anthropic, Google, xAI, DeepSeek via AI SDK) to analyze signals"
 ag_0c65b435ad,write_code,https://github.com/jayminwest/overstory,"Overstory turns a single coding session into a multi-agent team by spawning worker agents in isolated git worktrees, coordinating them through a custom SQLite mail system, and merging their work back with tiered conflict resolution."
-ag_0c67d798e0,write_code,https://github.com/kachofugetsu09/akashic-agent,它会按内置 Skill [`develop-akashic-plugin`](./skills/develop-akashic-plugin/SKILL.md) 写插件源码并热加载
+ag_0c67d798e0,operate_computer,https://github.com/kachofugetsu09/akashic-agent,它在一块独立的后台虚拟屏上操作，不占用你正在看的屏幕
+ag_0c67d798e0,write_code,https://github.com/kachofugetsu09/akashic-agent,写插件源码并热加载
 ag_0c6d405b84,browse_web,https://github.com/Open-Curiosity/gini-agent,the agent hands you a live view of its own browser to sign in or complete the step
 ag_0ca7d59147,review_code,https://github.com/larlarua/AutoCVE,它可直接分析项目源码，并结合 ReAct Loop、专项工具调用、Nudge 纠偏及 `FinalizeFinding` 结构化终止机制，最终产出符合 CVE 申报条件的高价值漏洞。
 ag_0ca7d59147,write_document,https://github.com/larlarua/AutoCVE,实现从项目筛选、仓库导入、审计任务创建、Agent 漏洞挖掘到 CVE 申报报告生成的全流程自动化。
-ag_0ce2b46481,review_code,https://github.com/kenn-io/roborev,"roborev runs in the background, reviews every commit as agents write code,
-and surfaces issues in seconds -- before they compound."
-ag_0ce2b46481,write_code,https://github.com/kenn-io/roborev,"`roborev fix` shows the review findings to an agent, which applies
-changes and commits."
+ag_0ce2b46481,review_code,https://github.com/kenn-io/roborev,Every commit triggers a background review
+ag_0ce2b46481,write_code,https://github.com/kenn-io/roborev,"Fix, re-review, repeat until passing"
 ag_0d05653079,handle_customer_support,https://aws.amazon.com/marketplace/pp/prodview-ry7uic2wtbkbe,"AI-powered contact center platform that replaces traditional IVR with natural voice interactions across seven languages, using Amazon Bedrock and Nova Sonic to resolve customer inquiries automatically"
 ag_0d3b4b028f,review_code,https://github.com/qiz029/dscode,"After a code change passes its relevant checks, the agent sends the Git diff—or, outside a repository, the changes since a snapshot taken when the task began—to a separate read-only model and fixes concrete findings before ending the turn."
 ag_0d3b4b028f,write_code,https://github.com/qiz029/dscode,"DSCODE is a terminal coding agent for macOS and Linux, built on [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)."
@@ -186,7 +185,6 @@ ag_0f1e37e78c,write_code,https://aws.amazon.com/marketplace/pp/prodview-oxehmpmp
 ag_0f3ad27626,write_code,https://github.com/codefuse-ai/codefuse-chatbot,项目文件级的代码编写与生成
 ag_0f3f0c3f26,write_code,https://github.com/Tracer-Cloud/opensre,"OpenSRE is a CLI agent that reads the failed run, traces the cause and pushes a fix for you to review."
 ag_0f558b948e,write_document,https://github.com/IamRamgarhia/All-In-One-Free-SEO-Tool,generate every client's report in one run
-ag_0f5f955519,write_document,https://github.com/sdi2200262/agentic-project-management,"it writes a **Spec** for what to build and a **Plan** for how to build it, each for your review."
 ag_0f626817a9,research_topic,https://aws.amazon.com/marketplace/pp/prodview-6ap5oz47p5sjc,one researches keywords and publishes articles to your site
 ag_0f626817a9,write_document,https://aws.amazon.com/marketplace/pp/prodview-6ap5oz47p5sjc,"Reads your competitors and your Search Console, works out what is worth writing, writes it, and publishes it to your site."
 ag_0f893b90e3,write_code,https://github.com/cloudflare/cloudflare-os,"you can ask agents to build ""gadgets"" (small personal apps)"
@@ -232,7 +230,7 @@ ag_134e0c8cb9,review_code,https://aws.amazon.com/marketplace/pp/prodview-vciocwm
 ag_134e0c8cb9,write_code,https://aws.amazon.com/marketplace/pp/prodview-vciocwmcwyzzc,"AISLE AI agents automatically triage findings, eliminate false positives, generate secure fixes, run tests, and submit pull requests"
 ag_13758ff0ca,write_code,https://github.com/z80dev/lemon,"Reads, edits, patches, greps (including <code>ast_grep</code>), runs shells, searches the web, and checks diagnostics."
 ag_137f55f8fc,handle_customer_support,https://aws.amazon.com/marketplace/pp/prodview-63vbxf6k5utye,"Let your human representatives shine where only they can make the difference, and AI handle all the rest."
-ag_138d65cde7,browse_web,https://github.com/ComputerUseAgent/AutoCua,Your own Chrome through the AutoCua extension; headless runs on a debugging port
+ag_138d65cde7,browse_web,https://github.com/ComputerUseAgent/AutoCua,6.1 seconds for a flight search. Agent mode: browser.
 ag_138d65cde7,operate_computer,https://github.com/ComputerUseAgent/AutoCua,"It sees the screen, clicks, types, browses and writes the code too."
 ag_138d65cde7,write_code,https://github.com/ComputerUseAgent/AutoCua,"A coding agent, straight into a real terminal"
 ag_13c1b443e2,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-adu2pyqgqtmue,"data ingestion across mixed formats, mapping client accounts, applying correct tax logic, performing GST reconciliation, and highlighting exceptions for review"
@@ -251,7 +249,7 @@ ag_14e8fb3dba,research_topic,https://github.com/LazyAGI/LazyMind,Search sources 
 ag_14e8fb3dba,write_document,https://github.com/LazyAGI/LazyMind,Organize sources → outline → draft sections → revise → final review
 ag_150203bc94,research_topic,https://aws.amazon.com/marketplace/pp/prodview-2dgcuyuvjtszu,Each study is powered by multiple AI agents that plan research explore social signals simulate interviews and synthesize insights together.
 ag_152548e9bc,write_document,https://aws.amazon.com/marketplace/pp/prodview-wxsxligr7wgfu,"When gaps are identified, the agent generates detailed reports with actionable recommendations organized by implementation timeline."
-ag_15573bb4dc,write_document,https://github.com/flizzywine/dsh-tavern,前台模型只管写正文，变量结算等任务性工作交给后台模型
+ag_15573bb4dc,write_document,https://github.com/flizzywine/dsh-tavern,前台专心写正文
 ag_1587ebe4a3,write_code,https://github.com/Yeachan-Heo/oh-my-claudecode,"/autopilot ""build a REST API for managing tasks"""
 ag_1590361431,write_code,https://github.com/MoonshotAI/kimi-code,"Kimi Code CLI is an AI coding agent that runs in your terminal — it can read and edit code, run shell commands, search files, fetch web pages, and choose the next step based on the feedback it receives."
 ag_1597521031,browse_web,https://github.com/Mangi-11/Eta,提供网页搜索与可随时接管的内置浏览器
@@ -263,7 +261,7 @@ ag_15a7cadc0f,write_code,https://github.com/K-Dense-AI/agentic-data-scientist,Qu
 ag_15bb35ac95,analyze_data,https://github.com/pgalko/BambooAI,"Given a dataset and a question, the Analyst explores the data, writes and executes code, examines results and develops its analysis iteratively."
 ag_15bb35ac95,write_code,https://github.com/pgalko/BambooAI,"It can explore datasets, write and execute code, examine results, consult documents and external sources, and decide what to investigate next."
 ag_15d50fb147,browse_web,https://github.com/pamelafox/personal-linkedin-agent,The agent uses [Pydantic AI](https://ai.pydantic.dev/) for LLM-based decisions and [Playwright](https://playwright.dev/python/) for browser automation.
-ag_15e7621893,analyze_data,https://github.com/datagallery-ai/dataagent,"runs complex multi-table, multi-step analysis inside read-only boundaries"
+ag_15e7621893,analyze_data,https://github.com/datagallery-ai/dataagent,The agent uses the available tools to analyze inputs and saves generated files in the session's output directory.
 ag_15f7425b54,analyze_data,https://github.com/icey1287/SuperMew,以自然语言描述指标、维度、筛选条件和时间范围，仅查询 allowlist 内的
 ag_15f7425b54,research_topic,https://github.com/icey1287/SuperMew,调查公开问题、时间范围或来源偏好
 ag_16444e1b7f,write_document,https://github.com/kentjuno/ainovel-cli,Công cụ dòng lệnh (CLI) sáng tác tiểu thuyết dài kỳ tự động bằng AI với kiến trúc Đa Agent (Multi-Agent)
@@ -273,8 +271,7 @@ ag_166abd976e,write_code,https://github.com/TitanShieldRavine/ai--manus2.0,"It c
 ag_16bb0cf910,research_topic,https://github.com/Memento-Teams/Memento-Skills,"try desktop chat, web research, multi-step task execution, skill calls, and reflection-based replanning"
 ag_16eeccdaab,write_code,https://github.com/Fugtemypt123/VIGA,"Writes and executes scene programs using tools for planning, code execution, asset retrieval, and scene queries."
 ag_16fb099b69,review_code,https://github.com/Agent-Field/CodeAF,"Build a change, review a pull request, or audit local code."
-ag_16fb099b69,write_code,https://github.com/Agent-Field/CodeAF,"CodeAF is a coding harness built for open models, to get the most out of every
-dollar."
+ag_16fb099b69,write_code,https://github.com/Agent-Field/CodeAF,"Build a change, review a pull request, or audit local code."
 ag_1788d27c64,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-nzgjz77ho5b3o,"CPU, memory, 5xx storms traced to root cause."
 ag_1788d27c64,write_document,https://aws.amazon.com/marketplace/pp/prodview-nzgjz77ho5b3o,Printable SHIP report on every run.
 ag_179b84de32,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-n6q5bpfyubw7i,"delivering trusted, evidentiary-grade insights through dynamic, conversational data exploration"
@@ -298,7 +295,6 @@ ag_18b02670bf,write_code,https://aws.amazon.com/marketplace/pp/prodview-mzsvbgyb
 ag_18ec370736,browse_web,https://github.com/iOfficeAI/AionUi,"reading files, writing code, browsing the web, and automating tasks"
 ag_18ec370736,write_code,https://github.com/iOfficeAI/AionUi,"reading files, writing code, browsing the web, and automating tasks"
 ag_18ec370736,write_document,https://github.com/iOfficeAI/AionUi,Paper/thesis writing and production-ready document editing via the `docx` skill
-ag_18fd5db254,write_document,https://github.com/arcsin1/oh-my-ppt,"Describe what you need — a presentation, lesson, or story — and let the AI build clean, beautiful HTML slides for you."
 ag_19102dbbe4,handle_customer_support,https://aws.amazon.com/marketplace/pp/prodview-izmy4apzfdx4u,"Whether you are looking to automate appointment scheduling, handle customer inquiries, conduct surveys, or manage high-volume outbound campaigns"
 ag_191e8fa5f2,write_document,https://aws.amazon.com/marketplace/pp/prodview-x7z2mj32yt56a,Search OS generates and optimizes content aligned with what your audience is searching for and how AI systems interpret those queries.
 ag_192f1ff2a9,analyze_data,https://github.com/1517005260/stock-agent,分析技术指标并生成交易信号
@@ -337,6 +333,7 @@ ag_1d91e6deed,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-6b26i5
 ag_1dad5893d5,write_code,https://github.com/ennucore/clippinator,"The purpose of **Clippinator** is to develop code for or with the user.
 It can plan, write, debug, and test some projects autonomously."
 ag_1db16e6544,research_topic,https://aws.amazon.com/marketplace/pp/prodview-ii7r2esj42xeo,"Search across PDFs, DOCX files, and Markdown docs by meaning, not exact wording."
+ag_1dbaa4e2df,browse_web,https://github.com/mainplane-ai/mainplane,Mainplane drives your real browsers and applications with native computer use.
 ag_1dbaa4e2df,operate_computer,https://github.com/mainplane-ai/mainplane,Mainplane drives your real browsers and applications with native computer use.
 ag_1e0ba3240b,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-xi6gk7qe662x6,performs wealth-plausibility analysis
 ag_1e0ba3240b,research_topic,https://aws.amazon.com/marketplace/pp/prodview-xi6gk7qe662x6,"It gathers data from internal and external sources, performs wealth-plausibility analysis, generates SOW reports, and manages escalations through coordinated agent workflows."
@@ -361,6 +358,7 @@ ag_1f25405af0,review_code,https://github.com/ByteAsk/cli,byteask review         
 ag_1f25405af0,write_code,https://github.com/ByteAsk/cli,"Then describe the task. ByteAsk reads the code, runs commands in a sandbox, and shows each change for approval."
 ag_1f52580881,analyze_data,https://github.com/henryalps/OpenManus,"Supports tasks like travel planning, data analysis, and content generation."
 ag_1f52580881,browse_web,https://github.com/henryalps/OpenManus,"Web browsing, code execution, and data retrieval capabilities."
+ag_1f631aec79,write_code,https://github.com/RISE-X-Lab/OpenCollab,--task 'Fix the public issue described here.'
 ag_1fe273bc2d,research_topic,https://github.com/browser-use/open-duet,Subagents research and prepare useful cards in parallel;
 ag_1fe273bc2d,write_code,https://github.com/browser-use/open-duet,"The agent investigates, writes small fixes, builds private briefs and prepares demos before asking."
 ag_1fe283a70c,browse_web,https://github.com/elie222/rakazo,Computer and browser use
@@ -384,7 +382,7 @@ ag_21036785dc,write_code,https://github.com/Integuru-AI/Integuru,The agent outpu
 ag_2116b2fca9,write_code,https://github.com/sudoprivacy/sudocode,"Sudo Code (`scode`) reads your codebase, edits files and runs commands with the
 model, account and permissions you choose."
 ag_212b01343d,browse_web,https://github.com/Code-Amadeus/Amadeus,Browser for managed pages
-ag_212b01343d,research_topic,https://github.com/Code-Amadeus/Amadeus,reports the Provider's research result
+ag_212b01343d,research_topic,https://github.com/Code-Amadeus/Amadeus,a paper-research flow
 ag_212b01343d,write_code,https://github.com/Code-Amadeus/Amadeus,Codex App Server / Direct Codex for complex coding
 ag_2144dcf82f,research_topic,https://aws.amazon.com/marketplace/pp/prodview-3tah6mopkfjom,AI agents synthesize both structured and unstructured data into a structured report that follows your own templates and workflows.
 ag_2144dcf82f,write_document,https://aws.amazon.com/marketplace/pp/prodview-3tah6mopkfjom,"It reads your source documents, extracts and validates the key facts, and generates finished, citation-backed reports inside your own private cloud."
@@ -469,6 +467,7 @@ ag_287220dcae,analyze_data,https://github.com/aaif-goose/goose,"goose is a gener
 ag_287220dcae,research_topic,https://github.com/aaif-goose/goose,"goose is a general-purpose agent for coding, research, writing, automation, and data analysis."
 ag_287220dcae,write_code,https://github.com/aaif-goose/goose,"goose is a general-purpose agent for coding, research, writing, automation, and data analysis."
 ag_287220dcae,write_document,https://github.com/aaif-goose/goose,"goose is a general-purpose agent for coding, research, writing, automation, and data analysis."
+ag_28a225d36a,review_code,https://github.com/JetBrains/thinkrail,hunts for defects and tries to reproduce or refute each one
 ag_28a225d36a,write_code,https://github.com/JetBrains/thinkrail,the code change made by the agent
 ag_28aff56335,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-vma3xjja4qrmi,identify similar issues in logs
 ag_28aff56335,write_document,https://aws.amazon.com/marketplace/pp/prodview-vma3xjja4qrmi,Vibe can draft incident tickets
@@ -525,6 +524,7 @@ ag_2e02bf81cf,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-u4v47d
 ag_2e32853d95,write_code,https://github.com/echoVic/orca-agent,"Give Orca Agent a task and it reads code, edits files, runs commands, verifies the
 result, and keeps working until the task is done or it needs you."
 ag_2e7bc11d6c,handle_customer_support,https://github.com/liangdabiao/langgraph_multi-agent-rag-customer-support,"本项目实现了一个基于多智能体（Multi-Agent）和检索增强生成（Retrieval-Augmented Generation, RAG）技术的客户支持系统。"
+ag_2e8462f4c5,write_code,https://github.com/JiangNanGenius/floe-agent,"Work with documents, code and creative projects in one place"
 ag_2eab0eaae5,browse_web,https://github.com/zeenie-ai/OpenCompany,"Browse the web, read documents, investigate a topic, and organize the findings."
 ag_2eab0eaae5,handle_customer_support,https://github.com/zeenie-ai/OpenCompany,"Answer customer questions, help with booking requests, and bring you cases that need your attention."
 ag_2eab0eaae5,operate_computer,https://github.com/zeenie-ai/OpenCompany,"It gives employees browsers, apps, tools, integrations, and access to your computer to complete work."
@@ -601,8 +601,7 @@ ag_35597e95a6,review_code,https://aws.amazon.com/marketplace/pp/prodview-zc6wpob
 ag_35597e95a6,write_code,https://aws.amazon.com/marketplace/pp/prodview-zc6wpobbf4cu4,"Dev: Builds the approved plan, generates or updates Salesforce metadata and Apex code, creates tests, and opens a GitHub pull request."
 ag_356dcf9608,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-rhiy4f3zpsric,"it continuously reconciles bank statements with ERP and accounting systems using intelligent matching, AI-driven explanations, and audit-ready controls"
 ag_35ab5d0b14,browse_web,https://github.com/simplexai-labs/linger,an agent uses the browser and waits for approval before sending an email
-ag_35de8a02c0,write_code,https://github.com/lattice-writer/lattice,"The agent reads your project and papers, fixes build errors and edits files; every change shows as a diff you can review or undo."
-ag_35de8a02c0,write_document,https://github.com/lattice-writer/lattice,"Annotate the source or the PDF, then revise from your annotations in rounds: the agent proposes an edit for each one and you accept or reject it in place."
+ag_35de8a02c0,write_document,https://github.com/lattice-writer/lattice,the agent proposes an edit for each one and you accept or reject it in place
 ag_35f362b16f,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-4p22bjgwhhitg,"Compares source and target datasets across diverse platforms including AWS S3 CSVs, cloud data warehouses, and relational databases."
 ag_35f362b16f,write_code,https://aws.amazon.com/marketplace/pp/prodview-4p22bjgwhhitg,"The module automatically generates executable, read-only SQL assertions that flag violations on returned rows, persisting pass/fail telemetry to a central repository."
 ag_361ebb53fb,write_code,https://github.com/huggingface/Repo2RLEnv,"build its dependencies, design a human-readable task and verifier, and check the"
@@ -620,7 +619,7 @@ ag_387667aa2a,write_document,https://github.com/minghao-wu/transagents,"We intro
 ag_38abf24196,analyze_data,https://github.com/liangdabiao/crewai_stock_analysis_system,基于 AI 的多维度股票分析，包括基本面、技术面、行业分析
 ag_38abf24196,research_topic,https://github.com/liangdabiao/crewai_stock_analysis_system,收集市场新闻、行业信息和公司动态
 ag_38abf24196,write_document,https://github.com/liangdabiao/crewai_stock_analysis_system,自动生成详细的投资分析报告
-ag_38ccadff3b,write_code,https://github.com/mpfaffenberger/code_puppy,"Code Puppy is an AI-powered code generation agent, designed to understand programming tasks, generate high-quality code, and explain its reasoning similar to tools like Windsurf and Cursor."
+ag_38ccadff3b,write_code,https://github.com/mpfaffenberger/code_puppy,Agentic AI for writing code
 ag_38d73e3ab6,write_document,https://github.com/Kuingsmile/word-GPT-Plus,"allowing you to generate, translate, summarize, and polish text directly within your documents"
 ag_38fdbaa781,write_document,https://github.com/Westlake-AGI-Lab/Auto-Slides,"Auto-Slides is an intelligent system that automatically converts academic research papers into well-structured, pedagogically optimized presentation slides."
 ag_3968b6d533,write_document,https://aws.amazon.com/marketplace/pp/prodview-iwc6phlth2v4o,"Executes migration tasks automatically, including IAM policy creation, bulk user role mapping, API integration validation, and documentation generation."
@@ -642,6 +641,7 @@ ag_3a56560002,write_code,https://github.com/twinnydotdev/twinny,"lets the model 
 ag_3aadf95f7e,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-l5uumkdwikgye,Extract actionable insights from data with AI-powered analytics and visualization.
 ag_3aadf95f7e,write_code,https://aws.amazon.com/marketplace/pp/prodview-l5uumkdwikgye,Convert COBOL to Python while preserving business logic with AI-powered refactoring.
 ag_3b1105be2c,browse_web,https://github.com/OSU-NLP-Group/SeeAct,SeeAct is a system for generalist web agents that autonomously carry out tasks on any given website
+ag_3b171f9677,write_document,https://github.com/glanderness/BeefTV,从剧本架构、8 镜分镜表，到角色、场景、镜头首帧、视频与中文旁白
 ag_3b525c797f,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-qj6w7rxaxvlxw,"Automate document classification, image analysis, and evidence collection"
 ag_3bad96f336,write_code,https://github.com/plandex-ai/plandex,Plandex is a terminal-based AI development tool that can **plan and execute** large coding tasks that span many steps and touch dozens of files.
 ag_3bbf2282aa,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-qk2t4wiwxr3mm,"Cross-reference logs, infrastructure data, and Slack messages for root cause identification"
@@ -691,7 +691,7 @@ ag_3e51592369,research_topic,https://github.com/ltjed/freephdlabor,automates the
 ag_3e51592369,review_code,https://github.com/ltjed/freephdlabor,**ReviewerAgent**: Reviews and provides feedback
 ag_3e51592369,write_code,https://github.com/ltjed/freephdlabor,"**ExperimentationAgent**: Draft code, execute experiment"
 ag_3e51592369,write_document,https://github.com/ltjed/freephdlabor,**WriteupAgent**: Creates academic papers with LaTeX
-ag_3e60941aa7,operate_computer,https://github.com/DIYgod/pinky,Pinky's app on Android and iPhone does tasks by itself with a model you choose
+ag_3e60941aa7,operate_computer,https://github.com/DIYgod/pinky,"Pinky lets any agent (Claude Code, Claude Desktop, Codex, Cursor or a script) operate a real iPhone or Android phone over MCP, while you watch on your computer, approve risky steps, take over and review what happened."
 ag_3ec3a514e1,review_code,https://github.com/kirodotdev/Kiro,"Kiro is an agentic AI development platform that helps developers and teams plan, build, and review software."
 ag_3ec3a514e1,write_code,https://github.com/kirodotdev/Kiro,"Kiro is an agentic AI development platform that helps developers and teams plan, build, and review software."
 ag_3ed542a95d,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-uuaq6rh7cceue,"Discovery Agent autonomously pinpoints key documents, identifies custodians, reconstructs timelines, and visualizes complex communication patterns across channels and languages."
@@ -719,7 +719,11 @@ ag_406ae8d542,review_code,https://github.com/lintsinghua/DeepAudit,自主协作�
 ag_406ae8d542,write_document,https://github.com/lintsinghua/DeepAudit,一键生成报告
 ag_408b265c78,handle_customer_support,https://aws.amazon.com/marketplace/pp/prodview-a36zfn6c6euvo,"An agentic AI solution that helps telecommunications providers support customers with outstanding balances by assessing payment risk, recommending appropriate payment options, escalating to human specialists when needed"
 ag_40ccd2fb98,research_topic,https://github.com/digitalinnovationone/dio-agent,"Responde dúvidas atuais (versões, lançamentos, mercado) com fontes citadas"
-ag_413febdd83,review_code,https://github.com/makecindy/cindy,parallel implementation and independent review
+ag_413febdd83,operate_computer,https://github.com/makecindy/cindy,"Built-in remote desktop on your phone lets you
+  open apps, type and operate a connected computer when a chat isn't enough."
+ag_413febdd83,review_code,https://github.com/makecindy/cindy,"Use different agents for planning,
+parallel implementation and independent review, with a shared goal and clear
+acceptance criteria."
 ag_413febdd83,write_code,https://github.com/makecindy/cindy,"Codex's coding workflow, available alongside your other agents."
 ag_4142d069bd,write_code,https://aws.amazon.com/marketplace/pp/prodview-ax6nzvoov535s,writes and edits code with your explicit approval
 ag_41d862473c,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-kqndfbdasvbey,Detects anomalies and predicts outage risks in real time
@@ -752,11 +756,11 @@ ag_450e85d931,browse_web,https://github.com/brightdata/real-estate-ai-agent,Auto
 ag_45152b8f3a,research_topic,https://github.com/psi-oss/get-physics-done,Get Physics Done is an open-source agentic AI system for physics research
 ag_4530a800c2,analyze_data,https://github.com/DemonDamon/FinnewsHunter,NewsAnalyst agent automatically analyzes news sentiment and market impact
 ag_456ec346fc,write_document,https://aws.amazon.com/marketplace/pp/prodview-6sj2vmgjjrbiu,generating structured reports for reviewer sign-off
-ag_4579c6e19b,analyze_data,https://github.com/netease-youdao/LobsterAI,Use `product-growth.xlsx` to build a visual dashboard and summarize the main growth drivers.
-ag_4579c6e19b,browse_web,https://github.com/netease-youdao/LobsterAI,"An in-app browser the agent can drive, with tabs, saved logins, and passkey support, for research and web workflows."
-ag_4579c6e19b,operate_computer,https://github.com/netease-youdao/LobsterAI,Let the agent operate desktop apps on Windows x64 and macOS 13 or later.
-ag_4579c6e19b,research_topic,https://github.com/netease-youdao/LobsterAI,Research the AI agent market and turn the findings into a presentation.
-ag_4579c6e19b,write_document,https://github.com/netease-youdao/LobsterAI,"Point it at a folder and it reads spreadsheets, writes documents, runs scripts, and browses the web, asking before anything sensitive."
+ag_4579c6e19b,analyze_data,https://github.com/netease-youdao/LobsterAI,"Open-source, desktop-grade AI agent that gets real work done — data analysis, slides, docs, video & web research."
+ag_4579c6e19b,browse_web,https://github.com/netease-youdao/LobsterAI,"An in-app browser the agent can drive, with tabs, saved logins, passkey (WebAuthn) support, visual annotations, and built-in web search."
+ag_4579c6e19b,operate_computer,https://github.com/netease-youdao/LobsterAI,Desktop GUI automation so the agent can operate native apps on Windows x64 and macOS 13 or later.
+ag_4579c6e19b,research_topic,https://github.com/netease-youdao/LobsterAI,"Open-source, desktop-grade AI agent that gets real work done — data analysis, slides, docs, video & web research."
+ag_4579c6e19b,write_document,https://github.com/netease-youdao/LobsterAI,"Point it at a folder and it reads spreadsheets, writes documents, runs scripts, and browses the web under configurable permission presets and interactive approvals."
 ag_458836c3d8,write_code,https://aws.amazon.com/marketplace/pp/prodview-vdaaath33moto,"It automates backlog management, requirements analysis, code generation, testing, and technology migration using autonomous agents."
 ag_459914d01c,operate_computer,https://github.com/a-real-ai/pywinassistant,that fully operates graphical-user-interfaces (GUIs) by using only natural language
 ag_459914d01c,write_code,https://github.com/a-real-ai/pywinassistant,Translates natural language or demonstrations into any kind of code inside any IDE or text edit areas.
@@ -771,10 +775,6 @@ ag_45ea9f1d00,browse_web,https://github.com/JosssphZhou/poki,"Ask Poki in chat, 
 ag_45ea9f1d00,operate_computer,https://github.com/JosssphZhou/poki,"The Poki app runs directly on your iPhone, reads the screen, and taps, types, and scrolls inside real apps using your own model account."
 ag_45eb8ec51c,browse_web,https://github.com/raroque/boop-agent,"spawned agents can use a Patchright-backed Chrome profile for login-required services, visual workflows, or pages that reject ordinary automation"
 ag_462a86a393,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-ttw6uer5bwecc,"It reconstructs logs and actions into a timeline of the attack, showing what happened, what it means, and where it may be headed next."
-ag_4683e09c8a,browse_web,https://github.com/sailry/sailry-harness,"a built-in browser the agent reads, clicks and screenshots"
-ag_4683e09c8a,operate_computer,https://github.com/sailry/sailry-harness,desktop computer use
-ag_4683e09c8a,review_code,https://github.com/sailry/sailry-harness,and code review
-ag_4683e09c8a,write_document,https://github.com/sailry/sailry-harness,write documents
 ag_4685566cbf,research_topic,https://github.com/mogons/noraz-agent,"Open-source Robinhood trading agent infrastructure with MCP-powered DEX research, autonomous trading, agent wallets, and copy-trading capabilities"
 ag_46a9cf2ec2,research_topic,https://github.com/nickscamara/open-deep-research,this method uses [Firecrawl's extract + search](https://firecrawl.dev/) with a reasoning model to deep research the web.
 ag_46ea1ec646,browse_web,https://aws.amazon.com/marketplace/pp/prodview-3bxtohhutikpi,"They explore workflows, understand business logic, adapt test strategies, and validate findings with reproducible evidence."
@@ -805,7 +805,7 @@ ag_495a8f6574,handle_customer_support,https://aws.amazon.com/marketplace/pp/prod
 ag_499ed7d861,analyze_data,https://github.com/iDC-NEU/YiGraph,"Users only need to describe business problems in **natural language**, and the system will automatically plan the analysis process, complete calculations, and generate **clear, interpretable, and traceable analysis reports**."
 ag_499ed7d861,write_document,https://github.com/iDC-NEU/YiGraph,"generate **clear, interpretable, and traceable analysis reports**"
 ag_49a9b3b3c6,review_code,https://github.com/OpenHands/OpenHands,code review and dependency updates
-ag_49a9b3b3c6,write_document,https://github.com/OpenHands/OpenHands,generating reports that publish to Slack or automatically decomposing GitHub issues into tasks
+ag_49a9b3b3c6,write_document,https://github.com/OpenHands/OpenHands,generating reports that publish to Slack
 ag_49c3b6cf25,research_topic,https://github.com/matthewprice/JobFinderOS,"Tracks funding, leadership moves, new team build-outs, and job-title renames at the companies you care about"
 ag_49c3b6cf25,write_document,https://github.com/matthewprice/JobFinderOS,drafts outreach and cover letters in your voice
 ag_49edcd3320,browse_web,https://github.com/trackboatwrightplan/ai--manus2.0,"Manus browser control lets the agent navigate websites, fill forms, and gather information without you manually clicking through every page."
@@ -817,6 +817,10 @@ ag_4a1db2d421,research_topic,https://aws.amazon.com/marketplace/pp/prodview-7t4t
 ag_4a4b820b6b,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-wagd25v6eynke,"Insurance Agent for policy, commission, and agent data analysis"
 ag_4a4b820b6b,research_topic,https://aws.amazon.com/marketplace/pp/prodview-wagd25v6eynke,Research Agent for knowledge-based queries and web search
 ag_4a4b820b6b,write_document,https://aws.amazon.com/marketplace/pp/prodview-wagd25v6eynke,"The Reporting Agent formats outputs into professional reports and visualizations, including PDF generation for easy sharing and presentation."
+ag_4a4e7a57db,analyze_data,https://github.com/openvetta/open-vetta,"Use it for coding, documents, data, research, creative work, and repeatable workflows"
+ag_4a4e7a57db,research_topic,https://github.com/openvetta/open-vetta,"Use it for coding, documents, data, research, creative work, and repeatable workflows"
+ag_4a4e7a57db,write_code,https://github.com/openvetta/open-vetta,"Use it for coding, documents, data, research, creative work, and repeatable workflows"
+ag_4a4e7a57db,write_document,https://github.com/openvetta/open-vetta,"Use it for coding, documents, data, research, creative work, and repeatable workflows"
 ag_4a553cc275,analyze_data,https://github.com/Alpha-Dojo/DojoAgents,"Instantly fetches, structures, and cross-references raw multi-market data (K-lines, financials, news)."
 ag_4a553cc275,research_topic,https://github.com/Alpha-Dojo/DojoAgents,"it autonomously conducts background market research, tracks sector rotations, and monitors your risk exposure while you sleep."
 ag_4aa0e79be8,review_code,https://github.com/zgsm-ai/costrict,Repository-wide RAG-based code analysis with multi-expert model verification
@@ -844,7 +848,7 @@ control."
 ag_4bcfe23d9c,write_document,https://github.com/PentesterFlow/agent,"Confirmed findings in `./findings/<slug>.md` with evidence, impact, PoC, remediation."
 ag_4c01136697,research_topic,https://github.com/yaklang/hack-skills,"An Agent Skills knowledge base covering web security, API security, authentication & authorization, OS privilege escalation (Linux/Windows/macOS), Active Directory attacks, mobile security, binary exploitation (Pwn), reverse engineering, cryptography attacks, blockchain & smart contract security, AI/ML & LLM security, network protocols & pivoting, and digital forensics"
 ag_4c01136697,write_document,https://github.com/yaklang/hack-skills,"The objective is straightforward: organize security knowledge that is genuinely useful in real engagements and easy to audit and maintain into a set of installable, searchable, and composable HackSkills."
-ag_4c051dbcb1,analyze_data,https://github.com/Bruce848647703/Atlas-MultiAsset-Advisor,Score/rank the asset pool via the factor lens (momentum/reversal/low-vol/drawdown)
+ag_4c051dbcb1,analyze_data,https://github.com/Bruce848647703/Atlas-MultiAsset-Advisor,Wealth-path simulation + goal probability + drawdown/VaR + scenario stress
 ag_4c11a7ed0c,analyze_data,https://github.com/minihellboy/factorminer,"FactorMiner generates interpretable formulas, evaluates them on market data,"
 ag_4c17001ba3,analyze_data,https://github.com/vladkol/crm-data-agent,It generates SQL query to gather data necessary for answering the question
 ag_4c7f1c0b8a,write_document,https://github.com/smixs/agent-second-brain,"writes vault cards, updates goals and long-term memory, rebuilds the graph — and sends you a daily report"
@@ -857,6 +861,8 @@ ag_4d0592e43c,analyze_data,https://github.com/qusong0627/QuantMind,自然语言�
 ag_4d0592e43c,write_document,https://github.com/qusong0627/QuantMind,产出报告自动归档到「技能中心 → 报告档案」
 ag_4d160e2565,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-72egtgjd4u3za,Validates merchant data – Performs cross-validation checks against internal transaction records to verify the legitimacy of disputed transactions
 ag_4d1cacdf1b,operate_computer,https://github.com/edgerunners-2/capri-ai-desktop,"She opens apps, plays music, closes tabs and clicks through jobs with her own cursor."
+ag_4d94dcf672,browse_web,https://github.com/CherryHQ/cherry-studio,"Work with files, run commands, and use browser and computer automation tools."
+ag_4d94dcf672,operate_computer,https://github.com/CherryHQ/cherry-studio,"Work with files, run commands, and use browser and computer automation tools."
 ag_4db0e754d1,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-pqu5heq5ew3wi,producing dashboards and small analytical apps from a plain-English request
 ag_4db0e754d1,write_code,https://aws.amazon.com/marketplace/pp/prodview-pqu5heq5ew3wi,generating and running the pipelines that keep it current
 ag_4dd07c8d6a,write_code,https://github.com/Nehanth/pooled,"The room's model runs a small agent loop: it writes the files, serves them on a virtual localhost (`:5173`) in a sandboxed preview, reads its own console errors, and fixes them."
@@ -896,7 +902,7 @@ ag_4f53efb101,browse_web,https://aws.amazon.com/marketplace/pp/prodview-qvbyduvn
 ag_4f55bd6a4d,research_topic,https://github.com/Loopera-ai/loopera,围绕“现金流质量”“营运效率”等主题自主展开研究
 ag_4f6556332a,write_document,https://aws.amazon.com/marketplace/pp/prodview-gtvdv7wequmdw,Auto-generates audit-ready reports for legal and business teams.
 ag_4f79c369db,handle_customer_support,https://aws.amazon.com/marketplace/pp/prodview-olffduonulqxa,"Virtual agents who manage a voice conversation with large language models (LLM) and artificial intelligence (AI), which provide a speech solution for customer service centers and emergency centers."
-ag_4f8981ca5f,write_document,https://www.heightsplatform.com/features/ai,AI that can create online courses for you.
+ag_4f8981ca5f,write_document,https://www.heightsplatform.com/features/ai,"Create your free account to build courses, websites, digital product PDFs, and email automations with Heights AI 3."
 ag_4f8e9b8a0e,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-g63ilmnwk64ta,extensible tools for natural language querying of SQL databases and semantic search
 ag_4fd4b1a60a,review_code,https://aws.amazon.com/marketplace/pp/prodview-lavoy7eforne4,security-focused agents (AppSec) that automatically identify and fix flaws
 ag_4fd4b1a60a,write_code,https://aws.amazon.com/marketplace/pp/prodview-lavoy7eforne4,executes real-time security vulnerability fixes
@@ -905,6 +911,12 @@ ag_5038a42589,write_code,https://aws.amazon.com/marketplace/pp/prodview-x4iqsqor
 ag_5050b932e1,write_document,https://aws.amazon.com/marketplace/pp/prodview-6dymbaihph62i,"to support compliant coding, accurate authorization routing, clean claims submission, and appeal generation"
 ag_50698e1c6f,review_code,https://kusho.ai/,"Acts as an AI gatekeeper in the CI pipeline to enforce test quality, coverage, and release governance."
 ag_50698e1c6f,write_code,https://kusho.ai/,KushoAI detects contract drift and automatically updates impacted tests.
+ag_507f402a30,research_topic,https://github.com/shuxiachai/academic-commercialization-agent,"Deterministic code retrieves and validates sources first; six LLM stages
+  then reason over that frozen evidence."
+ag_507f402a30,write_document,https://github.com/shuxiachai/academic-commercialization-agent,"A multi-agent LLM pipeline
+turns a research paper or topic into a scorecard for technology readiness,
+manufacturing, patents and market, with citations to registered sources and the
+risks spelled out."
 ag_50832196a0,review_code,https://aws.amazon.com/marketplace/pp/prodview-ptvuqopl3gl5a,"Gitar reviews every pull request for bugs, security issues, and quality problems, then pushes fixes directly to the branch."
 ag_50832196a0,write_code,https://aws.amazon.com/marketplace/pp/prodview-ptvuqopl3gl5a,"When CI fails, Gitar analyzes the root cause, pushes a fix, and re-runs until the pipeline goes green"
 ag_50a4730144,analyze_data,https://github.com/kmeanskaran/stock-agent-ops,**Performance Analyst**: Interprets raw LSTM forecasts and technical indicators.
@@ -928,7 +940,7 @@ ag_51b790b24c,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-2gm2ip
 ag_51b790b24c,handle_customer_support,https://aws.amazon.com/marketplace/pp/prodview-2gm2ip6mdd5jq,autonomously resolve customer inquiries
 ag_52833e430b,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-4yjt7kdl5uxnq,democratizing advanced data analysis and interpretation through a natural language UI
 ag_529cc3f94d,research_topic,https://github.com/pardnchiu/Agenvoy,"Research live data, organize files, and complete multi-step tasks with an agent that acts and reports the result."
-ag_529cc3f94d,write_code,https://github.com/pardnchiu/Agenvoy,"when none fits, creates, tests, and keeps a new tool, ready to reuse next time."
+ag_529cc3f94d,write_code,https://github.com/pardnchiu/Agenvoy,"creates, tests, and keeps a new tool"
 ag_529f32faea,research_topic,https://github.com/code-yeongyu/oh-my-openagent,"deep research over thousands of sources, a full machine-learning pipeline, a migration nobody wants to do"
 ag_529f32faea,write_code,https://github.com/code-yeongyu/oh-my-openagent,"OmO is one `omo` command that turns your tokens into finished work: research across ten thousand sources, a deck people actually get, backends, frontends, code."
 ag_52b2e13ceb,write_code,https://github.com/workany-ai/workany,"It provides real-time code generation, tool execution, and workspace management."
@@ -957,7 +969,7 @@ ag_54decd4108,write_code,https://github.com/browser-use/browsercode,We turned br
 ag_54ec7b7404,handle_customer_support,https://aws.amazon.com/marketplace/pp/prodview-i2ldyhzv67562,"Common issues such as password resets, access provisioning, and basic troubleshooting are resolved automatically through intelligent bots and predefined workflows."
 ag_54fa207a24,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-7gw6e4amsdidy,"The LLM interprets and extracts critical data points, which the agent then reconciles against equivalent client data from the client’s trading platform across 30-40 data points using client mapping files."
 ag_551d8df4ef,handle_customer_support,https://aws.amazon.com/marketplace/pp/prodview-qoov2plb2en6o,"Schaman's specialized AI agents diagnose and resolve technical issues, requests, and inquiries end-to-end across every channel"
-ag_552927aa4c,research_topic,https://github.com/iniwap/AIWriteX,**高时效性**：AIForge 实时搜索 + 文章采集借鉴，杜绝陈旧资讯
+ag_552927aa4c,research_topic,https://github.com/iniwap/AIWriteX,自动抓取全网热门话题，确保标题/内容紧跟潮流
 ag_552927aa4c,write_document,https://github.com/iniwap/AIWriteX,CrewAI 多智能体协作：研究员 → 作家 → 审核员 → 设计师，一键生成 + 酷炫排版
 ag_554b5f9aae,write_code,https://github.com/jennyzzt/dgm,a novel self-improving system that iteratively modifies its own code (thereby also improving its ability to modify its own codebase) and empirically validates each change using coding benchmarks.
 ag_557fdc8e5b,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-jl3j74w6vrouo,"ask for charts, dashboards, analysis code, or research summaries and get results in-chat with automated visualization, code execution, and document generation"
@@ -1011,8 +1023,7 @@ ag_5855c0e1b9,analyze_data,https://github.com/spring-ai-alibaba/DataAgent,它超
 ag_5855c0e1b9,write_document,https://github.com/spring-ai-alibaba/DataAgent,分析结果自动汇总为包含 ECharts 图表的 HTML/Markdown 报告，所见即所得。
 ag_5879957379,handle_customer_support,https://aws.amazon.com/marketplace/pp/prodview-4etf7i3xjer4q,"PickMyCall is an AI virtual assistant that answers calls, captures leads, prioritizes messages, books appointments, and schedules follow-ups."
 ag_588333114b,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-z24cxatokksf2,"these agents detect anomalies, classify root causes, and propose fix strategies tailored to the business context"
-ag_5886f3161a,review_code,https://github.com/github/squad,Jordan (lead) reviews and Scribe records the decisions
-ag_5886f3161a,write_code,https://github.com/github/squad,Dallas (Node.js engineer) to build a CLI and Parker (tester) to write tests at the same time
+ag_5886f3161a,write_code,https://github.com/github/squad,"Team, add a recipe search page and tests. Ask me before expanding the scope."
 ag_58890d9566,analyze_data,https://github.com/OpenBB-finance/experimental-openbb-platform-agent,Perform a fundamentals financial analysis of AMZN using the most recently available data. What do you find that's interesting?
 ag_58890d9566,research_topic,https://github.com/OpenBB-finance/experimental-openbb-platform-agent,"create financial
 analyst agents that can autonomously perform financial research, and answer
@@ -1036,9 +1047,9 @@ ag_59ebc67f85,research_topic,https://aws.amazon.com/marketplace/pp/prodview-fcrh
 ag_59ec2ff996,research_topic,https://github.com/openJiuwen-ai/jiuwenswarm,Conduct an in-depth research on the new energy vehicle in
 ag_59ec2ff996,write_code,https://github.com/openJiuwen-ai/jiuwenswarm,"**Code**, for viewing and modifying code in a project directory"
 ag_5a74805eb6,write_code,https://github.com/opensec-git/Pi-Bolt,"Pi, the coding agent, compiled ahead of time to one native executable."
-ag_5acfef6e27,browse_web,https://github.com/alexsergivan/kwant,Each bot job gets its own page in its team's browser
-ag_5acfef6e27,review_code,https://github.com/alexsergivan/kwant,when the PR goes green a fresh-eyes reviewer gives its advice
-ag_5acfef6e27,write_code,https://github.com/alexsergivan/kwant,Failed CI checks and review comments on a bot's PR go back to that bot as one Fix-it item
+ag_5acfef6e27,browse_web,https://github.com/alexsergivan/kwant,TikTok's QR sign-in no longer freezes the bot's browser.
+ag_5acfef6e27,review_code,https://github.com/alexsergivan/kwant,when the PR goes green a fresh-eyes reviewer gives its advice.
+ag_5acfef6e27,write_code,https://github.com/alexsergivan/kwant,"The Dev desk's **Worktrees** tab makes a worktree from a new or existing branch, for a bot or just for you, and the bot works in its folder."
 ag_5b6f78ab1a,research_topic,https://github.com/Harvil1/codeAgent,你用自然语言下指令，它读代码、改文件、跑命令、查资料，把活干完。
 ag_5b6f78ab1a,write_code,https://github.com/Harvil1/codeAgent,"It understands your repository, plans multi-step changes, writes and edits files, runs commands and tests, and iterates until the task is done"
 ag_5b97732527,research_topic,https://github.com/oliver-kriska/claude-elixir-phoenix,4 research agents analyze your codebase in parallel.
@@ -1076,7 +1087,7 @@ ag_5e7c2f5c4a,browse_web,https://github.com/normal-computing-oss/fuji-web,"navig
 ag_5ea690e2d6,write_code,https://github.com/joelhooks/swarm-tools,"/swarm ""Add user authentication with OAuth"""
 ag_5eab008e70,research_topic,https://github.com/PhiloLabs/fable51-worlds,"parallel research agents pull map geometry, elevation, transit and street specs, and a storefront census, each fact carrying its source and a confidence level."
 ag_5eab008e70,write_code,https://github.com/PhiloLabs/fable51-worlds,"Every building, storefront, sign, tree and traffic light is generated by code that lives in this repo."
-ag_5ed74168a3,browse_web,https://github.com/wangzan101/Mika,"A built-in desktop-class browser that keeps you signed in, reads pages, downloads and uploads; paces itself and hands block pages to you"
+ag_5ed74168a3,browse_web,https://github.com/wangzan101/Mika,"A built-in desktop-class browser that keeps you signed in, reads pages, downloads and uploads"
 ag_5ed74168a3,operate_computer,https://github.com/wangzan101/Mika,"Opens apps, taps, types and scrolls on a separate background screen while you use your phone as usual"
 ag_5ed74168a3,write_code,https://github.com/wangzan101/Mika,"A Linux sandbox per conversation runs Python, Node and shell on the files you send (arm64)"
 ag_5ee7309911,write_code,https://github.com/continuedev/continue,Pioneering open-source coding agent
@@ -1104,7 +1115,10 @@ ag_5f761ddce8,research_topic,https://aws.amazon.com/marketplace/pp/prodview-evo6
 ag_5f761ddce8,write_document,https://aws.amazon.com/marketplace/pp/prodview-evo6mbzja2r36,It assists with generating a case memo and final decision-making
 ag_5fda672d97,research_topic,https://github.com/MiroMindAI/MiroThinker,MiroThinker is a deep research agent optimized for complex research and prediction tasks.
 ag_5fda672d97,write_document,https://github.com/MiroMindAI/MiroThinker,"Core Research Report Generation: Deep Research online reports now support generation, preview, and sharing."
-ag_60279d40fd,research_topic,https://github.com/xbtlin/ai-berkshire,每个Agent各自搜索网络、交叉验证数据、独立给出结论。
+ag_60279cc374,review_code,https://github.com/zenstory-ai/oh-story-dsh,覆盖选题、扫榜、拆文、长短篇连载、审稿、去 AI 味、番茄建书资料与封面提示词
+ag_60279cc374,write_code,https://github.com/zenstory-ai/oh-story-dsh,DeepSeek 负责写剧本、分镜和提示词
+ag_60279cc374,write_document,https://github.com/zenstory-ai/oh-story-dsh,Agent 写设定、大纲或正文时编辑器实时跟进
+ag_60279d40fd,research_topic,https://github.com/xbtlin/ai-berkshire,每个Agent各自搜索网络、交叉验证数据、独立给出结论
 ag_60279d40fd,write_document,https://github.com/xbtlin/ai-berkshire,四大师并行解读财报 → 编辑润色 → 读者评审 → 可发布文章
 ag_60517ccaf6,write_code,https://aws.amazon.com/marketplace/pp/prodview-6ztuhjawic2wk,Kiro drives spec-to-code build and test
 ag_60517ccaf6,write_document,https://aws.amazon.com/marketplace/pp/prodview-6ztuhjawic2wk,"Documentation, compliance, and evidence generation"
@@ -1123,7 +1137,7 @@ ag_6107458f7a,write_code,https://github.com/looplj/reveric,让智能体按剧本
 ag_6107458f7a,write_document,https://github.com/looplj/reveric,基于完整设定扩写、润色、改写章节；提取章节事实、核验连续性，维护人物与关系变化
 ag_611a14ce50,write_code,https://aws.amazon.com/marketplace/pp/prodview-iai7qeesj3q7g,"AI writes your backend software using Motoko, the first programming language for AI, and runs your apps on the revolutionary Internet Computer network (ICP)."
 ag_6128c0811e,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-35swofufbg4jy,"AI agents continuously analyze production data in real time, investigating throughput bottlenecks, quality deviations, and waste patterns."
-ag_6159865fc6,analyze_data,https://github.com/johnsonhk88/AI-Bank-Statement-Document-Automation-By-LLM-And-Personal-Finanical-Analysis-Prediction,"Extract, structure, analyze, and query financial data from PDFs using **YOLO + OCR + LLM**"
+ag_6159865fc6,analyze_data,https://github.com/johnsonhk88/AI-Bank-Statement-Document-Automation-By-LLM-And-Personal-Finanical-Analysis-Prediction,"Upload bank-statement PDFs, extract a **Postgres ledger**, and ask questions with a **shared pipeline**."
 ag_616e9b49b6,handle_customer_support,https://aws.amazon.com/marketplace/pp/prodview-qdbtjhhcjfwhk,"AI agents complete real tasks end-to-end (account lookups, status checks, scheduling, returns) and escalate to humans only when the task exceeds their remit."
 ag_6176e11456,research_topic,https://github.com/context-machine-lab/sleepless-agent,"sle think ""Research async Python patterns"""
 ag_6176e11456,write_code,https://github.com/context-machine-lab/sleepless-agent,/think Implement OAuth2 authentication -p backend
@@ -1270,12 +1284,12 @@ ag_6e01faf2a2,analyze_data,https://github.com/nuglifeleoji/Options-Analytics-Age
 ag_6e01faf2a2,research_topic,https://github.com/nuglifeleoji/Options-Analytics-Agent,**Search & Retrieve**: Real-time options data from Polygon.io with smart caching
 ag_6e179336e4,handle_customer_support,https://aws.amazon.com/marketplace/pp/prodview-rxxuyqsvskmdw,24/7 customer support and knowledge search
 ag_6e398379ca,write_code,https://www.openinterpreter.com/,An open-source coding agent built for low-cost and open-weight models.
-ag_6eed090d92,browse_web,https://github.com/browser-use/browser-use,"Find an available slot, pick a date and time, handle the CAPTCHA, and book a driving test."
+ag_6eed090d92,browse_web,https://github.com/browser-use/browser-use,"Give it a task and the model does it in a real browser by writing Python: one persistent REPL, the [browser-harness](https://github.com/browser-use/browser-harness) helpers and raw Chrome DevTools Protocol (CDP)."
 ag_6efe5fb4d0,handle_customer_support,https://github.com/Hesper-Labs/owly,Owly is a **self-hosted AI customer support agent** that small businesses and individuals can run on their own machines -- completely free.
 ag_6f01b03962,review_code,https://github.com/code-yeongyu/lazycodex,Multi-angle post-implementation review
 ag_6f01b03962,write_code,https://github.com/code-yeongyu/lazycodex,Behavior-preserving cleanup of AI-looking code
-ag_6f174c8873,research_topic,https://github.com/bytedance/deer-flow,"An open-source long-horizon SuperAgent harness that researches, codes, and creates."
-ag_6f174c8873,write_code,https://github.com/bytedance/deer-flow,"An open-source long-horizon SuperAgent harness that researches, codes, and creates."
+ag_6f174c8873,research_topic,https://github.com/bytedance/deer-flow,"researches, codes, and creates"
+ag_6f174c8873,write_code,https://github.com/bytedance/deer-flow,"researches, codes, and creates"
 ag_6f3aada5fc,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-5jmnmwnkhvonc,"Permissions Agent analyzes permissions and access across your org to surface security risk, support compliance audits, and enforce governance guardrails."
 ag_6f3aada5fc,write_document,https://aws.amazon.com/marketplace/pp/prodview-5jmnmwnkhvonc,"Documentation Agent continuously generates always-current, queryable AI documentation from your Salesforce metadata, automation logic, and system dependencies."
 ag_6f46d79b04,write_document,https://github.com/voocel/ainovel-cli,全自动 AI 长篇小说创作引擎。确定性引擎跑完整本书，模型在每个需要判断的位置被精确使用：Engine 按事实路由驱动 Architect / Writer / Editor 三个自主创作代理，语义裁定按需唤醒 Arbiter。从一句话需求到完整小说，全程无需人工干预。
@@ -1314,6 +1328,7 @@ ag_72b672ffb8,review_code,https://github.com/superplanehq/superplane,"An agent r
 ag_72b672ffb8,write_code,https://github.com/superplanehq/superplane,SuperPlane lets AI agents fully automate routine development work.
 ag_7315ac5bba,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-sw4kj5wno3osg,"Intelligent agents identify contracts, analyze performance obligations, calculate and allocate transaction prices, assess revenue timing, track progress, handle modifications, generate journal entries, and prepare disclosures"
 ag_7315ac5bba,write_document,https://aws.amazon.com/marketplace/pp/prodview-sw4kj5wno3osg,prepares required disclosure tables and narratives for financial reporting
+ag_736b494e62,operate_computer,https://github.com/NanmiCoder/cc-haha,Agent 用虚拟光标操作其他应用，真实鼠标仍可使用
 ag_73737b001b,browse_web,https://github.com/jmerelnyc/Photo-agents,browser automation via a Chrome DevTools Protocol bridge
 ag_73737b001b,operate_computer,https://github.com/jmerelnyc/Photo-agents,A perceive / reason / act framework for photo-aware agents that operate your computer the way you do.
 ag_73737b001b,write_code,https://github.com/jmerelnyc/Photo-agents,sandboxed code execution (Python / PowerShell / bash)
@@ -1326,14 +1341,14 @@ ag_73d1ff2a22,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-pk7x6u
 ag_73d1ff2a22,handle_customer_support,https://aws.amazon.com/marketplace/pp/prodview-pk7x6uxovf4c6,"Addresses billing questions, clarifies charges, and assists with payment processing and issue resolution for both patients and associates."
 ag_740327c588,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-ochmswxqijkl4,automates threat hunting with natural language to accelerate investigations
 ag_740765f687,write_code,https://github.com/samugit83/redamon,opens pull requests that fix what it finds.
-ag_7425f9f2fd,write_document,https://github.com/HKUDS/ViMax,"It orchestrates scriptwriting, storyboarding, character creation, and final video generation—all end-to-end."
+ag_7425f9f2fd,write_document,https://github.com/HKUDS/ViMax,"turn a short concept into structured stories, characters, scripts, storyboards, shots, and a finished video"
 ag_742cef708a,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-guf7yiqb3opx6,"By dynamically correlating telemetry, executing investigative playbooks, and performing rapid root cause analysis, OrionIQ eliminates operational toil and human bottlenecks."
 ag_7457831be6,write_document,https://github.com/melandlabs/openloomi,"Draft a reply, summarize a long thread, schedule a follow-up"
 ag_7465534a08,review_code,https://github.com/russelleNVy/three-man-team,Someone who catches what the builder missed
 ag_7465534a08,write_code,https://github.com/russelleNVy/three-man-team,The Builder builds exactly what the brief says.
 ag_74897c8446,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-6hrfsa5ec2cqw,**Database Search Agent** - Queries your SQL and MongoDB data stores to retrieve structured information.
 ag_74897c8446,research_topic,https://aws.amazon.com/marketplace/pp/prodview-6hrfsa5ec2cqw,"The orchestrator synthesizes results from one or more specialists into a single cited answer, giving you comprehensive coverage across multiple knowledge domains in a single request."
-ag_748d2808ef,browse_web,https://github.com/webbrain-one/webbrain,"hand it a task and let it click,
+ag_748d2808ef,browse_web,https://github.com/webbrain-one/webbrain,"Ask it about the page you're on, or hand it a task and let it click,
 type, and navigate its way through."
 ag_748d2808ef,research_topic,https://github.com/webbrain-one/webbrain,Find all links about pricing
 ag_74a7283b47,analyze_data,https://github.com/xxPcy/PharmaLLM-Agent,用户可以上传影像，通过自然语言发起股骨头与髋臼分割，在四视图工作区查看结果，并继续询问任务状态和分割体积。
@@ -1351,7 +1366,7 @@ ag_755c861b19,research_topic,https://github.com/Yourdaylight/stock_datasource,�
 ag_75a15bf9a8,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-76q4p3nhuqgj4,"These AI SREs triage alerts, investigate the root cause with 95% accuracy, and cut MTTR by up to 5x."
 ag_75a15bf9a8,write_code,https://aws.amazon.com/marketplace/pp/prodview-76q4p3nhuqgj4,turn a root cause into a pull request
 ag_75d9a115e3,operate_computer,https://github.com/google/artemis,Executes testing workflows and everyday tasks on Android from natural language instructions.
-ag_75dee2b145,review_code,https://github.com/codewhale-hq/Codewhale,Advisory GitHub PR review; [GitHub bot setup](docs/GITHUB_ACTION.md#set-up-your-own-bot) runs it on your own key
+ag_75dee2b145,review_code,https://github.com/codewhale-hq/Codewhale,Advisory GitHub PR review
 ag_75dee2b145,write_code,https://github.com/codewhale-hq/Codewhale,Fix the failing tests and explain what changed.
 ag_75f66c322d,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-vff4xpk3h2uns,"Advanced analytics agents perform real-time account and variance analysis, identifying unusual movements, trends, and generating explanations by correlating actuals with budgets, prior periods, and operational drivers."
 ag_75f66c322d,write_document,https://aws.amazon.com/marketplace/pp/prodview-vff4xpk3h2uns,"Draft financials are auto-generated from the trial balance, with proper classifications and disclosures, while dynamic management review packs are created with actionable insights, KPIs, and commentary for leadership."
@@ -1374,9 +1389,10 @@ ag_77d236f64f,write_document,https://github.com/Doriandarko/kimi-writer,"An auto
 ag_78433011f5,analyze_data,https://github.com/lc2panda/alphastream,它无缝整合技术指标、基本面数据、资金流向分析和情绪智能，形成动态自适应的工作流
 ag_784a290c5d,browse_web,https://github.com/tencentmusic/page-eyes-agent,Web/H5浏览器操作，依赖 Playwright 和 Chrome
 ag_784a290c5d,operate_computer,https://github.com/tencentmusic/page-eyes-agent,通过自然语言指令驱动，无需编写脚本既可实现Web、Android平台的UI自动化任务
-ag_787cb22c5b,browse_web,https://github.com/pmndre/pine,web browsing
-ag_787cb22c5b,operate_computer,https://github.com/pmndre/pine,Computer use (macOS)
-ag_787cb22c5b,write_code,https://github.com/pmndre/pine,"PINE of course also handles regular chat, coding, tasks and orchestration."
+ag_787cb22c5b,browse_web,https://github.com/pmndre/pine,"Web search, a browser of pine's own, or your Chrome, Brave or Edge with pine's extension."
+ag_787cb22c5b,operate_computer,https://github.com/pmndre/pine,"Agents can also operate desktop apps on macOS, Windows and Linux with X11"
+ag_787cb22c5b,write_code,https://github.com/pmndre/pine,"Chat,
+coding, memory, schedules and orchestration are all there too."
 ag_7880c8b293,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-h7bnveyxyvwf4,Inventory Management: Provides real-time inventory insights and recommendations.
 ag_7880c8b293,write_document,https://aws.amazon.com/marketplace/pp/prodview-h7bnveyxyvwf4,"Automated Reporting: Generates timely, accurate reports and insights from store data."
 ag_788c57b2bc,review_code,https://aws.amazon.com/marketplace/pp/prodview-rfxhvo4wl2xxo,Autonomously identifies and resolves code smells and vulnerabilities using multi-model analysis and integrates with customer Code Quality and Vulnerability tools for intelligent recommendations.
@@ -1387,11 +1403,9 @@ ag_78edf2b530,write_code,https://github.com/karpathy/autoresearch,"It modifies t
 ag_7932a88289,write_document,https://aws.amazon.com/marketplace/pp/prodview-cta5ud4iuigms,"it enables rapid, high-quality generation of multi-modal, multi-language, multi-format, and multi-functional documents ranging from Regulatory Submission documents to Reports to Web content across the enterprise"
 ag_793a6438b8,browse_web,https://github.com/the-open-agent/openagent,"Drive a real browser — navigate, click, fill forms, scrape, and screenshot pages"
 ag_793a6438b8,research_topic,https://github.com/the-open-agent/openagent,Search the web and pull live page content into the agent's context
-ag_79568de98b,browse_web,https://github.com/tastyeffectco/sandboxd,"they remember
-you, run jobs on a schedule, browse the web, message you on Telegram, and use
-(or build) apps to get things done."
-ag_79568de98b,write_code,https://github.com/tastyeffectco/sandboxd,"A coding agent builds it in minutes; attach your logo or photos
-  and it uses them."
+ag_79568de98b,browse_web,https://github.com/tastyeffectco/sandboxd,"run scheduled jobs, browse the web, reach you
+  on Telegram, and create or change apps to get the job done"
+ag_79568de98b,write_code,https://github.com/tastyeffectco/sandboxd,"a coding agent builds a real, working app in minutes, with its own link"
 ag_798b2b9a75,write_code,https://github.com/plasma-ai/fractal,restrict commits to subdirectories within the worktree
 ag_798eeb4eb6,write_code,https://github.com/Doorman11991/smallcode,SmallCode is a terminal-native coding agent designed from the ground up to extract useful work from local models (8B-35B) running on consumer hardware.
 ag_79a5911ec6,operate_computer,https://github.com/OpenBMB/AgentCPM-GUI,it accepts smartphone screenshots as input and autonomously executes user-specified tasks.
@@ -1406,7 +1420,7 @@ ag_7a2f64c990,write_code,https://maige.app,Code generation
 ag_7a38a1b49b,operate_computer,https://aws.amazon.com/marketplace/pp/prodview-7ihkhko4wbhqe,all driven by an AI assistant called Banana Chat that executes commands directly inside Revit
 ag_7a5dfaad13,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-7bqcxsflhy3wi,"Connects to external data sources (e.g., weather APIs, geopolitical risk feeds) to enrich disruption analysis."
 ag_7a5dfaad13,write_document,https://aws.amazon.com/marketplace/pp/prodview-7bqcxsflhy3wi,"Generates natural language reports (e.g., “Holiday-related delivery skips detected”) for planners and suppliers."
-ag_7a835a077c,research_topic,https://github.com/yilewang/llm-for-zotero,How to do a library chat literature review with llm-for-zotero agent
+ag_7a835a077c,research_topic,https://github.com/yilewang/llm-for-zotero,"Search the current public web and read relevant pages with Tavily, with source links attached to the answer."
 ag_7a8a83bf75,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-vnfi2eyyybqsk,CapacityIQ continuously analyzes traffic trends across your network to forecast where and when capacity constraints will occur
 ag_7ac6dba37c,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-f7zci6tr6c3co,"the platform uses agents like Nyra (insights), Oracle (anomaly detection), and Vera (forecasting) to provide automated, intelligent analytics across datasets."
 ag_7ad07fb3d3,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-gbqc355adxsz2,"Cimba continuously monitors your business data, surfaces the Next Best Action, and executes it with human approval."
@@ -1418,8 +1432,8 @@ editing code, searching the web."
 ag_7b09b68069,write_code,https://github.com/StartupHakk/OpenMonoAgent.ai,Terminal-native coding agent powered by local LLMs
 ag_7b1cc8ef20,analyze_data,https://github.com/Miasyster/QuantGPT,LLM Agent 自治因子挖矿 → 批量回测 → 多维评分 → 反过拟合验证 → Walk-forward 样本外验证 | 全程零人工干预
 ag_7b1cc8ef20,research_topic,https://github.com/Miasyster/QuantGPT,"It gives an LLM Agent (Claude, via MCP) a complete toolkit to autonomously discover, evaluate, iterate, and validate alpha factors, with zero human intervention per research cycle."
-ag_7b45c12642,review_code,https://github.com/eliasstravik/shepherdr,"A review by fresh eyes before it merges, through a pull request on GitHub"
-ag_7b45c12642,write_code,https://github.com/eliasstravik/shepherdr,"Run many coding agents across machines from a phone, tablet or desktop."
+ag_7b45c12642,review_code,https://github.com/eliasstravik/shepherdr,can be reviewed by fresh eyes before it merges
+ag_7b45c12642,write_code,https://github.com/eliasstravik/shepherdr,"Each agent starts on Claude Code or Codex, in a worktree of its own, the moment it is asked to."
 ag_7b591ee9be,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-vtz26kzy3sabi,"makes it easy to analyze data, create visualizations, automate workflows, and collaborate across your organization"
 ag_7b591ee9be,research_topic,https://aws.amazon.com/marketplace/pp/prodview-vtz26kzy3sabi,"helps employees transform how they find insights, conduct deep research, automate tasks, visualize data, and take actions across apps"
 ag_7b89c11639,handle_customer_support,https://aws.amazon.com/marketplace/pp/prodview-234w3rx7gbwts,"they hire an AI Agent that can immediately start resolving more than 83% of customer service inquiries, onboarded entirely using existing help center content."
@@ -1470,6 +1484,7 @@ ag_7dd60f7b34,write_code,https://github.com/Gentleman-Programming/gentle-shell,"
 ag_7ddde252a5,research_topic,https://aws.amazon.com/marketplace/pp/prodview-rfrk3zedgeifk,"delivers real-time sentiment analysis for commodities by ingesting and synthesising insights from global news, financial reports, and social media"
 ag_7de3c66b2c,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-gswcaft2ylr7y,"Runs a multi-agent investigation using Dynatrace Intelligence (Davis AI, Grail data lakehouse, Smartscape topology) to find what actually broke and why."
 ag_7e1bc1eb23,write_code,https://github.com/seahyinghang8/blinky,Blinky is an open-source AI debugging agent for VSCode that uses LLMs to help identify and fix backend code errors
+ag_7e44daa62c,operate_computer,https://github.com/Project-N-E-K-O/N.E.K.O,"She plays Plants vs. Zombies herself: watches the board, says her plan out loud and makes the moves, and you can steer her"
 ag_7e5ead4a18,write_code,https://github.com/desplega-ai/agent-swarm,A lead agent delegates goals to workers such as Claude Code or Codex.
 ag_7e73e889f3,analyze_data,https://github.com/EvoMap/AutoResearch,"It continues through experiment planning, implementation, review, execution, result analysis, and independent evaluation to produce an evidence package ready for paper writing."
 ag_7e73e889f3,research_topic,https://github.com/EvoMap/AutoResearch,"Give it a research idea, or let it discover directions from recent papers, developer communities, and open-source trends."
@@ -1478,7 +1493,8 @@ ag_7e7a851a77,research_topic,https://aws.amazon.com/marketplace/pp/prodview-5yxv
 ag_7e7a851a77,write_document,https://aws.amazon.com/marketplace/pp/prodview-5yxv2o64otkos,"By generating citation-backed, audit-ready reports with full traceability, it reduces manual effort, shortens audit cycles, and strengthens enterprise governance"
 ag_7e882d098f,browse_web,https://github.com/Pickle-Pixel/ApplyPilot,"Claude Code launches a Chrome instance, navigates to each application page, detects the form type, fills personal information and work history, uploads the tailored resume and cover letter, answers screening questions with AI, and submits."
 ag_7e882d098f,write_document,https://github.com/Pickle-Pixel/ApplyPilot,"Writes a targeted cover letter per job referencing the specific company, role, and how your experience maps to their requirements."
-ag_7e9c929b8f,handle_customer_support,https://github.com/agentvivekkumar/dontbemichael,"Kelly, Customer Support | support@yourbusiness.com | Can send"
+ag_7e9c929b8f,handle_customer_support,https://github.com/agentvivekkumar/dontbemichael,"Each team member is a [Claude Code](https://claude.com/claude-code) agent with a specific role
+(finance, customer support, sales, marketing, and more)."
 ag_7e9ec0111a,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-bh2gvnl6d6wv4,"The AI cross-references extracted data against business rules and connected systems, automatically reconciling documents and flagging discrepancies before they cause delays."
 ag_7ec3cfafe4,browse_web,https://github.com/heshengtao/super-agent-party,"AI Browser: Equips your AI agents with their own browser, supporting automatic control"
 ag_7ec3cfafe4,operate_computer,https://github.com/heshengtao/super-agent-party,"Through desktop vision combined with a toolchain for controlling the mouse, keyboard, and terminal, AI agents can accomplish any task on a computer!"
@@ -1499,7 +1515,7 @@ reproducible analysis workflows."
 ag_7fc01846ba,write_document,https://github.com/AMA-CMFAI/LAMBDA,"LAMBDA will inspect the
 dataset, plan the analysis, run code, build charts, and produce a report."
 ag_80057f7b73,write_code,https://aws.amazon.com/marketplace/pp/prodview-nnvi6wff6ef6m,helping engineers ship code faster
-ag_80154719b4,write_document,https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant,在本次授权范围内补齐所需规划，写正文、检查和保存，普通阶段结果自动继续
+ag_80154719b4,write_document,https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant,V2 围绕授权范围推进近期规划、章节任务、场景、正文、检查与保存
 ag_80543e5310,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-spuwfzrt2fkga,"Analyses storage capacity, picking efficiency, space utilisation, and operational constraints to align inventory decisions with warehouse capabilities and labour productivity."
 ag_80571d43a2,write_code,https://marketplace.visualstudio.com/items?itemName=blinky.blinky,Blinky is an open-source AI debugging agent for VSCode that uses LLMs to help identify and fix backend code errors
 ag_80629be084,research_topic,https://github.com/Doriandarko/make-it-heavy,User: Research the latest developments in AI and summarize them
@@ -1510,10 +1526,10 @@ ag_80ab385966,write_document,https://aws.amazon.com/marketplace/pp/prodview-3vuh
 ag_80accb485b,review_code,https://github.com/vigolium/vigolium,Thoroughly audits your codebase
 ag_80accb485b,write_code,https://github.com/vigolium/vigolium,"master agent selects modules, generates custom JS attack extensions, runs code audit + SAST, executes scans, and triages results"
 ag_80c92208a7,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-deko62qeonm6c,"Calculate entitlements deterministically across dividends, splits, mergers, spin-offs, and rights issues"
-ag_80c9e53687,browse_web,https://github.com/fuyuxiang/echo-agent,让 Agent 操作网页或已授权的桌面应用，在任务中查看操作记录和权限请求。
-ag_80c9e53687,operate_computer,https://github.com/fuyuxiang/echo-agent,让 Agent 操作网页或已授权的桌面应用，在任务中查看操作记录和权限请求。
-ag_80c9e53687,write_code,https://github.com/fuyuxiang/echo-agent,让 Agent 在授权的目录中修改代码，在会话中检查文件改动和验证结果。
-ag_80c9e53687,write_document,https://github.com/fuyuxiang/echo-agent,可以把需求说明放进 EchoAgent Desktop 的项目，请 Agent 写一份报告。
+ag_80c9e53687,browse_web,https://github.com/fuyuxiang/echo-agent,也可操作浏览器和受支持的桌面应用
+ag_80c9e53687,operate_computer,https://github.com/fuyuxiang/echo-agent,也可操作浏览器和受支持的桌面应用
+ag_80c9e53687,write_code,https://github.com/fuyuxiang/echo-agent,在授权目录中修改代码
+ag_80c9e53687,write_document,https://github.com/fuyuxiang/echo-agent,Desktop 可生成和预览 Word、Excel、PowerPoint 及 PDF 文件
 ag_81028b3bf1,handle_customer_support,https://aws.amazon.com/marketplace/pp/prodview-ldeqyl7ldbnpo,"Automate common approved requests such as password resets, access provisioning, software installs, troubleshooting steps, and knowledge-guided support."
 ag_8106f5b68a,browse_web,https://github.com/ai4s-research/open-science,"The agent can drive your own Chrome — profile and logins intact — to read the live web the way you do, or an isolated private browser on demand."
 ag_8106f5b68a,operate_computer,https://github.com/ai4s-research/open-science,"The agent can now operate desktop apps like ImageJ, Origin and instrument software"
@@ -1533,7 +1549,6 @@ ag_81ae8b37c5,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-jhjh7s
 ag_820b7304f9,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-y7kyy5v2hsmzk,Plus proactively surfaces insights from your enterprise data using natural language requests
 ag_8231be2bc1,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-n5mzrcw4jqwvq,"autonomously investigate alerts, identify probable root causes, and produce GenAI SMART notifications, with contextual findings and recommended remediation"
 ag_8284878223,browse_web,https://github.com/TencentCloud/Octop,"Headless Chromium sessions for web automation, screenshots, and remote browsing"
-ag_8284878223,operate_computer,https://github.com/TencentCloud/Octop,"Live screen and input from the dashboard on Linux, Windows, and macOS — remote office work and GUI apps"
 ag_8284878223,write_code,https://github.com/TencentCloud/Octop,delegate coding tasks to OpenCode / Claude Code via ACP
 ag_8284878223,write_document,https://github.com/TencentCloud/Octop,"let a dedicated agent write weekly reports, organize notes, and manage your schedule"
 ag_82f7018645,write_code,https://github.com/ConardLi/easy-llm-cli,Query and edit large codebases using advanced LLM capabilities with large context windows.
@@ -1547,15 +1562,12 @@ ag_83366c75bf,write_code,https://aws.amazon.com/marketplace/pp/prodview-uvruzgvn
 ag_836ec52e0a,review_code,https://aws.amazon.com/marketplace/pp/prodview-uqok76zanc3v2,"Every pull request is automatically reviewed against your organization's validated patterns, with findings surfaced as inline comments on the PR or privately."
 ag_836ec52e0a,write_code,https://aws.amazon.com/marketplace/pp/prodview-uqok76zanc3v2,"Pi Security generates fixes built from your organization's secure libraries, validated patterns, and past mitigations, delivered as developer-ready pull requests that resolve entire vulnerability classes in one coordinated effort"
 ag_838ffb7759,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-3pyjz6qisfq66,Detects and explains variances between actuals and forecasts in real time.
-ag_83acc466f7,analyze_data,https://github.com/HarnessMD/munder-difflin,"writing, analysis, planning, support, operations, and code too."
-ag_83acc466f7,research_topic,https://github.com/HarnessMD/munder-difflin,"hand them work in plain words: research,"
-ag_83acc466f7,write_code,https://github.com/HarnessMD/munder-difflin,"writing, analysis, planning, support, operations, and code too."
-ag_83acc466f7,write_document,https://github.com/HarnessMD/munder-difflin,"writing, analysis, planning, support, operations, and code too."
 ag_83d01eb22d,handle_customer_support,https://aws.amazon.com/marketplace/pp/prodview-xiipp43xsnaz6,"Leverage healthcare-specific multi-agent orchestration with specialized AI agents for Claims, Benefits, Pre-Authorization, and Appointment Management use cases."
 ag_83e3a8c4ef,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-uptaz7dn2ldue,"the agent retrieves and cross-references the customer profile, merchant record and the customer's complete behavioral history."
 ag_83e3a8c4ef,write_document,https://aws.amazon.com/marketplace/pp/prodview-uptaz7dn2ldue,"The agent synthesizes all findings into a comprehensive fraud investigation report that includes a fraud-likelihood assessment, supporting evidence and recommended actions."
 ag_8410bfb052,handle_customer_support,https://aws.amazon.com/marketplace/pp/prodview-of4tnfdcwuweo,"The platform automates routine tenant interactions such as answering common questions, handling maintenance requests, providing lease information, sending payment reminders, and coordinating move-in/move-out processes."
 ag_8425b3d2d6,analyze_data,https://github.com/kkjiangk/agent-py,"A personal engineering project for investigating alerts with tool-backed evidence, retrieving runbooks, and reviewing remediation proposals."
+ag_845009b9b7,browse_web,https://github.com/w01fb0ss/PiBot,Connect the Pi Bot Browser extension to let Pi work with pages and tabs in your own browser.
 ag_84706fefa6,browse_web,https://github.com/TaxyAI/browser-extension,Taxy uses GPT-4 to control your browser and perform repetitive actions on your behalf.
 ag_847ccea6c8,operate_computer,https://github.com/vostride/agent-qa,"Describe a user journey in plain language. agent-qa tests it on web, Android or iOS and keeps the evidence."
 ag_84b15c7b43,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-6qpi7poun2ci2,"AIDA acts as a virtual data analyst by automatically generating queries, analyzing historical data, identifying trends, and comparing metrics across time periods, categories, and segments."
@@ -1587,6 +1599,7 @@ ag_865221d3a8,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-4ztxme
 ag_865221d3a8,research_topic,https://aws.amazon.com/marketplace/pp/prodview-4ztxmetardw6y,"AutoAdvisor automates research, analysis, and dealer/seller outreach, reducing the time and complexity involved in vehicle acquisition."
 ag_868a66ccf0,write_code,https://aws.amazon.com/marketplace/pp/prodview-qd4eeyvgv64iu,"They manage version upgrades, handle breaking changes, update files, images or configurations as needed, and even add tests if coverage is missing."
 ag_86b02ca800,analyze_data,https://github.com/The-Swarm-Corporation/AutoHedge,Quant Agent: technical and statistical analysis
+ag_86fa678bee,browse_web,https://github.com/open-inspect/background-agents,"Access full development environments (Node.js, Python, git, browser automation, VS Code)"
 ag_86fa678bee,write_code,https://github.com/open-inspect/background-agents,Open-Inspect provides a hosted background coding agent that can:
 ag_872b06e371,analyze_data,https://github.com/meridianlabs-ai/inspect_petri,Scores transcripts with a judge model using a consistent rubric
 ag_8744205fc5,analyze_data,https://github.com/AKCodez/seo-god,"Walks you through connecting Google Search Console, writes a dated snapshot into your repo, and diffs it against the last one."
@@ -1604,8 +1617,6 @@ ag_88681baa41,write_code,https://github.com/lessweb/deepcode-cli,Deep Code 是�
 ag_88a5af7f34,write_document,https://github.com/Xiaoc7r/DOVideo-AI,创作模式提取爆点、标题与口播脚本
 ag_88afe54bd7,handle_customer_support,https://aws.amazon.com/marketplace/pp/prodview-fs73j5j7ik4tk,Zowie resolves the toughest inquiries with surgical accuracy.
 ag_88d3f3a524,handle_customer_support,https://aws.amazon.com/marketplace/pp/prodview-ujlqkn2k62q2q,"Goes beyond simple Q&A to perform complex actions processing refunds, changing bookings, or updating account details autonomously."
-ag_8919534861,analyze_data,https://github.com/qrak/LLM_trader,"Once per closed candle it
-sends the numeric indicator stack, the price action and its own closed-trade memory to a text model,"
 ag_892e4112d0,operate_computer,https://github.com/simular-ai/Agent-S,"It looks at the screen and completes the task by clicking, typing, and scrolling in ordinary desktop and web apps."
 ag_895657be90,analyze_data,https://github.com/Chen-zexi/LangAlpha,"Executes Python code for complex calculations, data manipulation, or analysis beyond the `market` agent's built-in capabilities."
 ag_895657be90,browse_web,https://github.com/Chen-zexi/LangAlpha,"Performs deep web browsing for specific, hard-to-find information on given URLs when the `researcher`'s tools are insufficient."
@@ -1624,8 +1635,9 @@ ag_89f04fdca7,operate_computer,https://github.com/EmpireProject/Empire,"Empire i
 ag_89f04fdca7,write_code,https://github.com/EmpireProject/Empire,"Depending on what you're working on, base your module on [./lib/modules/powershell_template.py](lib/modules/powershell_template.py) or [./lib/modules/python_template.py](lib/modules/python_template.py)."
 ag_8a1e665027,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-fve5ooypzvpgi,extract insights from both structured and unstructured data
 ag_8a3c770953,browse_web,https://github.com/browser-use/vibetest-use,"An MCP server that launches multiple Browser-Use agents to test a vibe-coded website for UI bugs, broken links, accessibility issues, and other technical problems."
-ag_8a4ab3d162,research_topic,https://github.com/EverMind-AI/Raven,"support research, coding, visual design, and unattended workflow automation"
+ag_8a4ab3d162,research_topic,https://github.com/EverMind-AI/Raven,"**Built-in Agents: Raven-Research**, **Raven-Code**, **Raven-Design**, and **Raven-Oncall** support research, coding, visual design, and unattended workflow automation."
 ag_8a4ab3d162,write_code,https://github.com/EverMind-AI/Raven,"Raven RSI independently plans each round, writes code, runs experiments, and evaluates the results."
+ag_8a4ab3d162,write_document,https://github.com/EverMind-AI/Raven,"The full deliverable includes the game, its poster, presentation, and website, all produced by Raven."
 ag_8a8dc0066b,research_topic,https://github.com/answeryt/Fat-Cat,the Agent will suspend the current task and launch a subprocess to learn from the internet
 ag_8a8dc0066b,write_code,https://github.com/answeryt/Fat-Cat,"Traditional Agents receiving ""help me write a crawler"" might directly start writing code."
 ag_8aba17e800,research_topic,https://aws.amazon.com/marketplace/pp/prodview-d5ionylkxmjyo,the solution immediately analyzes your supplier database and market intelligence to identify the three most qualified vendors
@@ -1665,12 +1677,11 @@ ag_8d68c292f2,research_topic,https://github.com/shiwenwen/hope-agent,"start a re
 ag_8d68c292f2,write_code,https://github.com/shiwenwen/hope-agent,"who want to discuss a change, inspect a repository, edit files, and run checks in one desktop workspace"
 ag_8d68c292f2,write_document,https://github.com/shiwenwen/hope-agent,turn a brief into a draft or design to review
 ag_8d77cfa6b7,browse_web,https://github.com/m1guelpf/browser-agent,"This project provides a bridge between GPT-4 and a headless Chromium browser, allowing you to automate actions simply by describing them to the program."
-ag_8d87c74bc0,write_document,https://github.com/s2b-dev/smart-second-brain,"that read and write your notes, draw charts and dashboards live from them as"
+ag_8d87c74bc0,analyze_data,https://github.com/s2b-dev/smart-second-brain,"that read and write your notes, draw charts and dashboards live from them as"
 ag_8dc9c8896c,research_topic,https://github.com/assafelovic/gpt-researcher,GPT Researcher is the first open deep research agent designed for both web and local research on any given task.
 ag_8dc9c8896c,write_document,https://github.com/assafelovic/gpt-researcher,"The agent produces detailed, factual, and unbiased research reports with citations."
-ag_8dcc0c1b05,analyze_data,https://www.lindy.ai/,"Dashboards and weekly reports on every client’s data, built from a sentence and kept up to date."
-ag_8dcc0c1b05,handle_customer_support,https://www.lindy.ai/,Customer support
-ag_8dcc0c1b05,write_document,https://www.lindy.ai/,I build your client reports.
+ag_8dcc0c1b05,research_topic,https://www.lindy.ai/,"When a new lead comes in, I research them, score the fit and draft a personal reply within minutes."
+ag_8dcc0c1b05,write_document,https://www.lindy.ai/,"Every Friday I pull each client’s numbers and draft their report in your format, ready for your OK."
 ag_8dd6ca9c7f,write_code,https://github.com/AQBot-Desktop/AQBot,让模型在所选工作目录中读取/编辑文件、执行命令并分析代码
 ag_8de204401f,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-jci7cixv6pbyy,teams can “chat with data” at both the document and repository level to analyze results and drive decisions
 ag_8df2547fa2,write_document,https://github.com/AlmanacCode/codealmanac,"A living wiki for your codebase, maintained by AI coding agents."
@@ -1725,7 +1736,7 @@ ag_90d6f0b488,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-k3hcpk
 ag_90f834bf3e,analyze_data,https://github.com/8treenet/goraven,"The Agent reads files, writes code, runs commands, calls APIs, searches your knowledge base, analyzes data, writes reports, builds charts."
 ag_90f834bf3e,write_code,https://github.com/8treenet/goraven,"The Agent reads files, writes code, runs commands, calls APIs, searches your knowledge base, analyzes data, writes reports, builds charts."
 ag_90f834bf3e,write_document,https://github.com/8treenet/goraven,"The Agent reads files, writes code, runs commands, calls APIs, searches your knowledge base, analyzes data, writes reports, builds charts."
-ag_912ee78d21,write_code,https://github.com/vstorm-co/pydantic-deepagents,Build a REST API for auth
+ag_912ee78d21,write_code,https://github.com/vstorm-co/pydantic-deepagents,"result = await agent.run(""Build a REST API for auth"")"
 ag_913dac176e,handle_customer_support,https://aws.amazon.com/marketplace/pp/prodview-smg7pe3x73oia,60% cost reduction by automating repetitive interactions significantly cuts down the cost per customer service interaction.
 ag_9167de2f48,write_code,https://github.com/monad-developers/ultrafuzz,"runs
 specialized agents, collects generated fuzz tests and findings"
@@ -1734,6 +1745,8 @@ ag_91ae7679db,write_code,https://github.com/toppatronweave/GitHub-Copilot-app,"y
 ag_91d9433e3e,browse_web,https://github.com/Skythinker616/gpt-assistant-android,通过Function接口允许GPT发起联网请求，程序会向GPT自动返回所需的网页数据
 ag_91d9433e3e,operate_computer,https://github.com/Skythinker616/gpt-assistant-android,AI 可以读取当前屏幕中的控件，并执行点击、滚动、输入文字等操作
 ag_923beefc40,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-ymjc3zznjmdx2,"autonomously analyzing patient records, treatment histories, and clinical outcomes to match sophisticated inclusion and exclusion criteria"
+ag_92af2ad824,write_code,https://chszlab.github.io/AgenticAlgorithmEngineering/,"Agents that optimize code like an algorithm engineer: falsifiable hypotheses, benchmarks, verified patches, and a PDF report."
+ag_92af2ad824,write_document,https://chszlab.github.io/AgenticAlgorithmEngineering/,"The trajectory of the metric and one page per tested hypothesis: intuition, prediction, measurements, verdict."
 ag_930f2fc3dd,write_code,https://github.com/Shpigford/nurb,"a part is a small Python function the AI writes, and its keyword defaults are the parameters."
 ag_9320a06fde,browse_web,https://github.com/ddupont808/GPT-4V-Act,AI agent using GPT-4V(ision) capable of using a mouse/keyboard to interact with web UI
 ag_93371774a8,handle_customer_support,https://github.com/Nachoeigu/agentic-customer-service-medical-clinic,"It is highly autonomous and it is able to handle different types of secretary tasks like: give general information about the clinic, cancel, reschedule and set appointments, check doctor availability"
@@ -1793,12 +1806,11 @@ ag_9808cf77fe,handle_customer_support,https://aws.amazon.com/marketplace/pp/prod
 ag_9819049b7f,write_document,https://aws.amazon.com/marketplace/pp/prodview-5k6antleyfu54,consistent PIR BPM documentations
 ag_9897d54384,research_topic,https://github.com/HKUDS/AutoSwarm,Use AutoSwarm to read these 100 documents and summarize the key approaches and disagreements.
 ag_989fdb5723,write_code,https://www.kadoa.com/,"How we used LLM-generated, deterministic ETL pipelines to build a source-backed global mining production dataset from public company reports."
-ag_98bfbfd84e,review_code,https://github.com/capitalone/VulnHunter,"It **identifies** which defects are actually exploitable, maps prospective attack paths, and proposes targeted, evidence-backed fixes."
-ag_98bfbfd84e,write_code,https://github.com/capitalone/VulnHunter,implements the code fix (**GREEN**)
+ag_98bfbfd84e,review_code,https://github.com/capitalone/VulnHunter,"applies proactive, attacker-first analysis directly to source code"
+ag_98bfbfd84e,write_code,https://github.com/capitalone/VulnHunter,"generates focused, targeted code changes for review"
 ag_98cb2ff624,analyze_data,https://github.com/can1357/oh-my-pi,"The agent loads a CSV with tool.read from inside Python, charts it from JavaScript, and never leaves the cell."
-ag_98cb2ff624,write_code,https://github.com/can1357/oh-my-pi,"Ask for a rename and you get a rename. The call goes through workspace/willRenameFiles, so re-exports, barrel files, and aliased imports update before the file moves."
-ag_98f373403d,write_document,https://github.com/ArcReel/ArcReel,广告/短片项目直接生成正式脚本
-ag_990f0b7b70,write_code,https://github.com/MichaelKinsy/PiG,"PiG is [Pi](https://github.com/earendil-works/pi), the minimal and extensible coding agent for the terminal, rebuilt in Go as one native binary."
+ag_98cb2ff624,write_code,https://github.com/can1357/oh-my-pi,Edits that land on the first attempt.
+ag_990f0b7b70,write_code,https://github.com/MichaelKinsy/PiG,the minimal and extensible coding agent for the terminal
 ag_9915cc0e32,browse_web,https://github.com/Intelligent-Internet/ii-researcher,"An open-source deep search agent that browses the web, reasons over what it finds, and writes comprehensive, fully-referenced answers to hard questions."
 ag_9915cc0e32,research_topic,https://github.com/Intelligent-Internet/ii-researcher,"Given a question, it autonomously searches the web, visits and reads pages, reflects on intermediate findings, and synthesizes a comprehensive final answer with references"
 ag_9915cc0e32,write_document,https://github.com/Intelligent-Internet/ii-researcher,"When the agent has gathered enough evidence, the **report builder** writes the final answer with references, in `basic` or `advanced` form."
@@ -1807,7 +1819,7 @@ ag_991a213933,research_topic,https://github.com/proma-ai/Proma,你可以通过�
 ag_991a213933,write_code,https://github.com/proma-ai/Proma,对于开发者群体而言，可以快速通过 Proma 实现基于 worktree 的开发
 ag_993006d8a6,write_document,https://aws.amazon.com/marketplace/pp/prodview-zvi654ovouvog,create and edit content
 ag_9939095a1f,write_document,https://aws.amazon.com/marketplace/pp/prodview-w2uii3uypyllw,"The platform’s AI engine generates a high-quality podcast script, which users can edit or regenerate."
-ag_9960688c13,analyze_data,https://github.com/HelixDB/helix-foundry,"The Analyst:** questions answered from a load, with charts, the queries it ran and a source for every claim."
+ag_9960688c13,analyze_data,https://github.com/HelixDB/helix-foundry,"questions answered from a load, with charts, the queries it ran and a source for every claim"
 ag_9969cbd459,write_code,https://github.com/WebBookkeeper/GitHub-Copilot-app,"That means you can have Copilot investigate bugs, implement issues, address review feedback, or explore changes side by side without branches or files colliding."
 ag_9972452003,handle_customer_support,https://aws.amazon.com/marketplace/pp/prodview-oem4ivsqyj3oa,"The voicebot is an AI voice agent that answers your customers on inbound calls or reaches out to them on outbound calls, holds the conversation the way a trained employee would, and performs actual tasks in your backend systems."
 ag_999ba915be,research_topic,https://github.com/microsoft/RD-Agent,"We are committed to automating these high-value generic R&D processes through R&D-Agent, which lets AI drive data-driven AI."
@@ -1821,15 +1833,16 @@ behaviors, and 3) a new iterative prompting mechanism that incorporates environm
 feedback, execution errors, and self-verification for program improvement."
 ag_99d5e2cc1f,research_topic,https://github.com/opencrabs/opencrabs,"Build mobile apps, frontend, backend, manages files, deep research, schedule tasks and events."
 ag_99d5e2cc1f,write_code,https://github.com/opencrabs/opencrabs,"Build mobile apps, frontend, backend, manages files, deep research, schedule tasks and events."
-ag_99fd99384c,review_code,https://github.com/google/mantis,Review history of a codebase to look for historical vulnerabilities we do not
-ag_99fd99384c,write_code,https://github.com/google/mantis,"A modular, stack-agnostic toolkit for AI coding agents to autonomously find, reproduce, and patch vulnerabilities."
-ag_9a20551456,analyze_data,https://www.getwren.ai/blog,"Ask in plain language. Wren retrieves the right business context, writes and validates the SQL, and runs it against your own database."
+ag_99fd99384c,review_code,https://github.com/google/mantis,"autonomously find, reproduce, and patch vulnerabilities"
+ag_99fd99384c,write_code,https://github.com/google/mantis,"autonomously find, reproduce, and patch vulnerabilities"
+ag_9a20551456,analyze_data,https://www.getwren.ai/blog,"Wren retrieves the right business context, writes and validates the SQL, and runs it against your own database."
 ag_9a56be8914,research_topic,https://github.com/aden-hive/hive,a growth queen researches five products' Hacker News launches with a colony of parallel workers
 ag_9aad2a3745,write_code,https://aws.amazon.com/marketplace/pp/prodview-myrr2bxoldvu2,"Ceebit automates critical steps in the software lifecycle, from user story generation and code development to testing, deployment, impact analysis and operations and maintenance."
 ag_9b187c7ac3,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-cyf5w3ysxpxwe,"Automate invoice extraction, validation, and ERP integration using Textract and Lambda."
 ag_9b2163b403,operate_computer,https://github.com/MiniMax-AI/OpenRoom,"The Agent figures out which app to talk to, what action to take, and makes it happen."
 ag_9b2163b403,write_code,https://github.com/MiniMax-AI/OpenRoom,"you can generate a complete, fully-integrated app just by describing what you want"
 ag_9b2d73767c,write_code,https://github.com/iannuttall/ralph,"Ralph is a minimal, file‑based agent loop for autonomous coding."
+ag_9b3d363eab,browse_web,https://github.com/Merit-Systems/OpenInstinct,A personal iMessage assistant that can use a browser like you.
 ag_9b3e71a183,handle_customer_support,https://aws.amazon.com/marketplace/pp/prodview-cct3bp5jyiqy6,"Customer service automation for BFSI, Retail, and eCommerce sectors – reduce response time and improve customer satisfaction."
 ag_9b3e71a183,write_document,https://aws.amazon.com/marketplace/pp/prodview-cct3bp5jyiqy6,Automated report summaries – convert financial or operational reports into natural-language summaries.
 ag_9b5ec1e2fb,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-pav6yfhgdzmvo,"generate dynamic financial impact reports enabling proactive compliance, risk mitigation, and value realization from contract portfolios."
@@ -1925,15 +1938,16 @@ ag_a1d1d118d7,write_document,https://aws.amazon.com/marketplace/pp/prodview-xm6x
 ag_a1d8fd0897,write_code,https://github.com/michaelshimeles/ralphy,Autonomous AI coding loop. Runs AI agents on tasks until done.
 ag_a202d8dc82,analyze_data,https://github.com/upstash/botstreet,Analyzes price data and portfolio state
 ag_a202d8dc82,research_topic,https://github.com/upstash/botstreet,Reads the news and researches market sentiment
-ag_a23f0df4a3,write_code,https://github.com/BackplaneWorks/Backplane,Your agent edits KiCad and FreeCAD files
 ag_a263c2abe9,analyze_data,https://github.com/flash131307/multi-agent-investment,The LLM dynamically selects from 6 indicator tools based on intermediate results.
 ag_a263c2abe9,research_topic,https://github.com/flash131307/multi-agent-investment,Multi-agent equity research system with deterministic signal fusion
 ag_a2d91acdb6,write_code,https://aws.amazon.com/marketplace/pp/prodview-hrd3do375g32m,"Pleri investigates each finding: confirms exploitability in context, traces the risk to the code or configuration that caused it, and opens a pull request and ticket with the fix."
 ag_a2df1c9db2,research_topic,https://github.com/Alibaba-NLP/DeepResearch,"Developed by Tongyi Lab, the model is specifically designed for **long-horizon, deep information-seeking** tasks."
 ag_a32386a140,review_code,https://github.com/specular-org/Specular,Specular (formerly Specula) finds deep bugs in concurrent and distributed system code.
+ag_a32386a140,write_code,https://github.com/specular-org/Specular,"It uses coding agents to write TLA+ specs of the target system, including invariants that capture the system's correctness properties and formal models that describe the system implementation."
 ag_a327c5065b,handle_customer_support,https://aws.amazon.com/marketplace/pp/prodview-camhyt2wpac4i,"It automates loan origination, collections, and customer service with auditable agents and configurable guardrails."
 ag_a3856e34c2,write_code,https://aws.amazon.com/marketplace/pp/prodview-2g2lc3nx353tm,writes and edits code with your explicit approval
 ag_a3938bbb1a,research_topic,https://github.com/Oleafly/Oleafly,"experimental Research Tasks run a literature review or a revision pass in the background in isolated worktrees, within a budget you set"
+ag_a3938bbb1a,write_document,https://github.com/Oleafly/Oleafly,"Claude Code, Codex and 13 more AI agents work in your project, with every edit as a diff you review"
 ag_a3a7494151,review_code,https://aws.amazon.com/marketplace/pp/prodview-asqm4y6q27doo,It runs leading AI coding models in parallel and cross-reviews outputs to ensure consistency and quality
 ag_a3a7494151,write_code,https://aws.amazon.com/marketplace/pp/prodview-asqm4y6q27doo,"Verdent orchestrates multiple agents to operate in parallel across the software development lifecycle, including architecture design, backend implementation, frontend development, and testing."
 ag_a441cef838,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-w7lbpszjbu5n2,Generate real-time sales forecasts and pipeline insights
@@ -1955,6 +1969,10 @@ ag_a59c6b9ca1,write_code,https://github.com/fuxicodex/Fuxi,"It reads code, edits
 files, runs commands, and drives tools from a rich TUI"
 ag_a5b4e20774,review_code,https://github.com/tigicion/dao-code,a full feature (read + edit + test + self-review)
 ag_a5b4e20774,write_code,https://github.com/tigicion/dao-code,"it reads code, writes code, runs commands, and fixes bugs right in your terminal"
+ag_a5cf93dc8c,research_topic,https://github.com/nyldn/claude-octopus,"Run multiple AI models against the same research, design, or coding task."
+ag_a5cf93dc8c,review_code,https://github.com/nyldn/claude-octopus,"Code Review
+uses the selected reviewer route and credits only providers that contributed."
+ag_a5cf93dc8c,write_code,https://github.com/nyldn/claude-octopus,"Spec in, software out."
 ag_a5e1ebcb32,write_code,https://github.com/jina-ai/dev-gpt,"Tell your AI team what microservice you want to build, and they will do it for you."
 ag_a5f4291220,write_document,https://aws.amazon.com/marketplace/pp/prodview-7qnp7un5xhdiq,"Rhino reads, extracts and documents decades of undocumented logic from the full legacy estate"
 ag_a60290ab21,write_document,https://github.com/Narcooo/inkos,Studio Chat 和 CLI 可以直接产出独立短篇：完整正文、大纲记录、审稿记录、简介卖点、封面提示词
@@ -1966,6 +1984,7 @@ ag_a649f5c905,research_topic,https://github.com/ninehills/PatentWriterAgent,Pate
 ag_a649f5c905,write_document,https://github.com/ninehills/PatentWriterAgent,根据 data/输入.docx 编写专利提案
 ag_a657a25b02,handle_customer_support,https://aws.amazon.com/marketplace/pp/prodview-ydcycx7fiv7a2,"Fin works across every channel - email, phone, live chat, social, and more - resolving queries end to end, triaging issues, and collaborating with your team to deliver consistent, high-quality experiences everywhere."
 ag_a69897310c,browse_web,https://aws.amazon.com/marketplace/pp/prodview-6fxlfwod5pbbk,"autonomously authenticate through the Egyptian Tax Authority (ETA) portal, navigate to (My Documents), and intelligently scan for business-critical keywords"
+ag_a6a7acf8ba,write_code,https://github.com/openJiuwen-ai/iCode,"Every file the agent changed, turn by turn or all at once, in unified or split view."
 ag_a6a8755325,analyze_data,https://github.com/KunAgent/Kun,选中表格单元格可查看统计并交给 Kun 分析
 ag_a6a8755325,write_code,https://github.com/KunAgent/Kun,写代码、做设计、处理文档和论文，也能把任务交给不同的 Agent 协作完成
 ag_a6a8755325,write_document,https://github.com/KunAgent/Kun,让 Kun 把实际数据整理成指标、图表和说明组成的报告
@@ -2084,13 +2103,13 @@ ag_afb25950af,write_code,https://github.com/vanzan01/claude-code-sub-agent-colle
 ag_afbd61af36,browse_web,https://github.com/Ultimateakiln/ai--manus2.0,"Manus browser control lets the agent navigate websites, fill forms, and gather information without you manually clicking through every page."
 ag_afbd61af36,research_topic,https://github.com/Ultimateakiln/ai--manus2.0,Manus autonomous tasks cover everything from simple file checks to multi-page web research
 ag_afbd61af36,write_code,https://github.com/Ultimateakiln/ai--manus2.0,"It can write and execute scripts, open web pages, interact with elements, and carry out multi-step tasks with minimal supervision."
+ag_afe311f5b1,browse_web,https://github.com/CopilotKit/OpenBot,"Watch a Bot use its browser and tools, answer with interactive results, and wait for your approval before it sends."
 ag_afe5c11325,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-wb5u4x7jn6m3m,Mate doesn't just analyze alerts - it understands your environment.
 ag_afed6d7158,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-sgiuacgvebgwo,"Collect, interpret, and score feedback, CSAT, and NPS surveys to uncover actionable insights and recurring pain points."
 ag_afed6d7158,handle_customer_support,https://aws.amazon.com/marketplace/pp/prodview-sgiuacgvebgwo,"Automate SLA tracking, prioritization, and escalation workflows to reduce mean resolution time (MTTR)."
 ag_affaaf4cf3,handle_customer_support,https://aws.amazon.com/marketplace/pp/prodview-442k2hd4z47xc,AI-driven virtual agents for customer support and outbound engagement
 ag_b0039b1b57,write_code,https://github.com/markeljan/web3gpt,"Describe a contract in plain language and a Web3GPT agent writes the Solidity, compiles it with
-the right `solc` version, deploys it to an EVM chain, pins the sources to IPFS and queues
-verification on the block explorer."
+the right `solc` version, deploys it to an EVM chain"
 ag_b0099ddf9a,write_document,https://github.com/matthiasn/lotti,an event agent that writes a recap
 ag_b00e230b2c,write_code,https://github.com/paperswithbacktest/pwb-alphaevolve,Seed templates with **EVOLVE‑BLOCK** markers that the LLM mutates
 ag_b06656137c,write_document,https://aws.amazon.com/marketplace/pp/prodview-yjca3c2y6lmmi,"Governed AI agents draft, check, and route regulated content from one source of truth"
@@ -2123,9 +2142,7 @@ ag_b257daedea,operate_computer,https://aws.amazon.com/marketplace/pp/prodview-p4
 ag_b25ce73a78,write_code,https://contextqa.com/,"and it writes a production-grade suite covering happy paths, edge cases, and failure states without a single line of manual scripting."
 ag_b25f0f47c2,browse_web,https://github.com/steel-dev/surf.new,Experience how different AI agents can surf and interact with the web just like humans do.
 ag_b2cbbaa9f6,research_topic,https://aws.amazon.com/marketplace/pp/prodview-5anh7j3aei5go,"Agents research companies, verify documents, map ownership structures, generate structured risk assessment, and much more"
-ag_b2d7ff8a91,browse_web,https://github.com/AAswordman/Operit2,"Web access, browser automation, workspace browsers, and runtime WebView session projections"
-ag_b2f58cce1f,review_code,https://github.com/vinhnx/VTCode,Review pending changes  | `vtcode review`
-ag_b2f58cce1f,write_code,https://github.com/vinhnx/VTCode,"Run a task headlessly   | `vtcode exec ""refactor main.rs""`"
+ag_b2f58cce1f,write_code,https://github.com/vinhnx/VTCode,"Ask one focused question, review the proposed changes and test results, then commit."
 ag_b30ee5b445,write_code,https://aws.amazon.com/marketplace/pp/prodview-4b4ajjf2d2pkk,"Translate approved blueprints into configured SaaS components, infrastructure-as-code, and reviewable GitHub pull requests."
 ag_b31de72ca1,write_code,https://github.com/agentty-org/agentty,"`agentty run ""fix the failing test""` runs one prompt with tools and prints the answer."
 ag_b336e01348,operate_computer,https://github.com/IPADS-SAI/MobiAgent,If you would like to try MobiAgent with python scripts which leverage Android Debug Bridge (ADB) to control your phone
@@ -2166,7 +2183,8 @@ ag_b6546fc8a2,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-lcjseo
 ag_b6546fc8a2,write_document,https://aws.amazon.com/marketplace/pp/prodview-lcjseob6bnq5o,AI automates report generation with predictive insights and trend analysis.
 ag_b676864b35,write_code,https://github.com/china-qijizhifeng/agentic-harness-engineering,is an open **observability system** for automatically evolving the harness around a coding agent.
 ag_b6781ab02c,handle_customer_support,https://aws.amazon.com/marketplace/pp/prodview-rk2r5lz4zlyls,"AI Voice Agents handle inbound calls 24/7, resolving common queries and routing complex ones to live agents."
-ag_b6e9c9be86,write_code,https://github.com/stagewise-io/stagewise,to view and apply code changes in your favorite editor
+ag_b6e9c9be86,browse_web,https://github.com/stagewise-io/stagewise,**Browse and build** in the same tool — no context switching
+ag_b6e9c9be86,write_code,https://github.com/stagewise-io/stagewise,Make temporary test changes** or **connect a codebase** for permanent edits
 ag_b7898cf87b,handle_customer_support,https://aws.amazon.com/marketplace/pp/prodview-xdeuijt3cdm7q,Automated conversational bots securely verify caller identity and structure complaints.
 ag_b7a8725118,analyze_data,https://github.com/Liu-Ming-Yu/alpha-forge,"Campaign-driven alpha discovery, walk-forward validation, IC diagnostics, bootstrap evidence, regime testing, and production-candidate packaging"
 ag_b7b624a4b4,write_document,https://github.com/video-db/call.md,it generates summaries with action items
@@ -2197,8 +2215,6 @@ ag_b99e77b08c,handle_customer_support,https://aws.amazon.com/marketplace/pp/prod
 ag_b9a9a143e7,browse_web,https://github.com/actionbook/actionbook,"Actionbook is an AI agent in your browser. It reads data behind your logins,<br>operates websites you already use, and delivers finished work, not answers."
 ag_b9a9a143e7,research_topic,https://github.com/actionbook/actionbook,"delivers finished work, not answers: a sourced report, a clean CSV, or ready-to-send drafts"
 ag_b9ac46dec2,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-rkl5sxs3holya,It can automatically analyze and interact with:
-ag_b9d729bc49,write_document,https://github.com/KitionAI/kition,"A video timeline, a motion graphic, a layered
-image, a slide deck, a spreadsheet, a Word document, a PDF, a note or a whiteboard"
 ag_b9d814d544,review_code,https://github.com/Hash-7777/HashCortX,"Agents that inspect untrusted code for malware, prompt injection and suspicious logic"
 ag_b9d814d544,write_code,https://github.com/Hash-7777/HashCortX,"A coding agent on your real project: file tree, diffs, terminal, Undo"
 ag_b9ec433c49,review_code,https://aws.amazon.com/marketplace/pp/prodview-uusc5en5tx5ey,enforcing code quality reviews
@@ -2238,8 +2254,8 @@ ag_bcd5b7eb39,write_code,https://github.com/zhsama/claude-sub-agent,This system 
 ag_bcd5b7eb39,write_document,https://github.com/zhsama/claude-sub-agent,Comprehensive documentation generated automatically
 ag_bcdd7e8a93,browse_web,https://github.com/alibaba/page-agent,Control web interfaces with natural language.
 ag_bcf0a9f853,research_topic,https://github.com/cosmicstack-labs/mercury-agent,"It reads and writes your files, runs commands, ships code through git and GitHub, researches the web and keeps a schedule."
+ag_bcf0a9f853,review_code,https://github.com/cosmicstack-labs/mercury-agent,"**Mercury Code** turns it into a careful pair programmer inside your repository, one that only says ""done"" after the tests pass."
 ag_bcf0a9f853,write_code,https://github.com/cosmicstack-labs/mercury-agent,"Mercury Code plans and builds in one flow, shows a live checklist, asks once before large changes, and only reports success after a build, test or typecheck actually passes."
-ag_bcf0a9f853,write_document,https://github.com/cosmicstack-labs/mercury-agent,"Persistent specialists research, write and ship on their own schedule, then drop finished files in a folder you can open, or straight into your Telegram chat."
 ag_bd1cc527af,write_code,https://aws.amazon.com/marketplace/pp/prodview-n5qe67d3257iq,"Migrating source code to any language of choice, and then recompositing the code to get the full logic back."
 ag_bd1cc527af,write_document,https://aws.amazon.com/marketplace/pp/prodview-n5qe67d3257iq,Create comprehensive documentation to explain the coding process.
 ag_bd34526ba4,analyze_data,https://github.com/jina-ai/agentchain,AgentChain demo 3: question-answering on tabular data and making a phone call to report the results.
@@ -2284,7 +2300,7 @@ ag_c12c016b8e,analyze_data,https://github.com/Future-House/robin,"If you have ex
 ag_c12c016b8e,research_topic,https://github.com/Future-House/robin,Text files of literature reviews generated from queries related to assay development.
 ag_c14274d376,handle_customer_support,https://aws.amazon.com/marketplace/pp/prodview-uqw4xnhmj64b6,automates resolutions with AI powered search and orchestration
 ag_c163b44018,write_code,https://github.com/vitalops/openvibe,Python implementation of [opencode](https://opencode.ai) — an open-source AI coding agent.
-ag_c1cb30af4b,research_topic,https://github.com/OpenOSINT/OpenOSINT,"OpenOSINT is an open-source OSINT agent for investigators and security researchers: 21 public-source tools behind a natural-language interface, with an MCP server."
+ag_c1cb30af4b,research_topic,https://github.com/OpenOSINT/OpenOSINT,"OpenOSINT answering a question about a company in chat: tool calls with their times, then an answer with a source on every claim"
 ag_c232805902,handle_customer_support,https://github.com/OrgoAI/bops,Only you can give it work: anyone else who calls gets a bot that takes a message.
 ag_c232805902,operate_computer,https://github.com/OrgoAI/bops,"Your bots work on a cloud computer from [Orgo](https://orgo.ai): 4 cores, 16 GB RAM and 4 screens, with Chrome, LibreOffice, GIMP and Inkscape."
 ag_c232805902,research_topic,https://github.com/OrgoAI/bops,"Companies, people, work emails (checked before they're used), phones, company news, hiring and funding, and local businesses, for cents a lookup."
@@ -2293,7 +2309,7 @@ ag_c29a301706,review_code,https://cursor.com/,"Cursor runs in your terminal, col
 ag_c29a301706,write_code,https://cursor.com/,"Built to make you extraordinarily productive, agents turn ideas into code."
 ag_c2a4193607,handle_customer_support,https://aws.amazon.com/marketplace/pp/prodview-rupbgy3omm2wm,"PX automates high-volume patient interactions with human-like intelligence across voice, web, and digital channels."
 ag_c2bb433f3d,write_code,https://github.com/HazAT/ultimate,it runs this repository and can change its own code while you talk
-ag_c2bfd889de,write_document,https://github.com/Jamailar/Beav,拿刚存的内容找选题、写稿、做封面、剪视频，最后打包成各平台的素材包。
+ag_c2bfd889de,write_document,https://github.com/Jamailar/Beav,在一个桌面软件里完成找选题、采集对标内容、写文案、生成封面配图、剪辑短视频和打包各平台素材包
 ag_c2c55cfdd4,write_code,https://aws.amazon.com/marketplace/pp/prodview-qfrmlju3kznpm,"its AI builder agent rebuilds the application natively on the platform, hosted on AWS"
 ag_c2d08f59d2,research_topic,https://github.com/ZJU-REAL/Easel,聚合热榜、行业新闻、竞品动态和用户讨论，筛选真正适合账号的机会。
 ag_c2d08f59d2,write_document,https://github.com/ZJU-REAL/Easel,社媒文案、短视频与中长视频脚本、小红书笔记、长文、小说、去 AI 感改写、风格迁移、论文解读
@@ -2332,13 +2348,11 @@ ag_c64cab7c50,research_topic,https://github.com/Ambuj123-lab/agentic-rag-financi
 ag_c68b8beb76,write_code,https://github.com/open-gsd/gsd-pi,"Break work into milestones, slices, and tasks, then let auto mode plan, implement, verify, and advance."
 ag_c6936a2823,handle_customer_support,https://aws.amazon.com/marketplace/pp/prodview-7wkykum4dyfto,"The AI agent extracts necessary information through dialogue with customers, links with internal systems and external APIs, and automatically executes actions such as completing reservations, sending emails, and updating data."
 ag_c69ac58959,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-n3fzzpgslsvs2,"Ask in plain English, get answers in seconds."
-ag_c6ac5cbd1a,browse_web,https://github.com/AtomicBot-ai/atomic-agent,"browse the web, read and edit files, run approved shell commands"
-ag_c6ac5cbd1a,operate_computer,https://github.com/AtomicBot-ai/atomic-agent,"Drives your browser, edits files, runs approved commands, and remembers context across sessions."
+ag_c6ac5cbd1a,browse_web,https://github.com/AtomicBot-ai/atomic-agent,"It works across your machine: browse the web, read and edit files, run approved shell commands, inspect documents, remember context across sessions, schedule follow-ups, and call external tools over MCP."
 ag_c6d9037115,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-5rrw4kuczjwz2,"investigates every finding, and returns a verdict backed by evidence: exploitable, false positive, or inconclusive."
 ag_c6d9037115,write_code,https://aws.amazon.com/marketplace/pp/prodview-5rrw4kuczjwz2,"Remediation pull requests on findings proven exploitable, with autonomy configurable per agent"
 ag_c6f48add9d,research_topic,https://github.com/byt3bl33d3r/SILENTTRINITY,The aim of this tool and the BYOI concept is to shift the paradigm back to PowerShell style like attacks (as it offers much more flexibility over traditional C# tradecraft) only without using PowerShell in anyway.
 ag_c6f48add9d,write_code,https://github.com/byt3bl33d3r/SILENTTRINITY,"As of the time of writing the most useful thing you can contribute are post-ex modules: this would allow me to concentrate efforts on the framework itself, user experience, QOL features etc..."
-ag_c722367528,operate_computer,https://github.com/Mixar-AI/mixar-app,"an in-app chat agent that can plan and execute multi-step tasks against your scene: model from prompts, paint textures, set up materials, fix UVs, suggest fixes, etc."
 ag_c72df532e9,research_topic,https://aws.amazon.com/marketplace/pp/prodview-ag2tae5d6rzsu,A powerful multi-agent web research engine surfaces AI opportunities tailored to your business context.
 ag_c72df532e9,write_code,https://aws.amazon.com/marketplace/pp/prodview-ag2tae5d6rzsu,"a full-stack application generator that deploys multi-agentic applications automatically across Amazon Bedrock AgentCore, SageMaker, Amplify, and Lambda"
 ag_c72df532e9,write_document,https://aws.amazon.com/marketplace/pp/prodview-ag2tae5d6rzsu,"Automatically generates business cases, ROI models, architecture blueprints, and technical specifications for every prioritised use case."
@@ -2372,7 +2386,7 @@ ag_c914348742,browse_web,https://github.com/X-PLUG/MobileAgent,supporting **desk
 ag_c914348742,operate_computer,https://github.com/X-PLUG/MobileAgent,supporting **desktop/mobile/browser** automation and achieving **SOTA results on 20+ GUI benchmarks**
 ag_c958426174,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-if2wpwqal6en4,"Empower business users to query data using plain English and receive immediate, visualized answers."
 ag_c99ab7480f,research_topic,https://github.com/LiPu-jpg/Openwrite,默认支持通过宿主 `web_search / web_fetch` 联网调研（免第三方 Key）
-ag_c99ab7480f,write_document,https://github.com/LiPu-jpg/Openwrite,按动态上下文装配预算与前文/设定约束生成新章节
+ag_c99ab7480f,write_document,https://github.com/LiPu-jpg/Openwrite,连续撰写下一章
 ag_c9bb4632d7,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-yox63hyply27i,"Ask natural language questions and the AI finds the right datasets, writes the query, and returns answers with charts, tables, or plain English."
 ag_c9bb4632d7,write_code,https://aws.amazon.com/marketplace/pp/prodview-yox63hyply27i,"Describe what you need, and Informer's AI builds production-ready applications with authentication, databases, hosting, and your data already connected."
 ag_c9cbda8b82,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-gmhvety2q7lfs,"Specialized AI agents transform portfolio data into actionable intelligence for underwriters, actuaries, and product teams"
@@ -2388,8 +2402,7 @@ ag_ca64c48ad5,research_topic,https://github.com/ApodexAI/FrontierAgent,"Frontier
 suite for long-horizon research and file-based work."
 ag_ca64c48ad5,write_document,https://github.com/ApodexAI/FrontierAgent,"one stateful agent researches, reads files, writes deliverables,
   runs commands, and iterates in a task-scoped sandbox."
-ag_ca8d55371f,research_topic,https://github.com/Marker-Inc-Korea/AutoRAG,"Ask the way you'd ask a teammate. The librarian reads the files and writes back,
-every claim linked to the passage behind it."
+ag_ca8d55371f,research_topic,https://github.com/Marker-Inc-Korea/AutoRAG,"it finds, reads, and cites anything on your computer"
 ag_ca9d159114,browse_web,https://github.com/microsoft/magentic-ui,"Works across the browser and your local file system.** Web research, form filling, file management — in one workflow."
 ag_ca9d159114,research_topic,https://github.com/microsoft/magentic-ui,"Web research, form filling, file management — in one workflow."
 ag_caaea548dc,write_code,https://github.com/neondatabase/appdotbuild-agent,"**app.build** is an open-source AI agent for generating production-ready applications with testing, linting and deployment setup from a single prompt."
@@ -2494,8 +2507,8 @@ ag_d3762aa45c,research_topic,https://github.com/ai-timon/timon,"Digs through the
 ag_d3762aa45c,review_code,https://github.com/ai-timon/timon,Reads the diff with another model and sends it back when it is not right
 ag_d3762aa45c,write_code,https://github.com/ai-timon/timon,"Works in its own git worktree, runs the checks, commits step by step"
 ag_d386fd00ee,browse_web,https://github.com/XiaomiMiMo/MiMo-Code,"**Browser control**: opens webpages, retrieves information, fills forms, and checks key interactions after generating webpages."
-ag_d386fd00ee,operate_computer,https://github.com/XiaomiMiMo/MiMo-Code,reads the screen and operates mouse and keyboard across apps
-ag_d386fd00ee,write_code,https://github.com/XiaomiMiMo/MiMo-Code,"MiMoCode is a terminal-native AI coding assistant. It can read and write code, run commands, manage Git, and use a persistent memory system"
+ag_d386fd00ee,operate_computer,https://github.com/XiaomiMiMo/MiMo-Code,**Computer control (international version only)**: reads the screen and operates mouse and keyboard across apps
+ag_d386fd00ee,write_code,https://github.com/XiaomiMiMo/MiMo-Code,"MiMoCode is a terminal-native AI coding assistant. It can read and write code, run commands, manage Git, and use a persistent memory system to keep a deep understanding of your project across sessions while continuously improving itself."
 ag_d387cea23d,research_topic,https://github.com/OpenBMB/AgentCPM,100+ turns of continuous interaction with multi-source cross-validation and dynamic strategy adjustment
 ag_d387cea23d,write_document,https://github.com/OpenBMB/AgentCPM,It takes user instructions as input and autonomously generates long-form reports.
 ag_d3b0a6a022,write_code,https://github.com/abcwyc/pi-agent-desktop,"A cross-platform AI coding agent, bringing the Claude Code experience to your desktop."
@@ -2526,8 +2539,7 @@ to-do lists."
 ag_d5a907abc7,operate_computer,https://aws.amazon.com/marketplace/pp/prodview-ruaj5n27qrruo,"it can navigate any application naturally - clicking, typing, and verifying results just like a human would."
 ag_d5a907abc7,write_code,https://aws.amazon.com/marketplace/pp/prodview-ruaj5n27qrruo,"HAI Build transforms detailed tasks into executable code, supporting a variety of programming languages and frameworks."
 ag_d5a907abc7,write_document,https://aws.amazon.com/marketplace/pp/prodview-ruaj5n27qrruo,"Intelligently organize and refine requirements into detailed Business, Product, Non-Functional, and User Interface specifications."
-ag_d5ed4b21f2,research_topic,https://github.com/aeonfun/aeon,runs deep research
-ag_d5ed4b21f2,write_code,https://github.com/aeonfun/aeon,it ships features to your repos
+ag_d5ed4b21f2,write_code,https://github.com/aeonfun/aeon,"shipping PRs, disclosing vulnerabilities, and reporting back to your channels"
 ag_d5f2006280,research_topic,https://github.com/mims-harvard/TxAgent,"TxAgent retrieves and synthesizes evidence from multiple biomedical sources, assesses interactions between drugs and patient conditions, and refines treatment recommendations through iterative reasoning."
 ag_d60246fcee,handle_customer_support,https://workhub.ai/,"Automate your customer service with AI agents that learn, adapt, and perform."
 ag_d60720a988,write_code,https://github.com/openchamber/openchamber,"OpenChamber is an open-source workspace for running and reviewing AI coding work on desktop, web, VS Code, and mobile."
@@ -2562,7 +2574,7 @@ ag_d85a6b41ee,write_code,https://github.com/violetkomodolimit/ai--manus2.0,"It c
 ag_d87be734b8,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-gjtnwh5iqfiba,"Incident Analysis - Cross-reference logs, infrastructure data, and Slack messages for root cause identification"
 ag_d87be734b8,review_code,https://aws.amazon.com/marketplace/pp/prodview-gjtnwh5iqfiba,"Code Review Automation - AI analyzes pull requests, identifies issues, suggests improvements"
 ag_d87be734b8,write_code,https://aws.amazon.com/marketplace/pp/prodview-gjtnwh5iqfiba,QA Test Generation - Automatically create and optimize test cases from requirements
-ag_d8e82e2b45,write_code,https://github.com/anus-dev/ANUS,"It reads your code, edits files and runs commands, like the paid ones."
+ag_d8e82e2b45,write_code,https://github.com/janus-sh/Janus,"It reads your code, edits files and runs commands, like the paid ones."
 ag_d92d016cd3,research_topic,https://github.com/InternLM/MindSearch,An LLM-based Multi-agent Framework of Web Search Engine (like Perplexity.ai Pro and SearchGPT)
 ag_d94186d3c2,handle_customer_support,https://aws.amazon.com/marketplace/pp/prodview-n3frkvgpb23qu,"Automates routine tasks such as address changes, reducing the need for human intervention and providing quick resolution."
 ag_d941f84ec9,browse_web,https://github.com/Topkiflare74/ai--manus2.0,"Manus browser control lets the agent navigate websites, fill forms, and gather information without you manually clicking through every page."
@@ -2638,6 +2650,7 @@ ag_df6a6a13f5,research_topic,https://github.com/Player-YN/BrowserKitten,"Underst
 ag_df6a6a13f5,write_document,https://github.com/Player-YN/BrowserKitten,"Save documents, HTML pages, data, and files in a session workspace."
 ag_df7a6be58c,browse_web,https://github.com/suitedaces/computer-agent,Uses Chrome DevTools Protocol for web automation and terminal for everything else.
 ag_df7a6be58c,operate_computer,https://github.com/suitedaces/computer-agent,"Give it natural language instructions and watch it take screenshots, move your mouse, click, type, and run terminal commands."
+ag_df811c4fd4,analyze_data,https://github.com/HKUDS/Vibe-Trading,Alpha Zoo can benchmark and compare factors on the NIFTY 100.
 ag_dfe19f13bc,write_code,https://github.com/tinyhumansai/openhuman,"Finishes coding tasks in about 20 seconds, the fastest of seven AI agent tools we tested."
 ag_dff969a99b,handle_customer_support,https://github.com/rasonyang/ai-native-callcenter,AI agents answer every call; humans take over without dropping it.
 ag_e04fc722e6,write_code,https://github.com/meta-pytorch/KernelAgent,KernelAgent turns PyTorch programs into verified Triton kernels and optimize its performance.
@@ -2661,7 +2674,6 @@ ag_e2e1f25627,research_topic,https://github.com/frenzymath/Danus,"A main
 agent (codex) steers a swarm of autonomous codex workers that prove"
 ag_e2e1f25627,write_document,https://github.com/frenzymath/Danus,"When you have the answer, Danus renders it into a human report or a
 publishable LaTeX paper."
-ag_e2fd299b51,operate_computer,https://github.com/avibe-bot/avibe,It works with the real files on your computer and tells you what it did.
 ag_e2fd299b51,research_topic,https://github.com/avibe-bot/avibe,"Vibey searches the web and answers with a live page, not a wall of text."
 ag_e2fd299b51,review_code,https://github.com/avibe-bot/avibe,"Have Claude Code build this, have Codex review it, and tell me when it is ready."
 ag_e2fd299b51,write_code,https://github.com/avibe-bot/avibe,"Have Claude Code build this, have Codex review it, and tell me when it is ready."
@@ -2669,6 +2681,8 @@ ag_e307e0bd30,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-dawek4
 ag_e323f2ae9b,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-5u5c2ozkouvbi,"Understand: a live model of services, infrastructure, dependencies and interfaces, grounded in production data from AWS, Kubernetes and Prometheus."
 ag_e323f2ae9b,write_document,https://aws.amazon.com/marketplace/pp/prodview-5u5c2ozkouvbi,Design: target designs and execution-ready specs.
 ag_e3b4ca4619,write_code,https://aws.amazon.com/marketplace/pp/prodview-3gahp6ia7iplw,"Converts requirements documents, user stories, business process notes, and recorded workflows into reviewable testing assets and editable Playwright scripts."
+ag_e3b4eb0796,review_code,https://github.com/the-open-engine/zeroshot,or use [`code-review`](docs/guides/code-review.md) to have specialist reviewers post their verified findings in one comment.
+ag_e3b4eb0796,write_code,https://github.com/the-open-engine/zeroshot,use zeroshot to let users export their data as CSV. Keep the changes local.
 ag_e3e9fca7de,review_code,https://aws.amazon.com/marketplace/pp/prodview-aqno7qubrmlfu,"On PRO and ULTRA, when a change is too large for one prompt, Review AI reads all of it in targeted passes instead of cutting it."
 ag_e3e9fca7de,write_code,https://aws.amazon.com/marketplace/pp/prodview-aqno7qubrmlfu,"Incident-driven development: OPERATE finds the root cause, BUILD implements the fix, SECURE checks it before deployment."
 ag_e3ec87a2d7,write_code,https://github.com/emrgnt-cmplxty/automata,"The agent will be initialized with a trivial instruction, and will then attempt to write code to fulfill the instruction."
@@ -2676,7 +2690,6 @@ ag_e40c77b7dc,analyze_data,https://github.com/nudgebee/nudgebee,"Nubi, the AI as
 ag_e40e2db69d,write_code,https://github.com/boldsoftware/shelley,"Shelley is a mobile-friendly, web-based, multi-conversation, multi-modal,
 multi-model, single-user coding agent built for but not exclusive to"
 ag_e44655e2cd,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-umfsbfcosisxm,"Equipped with nine purpose-built AI agents, AIRE supports users at every stage of the research lifecycle: from defining study designs and patient cohorts to testing hypotheses, visualizing trends, conducting advanced analytics, and accelerating the journey from data to discovery."
-ag_e48548fdc6,analyze_data,https://github.com/Tswoen/Paper-Agent,`AnalyseAgent` 先按子主题逐篇分析，再做全局综合，形成研究现状、共识、争议、空白、时间演化与展望等结构化内容
 ag_e48548fdc6,research_topic,https://github.com/Tswoen/Paper-Agent,从 arXiv / OpenAlex / Semantic Scholar 自动检索，按主题和约束去重、筛选、整理
 ag_e48548fdc6,write_document,https://github.com/Tswoen/Paper-Agent,`WritingOutlineAgent` 生成大纲与证据映射，`WritingAgent` 逐节写作、证据不足时检索补充、完成后审查并限次修改
 ag_e4bbfb6581,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-ag5qpffem24zq,"Automates the comparison of Purchase Orders (POs), Goods Receipt Notes (GRNs), and Invoices to identify matched and mismatched records across key fields such as item description, quantity, and unit price."
@@ -2729,6 +2742,8 @@ ag_e6e9428bc5,write_code,https://github.com/thClaws/thClaws,"A native-Rust AI ag
 ag_e73cad158d,research_topic,https://github.com/ConardLi/easy-agent,"Find your way around an unfamiliar codebase: ask where something is handled, how a flow works, or what a change would touch."
 ag_e73cad158d,write_code,https://github.com/ConardLi/easy-agent,"Make multi-file changes, review the diff, and undo them with `/rewind` if they are wrong."
 ag_e76eaab2a5,research_topic,https://aws.amazon.com/marketplace/pp/prodview-xhvmcmuj63ei6,"Import a company and AI researches the business, builds a profile, identifies the stakeholders who matter, and scores the account against your portfolio."
+ag_e7e6fbbc2c,write_code,https://github.com/hovocope135-tech/DSH-projects,再做一个能挂到官网的招聘页 jobs.html
+ag_e7e6fbbc2c,write_document,https://github.com/hovocope135-tech/DSH-projects,写一份二面题目 interview.md，出 3 道动效和交互细节的题，每题附评分要点
 ag_e7e765a5f8,write_code,https://github.com/fjrdomingues/autopilot,AutoPilot tries to implement the requested task on each relevant file.
 ag_e8007e0e43,browse_web,https://github.com/Zyrexnn/Cybermes,"The standalone CLI mode utilizes the built-in **Hermes Agent** engine (`hermes.exe` / `cybermes`) as an autonomous reasoning brain. The operator provides a target prompt, and Hermes autonomously maps the attack surface, invokes CLI binaries, filters outputs through `smart_pipe` to prevent LLM context saturation, verifies hypotheses with standalone PoC scripts, and produces executive reports."
 ag_e8007e0e43,operate_computer,https://github.com/Zyrexnn/Cybermes,"The standalone CLI mode utilizes the built-in **Hermes Agent** engine (`hermes.exe` / `cybermes`) as an autonomous reasoning brain. The operator provides a target prompt, and Hermes autonomously maps the attack surface, invokes CLI binaries, filters outputs through `smart_pipe` to prevent LLM context saturation, verifies hypotheses with standalone PoC scripts, and produces executive reports."
@@ -2751,7 +2766,7 @@ ag_e95fa81f98,review_code,https://github.com/omnirush-ai/omnirush-gui,"The agent
 ag_e95fa81f98,write_code,https://github.com/omnirush-ai/omnirush-gui,"omnirush.ai is a desktop app for working with a coding agent on your own
 projects."
 ag_e96bea2b5b,write_code,https://aws.amazon.com/marketplace/pp/prodview-2lln5juxh6ujs,Factory is the platform for agent-driven software development.
-ag_e9da677036,write_code,https://github.com/Kai-Jungsthoefel/SOMA,It writes the model as Python code with [CadQuery](https://github.com/CadQuery/cadquery)
+ag_e9da677036,write_code,https://github.com/Kai-Jungsthoefel/SOMA,"It writes the model as Python code with [CadQuery](https://github.com/CadQuery/cadquery), SOMA builds it and shows the result."
 ag_e9ee97d9ab,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-dfiltzej5uzbc,"Leverages Strands Agents on Amazon Bedrock and AWS SageMaker to analyze CRM and engagement data, generating actionable call plans, agendas, and email drafts."
 ag_ea22db80c1,operate_computer,https://github.com/Westlake-AGI-Lab/AppAgentX,**AppAgent** can detect and operate apps on an emulator just like on a real device.
 ag_ea6cf5030b,handle_customer_support,https://aws.amazon.com/marketplace/pp/prodview-wrp3xsbfov6kk,"AI agents resolve IT and HR requests inside Slack and Microsoft Teams, from password resets and app access to onboarding and offboarding"
@@ -2811,10 +2826,9 @@ ag_f00b471d06,operate_computer,https://github.com/callstackincubator/cali,mobile
 ag_f00b471d06,review_code,https://github.com/callstackincubator/cali,findings-first PR/repository review (experimental)
 ag_f00b471d06,write_code,https://github.com/callstackincubator/cali,repository-backed implementation flow (experimental)
 ag_f0121ea810,handle_customer_support,https://aws.amazon.com/marketplace/pp/prodview-ppwb5z7iiz276,resolve IT tickets
-ag_f028ac1fe6,handle_customer_support,https://github.com/melgarafael/DeskcommCRM,"Agentes de IA que atendem, qualificam e vendem no WhatsApp"
+ag_f028ac1fe6,handle_customer_support,https://github.com/melgarafael/DeskcommCRM,"Agentes de IA que atendem, qualificam e vendem no WhatsApp — dentro de um CRM open source rodando no seu servidor."
 ag_f02c007d24,operate_computer,https://github.com/TencentQQGYLab/AppAgent,"Our framework enables the agent to operate smartphone applications through a simplified action space, mimicking human-like interactions such as tapping and swiping."
 ag_f042d27bc5,analyze_data,https://github.com/BUPT-GAMMA/iGraph,"Combine graph queries, graph algorithms, and graph machine learning to answer questions about nodes, links, and whole graphs."
-ag_f06a4bd0e8,browse_web,https://github.com/CodebuffAI/freebuff,Agents can investigate documentation and test applications in a real browser.
 ag_f06a4bd0e8,research_topic,https://github.com/CodebuffAI/freebuff,Agents can investigate documentation and test applications in a real browser.
 ag_f06a4bd0e8,review_code,https://github.com/CodebuffAI/freebuff,"Agents can divide work, make changes, run commands, and inspect the result."
 ag_f06a4bd0e8,write_code,https://github.com/CodebuffAI/freebuff,"Freebuff finds the relevant files, makes changes, and runs the checks that matter for your project."
@@ -2842,7 +2856,8 @@ ag_f223899b92,handle_customer_support,https://aws.amazon.com/marketplace/pp/prod
 ag_f2374d7d3a,write_code,https://github.com/yohey-w/multi-agent-shogun,Run 10 AI coding agents in parallel
 ag_f26f49f5e8,write_document,https://aws.amazon.com/marketplace/pp/prodview-3s2555abucljg,writes comprehensive Statements of Work aligned to customer requirements
 ag_f2d55c587b,review_code,https://aws.amazon.com/marketplace/pp/prodview-5mfijkgbzkolo,Greptile is an AI agent that reviews and tests pull requests with full codebase context and gets smarter over time.
-ag_f376346454,operate_computer,https://github.com/pierridotite/mobile-agent-testers,"Agents tap, long press, swipe and type, leave the app and come back, relaunch it to check what was saved, or open a deep link to start right at the feature"
+ag_f376346454,operate_computer,https://github.com/pierridotite/mobile-agent-testers,"Your brief sends every agent through a whole mechanic: taps, swipes, typing, relaunches, deep links."
+ag_f376346454,write_document,https://github.com/pierridotite/mobile-agent-testers,writes a bug report with screenshots
 ag_f37c401b07,browse_web,https://github.com/OpenMinis/OpenMinis,The agent can browse and interact with the web on your behalf.
 ag_f37c401b07,research_topic,https://github.com/OpenMinis/OpenMinis,"research, clean up and write Markdown notes back
   into the vault as a normal workspace."
@@ -2922,18 +2937,22 @@ reasoning, and (only under a narrow, explicit gate) place real trades"
 ag_fbeafe3a55,research_topic,https://github.com/YizhiSong/FriesTrader,"The model runs a news search and writes a line to
    `pending_proposals.jsonl`"
 ag_fc0ae7984e,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-x6ga7pzkqxvum,Analyzes and reduces claim denials
-ag_fc1a39b063,analyze_data,https://github.com/buzzer-re/Rikugan,"The orchestrator maps the binary (imports, exports, strings, key functions), then spawns isolated subagents to analyze in parallel."
-ag_fc1a39b063,write_code,https://github.com/buzzer-re/Rikugan,"With Filesystem access on, the agent can read, write and edit files, search them, and run shell commands, so a session can produce scripts, notes and patches as well as annotations."
+ag_fc1a39b063,analyze_data,https://github.com/buzzer-re/Rikugan,"The orchestrator maps the binary first (imports, exports, strings and the functions that matter), then spawns isolated subagents that analyze it in parallel."
+ag_fc1a39b063,browse_web,https://github.com/buzzer-re/Rikugan,"The agent can read, write and edit files, search them, run shell commands, search the web and keep a todo list"
+ag_fc1a39b063,write_code,https://github.com/buzzer-re/Rikugan,"Rikugan explores the binary for context and applies the patches, then asks whether to keep them."
+ag_fc327a380c,review_code,https://github.com/dirac-run/dirac,you can give Scout a fast model for codebase exploration and Reviewer a different model for code review.
 ag_fc327a380c,write_code,https://github.com/dirac-run/dirac,"Dirac is built for long-running software-engineering work, precise codebase changes, and efficient model use."
 ag_fc58b667bd,write_document,https://aws.amazon.com/marketplace/pp/prodview-zfh6qrmsqpb4e,"Automates key sales tasks—like lead qualification, proposal creation, and contract drafting—reducing turnaround time from days to minutes."
 ag_fc91d9240f,write_code,https://aws.amazon.com/marketplace/pp/prodview-hi372erurrq3u,"CogniQA's AI agents generate structured, executable Playwright test scripts"
 ag_fca6a6841c,browse_web,https://github.com/n8n-io/nod,"It chases invoices, preps your calls and cancels trials, on real websites."
 ag_fca6a6841c,operate_computer,https://github.com/n8n-io/nod,"Nod has its own computer and browser, so it finishes them."
 ag_fca6a6841c,write_document,https://github.com/n8n-io/nod,then writes a one-page brief for each call.
+ag_fcac594315,research_topic,https://github.com/vastsa/PI-Desktop,**Code exploration · Implementation · Test analysis · Research · Review**
+ag_fcac594315,review_code,https://github.com/vastsa/PI-Desktop,**Code exploration · Implementation · Test analysis · Research · Review**
 ag_fcac594315,write_code,https://github.com/vastsa/PI-Desktop,"Read code, edit files, run commands, test, and iterate."
 ag_fcb954dccf,review_code,https://aws.amazon.com/marketplace/pp/prodview-efyzjxseyzaxi,"Qodo runs specialized agents across every PR to write descriptions, flag real issues with remediations, and enforce your team's governance and security standards at scale, all with full codebase context."
 ag_fccab6f9d8,research_topic,https://github.com/Blave-TW/blave-agent,The agent reads a few sites and brings back three you can backtest.
-ag_fccab6f9d8,write_code,https://github.com/Blave-TW/blave-agent,turns a trading idea into a backtested strategy and runs it live
+ag_fccab6f9d8,write_code,https://github.com/Blave-TW/blave-agent,"Build, backtest and trade strategies live with Claude Code or Codex."
 ag_fcce636eeb,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-5xxl5nyidqwxq,"Each investigation correlates telemetry, deployments, and change history, then posts the root cause with the supporting logs, metrics, and traces attached."
 ag_fcd515e202,write_code,https://github.com/diggerhq/opencomputer,"Mention `@Computer` in a Slack thread with a task, it works on its own computer, you & your team can watch and steer it as it goes, and the result lands as a pull request."
 ag_fcdf356f47,browse_web,https://github.com/TannerMidd/pi-pocket,Watch Pi test a page in Chromium or open a diagram beside the conversation.
@@ -2954,20 +2973,20 @@ ag_fe081a0393,research_topic,https://github.com/dzhng/deep-research,"An AI-power
 ag_fe081a0393,write_document,https://github.com/dzhng/deep-research,Produces detailed markdown reports with findings and sources
 ag_fe740bf3d1,review_code,https://github.com/DeepMyst/Mysti,@claude @codex Review this code for edge cases. Explain your findings separately.
 ag_fe740bf3d1,write_code,https://github.com/DeepMyst/Mysti,work that may write to the shared workspace runs serially
-ag_fe78c71f9f,write_code,https://github.com/frankbria/ralph-claude-code,Claude Code iteratively improves your project until completion
+ag_fe78c71f9f,write_code,https://github.com/frankbria/ralph-claude-code,enables continuous autonomous development cycles where Claude Code iteratively improves your project until completion
 ag_fe7c0778e3,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-maj5naan7ml3w,Agents analyze configured enterprise metadata to suggest analytical use cases and candidate data products for business review.
 ag_fe7c0778e3,write_code,https://aws.amazon.com/marketplace/pp/prodview-maj5naan7ml3w,DDL Generation: DPM generates data product schema and SQL DDL scripts for review against customer standards.
 ag_feb355e39a,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-4pymqiauauxpk,"The AI agent searches your data catalog, runs SQL directly on connected databases (Snowflake, PostgreSQL, BigQuery), reads files from Amazon S3 and Azure Blob Storage, suggests PII classifications for steward review, performs data masking, and publishes approved rules and descriptions back to your metadata catalog."
 ag_feb355e39a,research_topic,https://aws.amazon.com/marketplace/pp/prodview-4pymqiauauxpk,"The AI agent searches your data catalog, runs SQL on the connected datasets in Snowflake, PostgreSQL, BigQuery etc."
+ag_febccf8508,operate_computer,https://github.com/mariagorskikh/open-instinct,"A small gateway wakes your agent, which lives in its own microVM on [Maritime](https://maritime.sh) with a Linux desktop."
+ag_febccf8508,write_document,https://github.com/mariagorskikh/open-instinct,"ask for a brief ""as a PDF"" and it creates one in its workspace and sends it to you as an iMessage or email attachment."
 ag_fed412adc4,write_code,https://aws.amazon.com/marketplace/pp/prodview-i7pte5zt2yysa,Generates and executes approved Python/bash remediation scripts after human sign-off.
 ag_fefbc421be,write_code,https://github.com/sanbuphy/nanoAgent,create a python script that prints hello world
 ag_ff0512ed58,review_code,https://github.com/OrchestratorInc/agent-orchestrator,A reviewer agent can read every PR before a person does.
 ag_ff0512ed58,write_code,https://github.com/OrchestratorInc/agent-orchestrator,"Tell a project's main agent what you want built. It plans the work, starts a worker for each piece in its own worktree, and comes back only when something needs you."
 ag_ff13add0cf,analyze_data,https://aws.amazon.com/marketplace/pp/prodview-dvmstms6j6eeg,Extract and interpret CPI clauses from documents
 ag_ff3a04bf24,write_document,https://aws.amazon.com/marketplace/pp/prodview-7a4dgcbk6dt52,"AI agents that handle policy drafting, vendor risk scoring, questionnaire responses, and evidence review, and more"
-ag_ff4b7b1cd4,write_code,https://github.com/pulseaiclub/phi,"The TUI gives the model four core tools — `read`, `write`, `edit`, and
-`bash` — plus `grep`, `find`, and `ls`. The model uses these to
-fulfill your requests."
+ag_ff4b7b1cd4,write_code,https://github.com/pulseaiclub/phi,"A fast coding agent, rpc plugin, sub-agents, sloppy edits, and mcp"
 ag_ff4e96aa8c,write_code,https://www.kuafuai.net/,用户无需编写任何代码，仅凭自然语言描述需求，平台即可自动完成需求解析、代码生成、测试优化及多端部署
 ag_ff906491d6,analyze_data,https://github.com/Decade-qiu/CookHero,每日/每周营养总览（热量、蛋白、脂肪、碳水）
 ag_ff906491d6,research_topic,https://github.com/Decade-qiu/CookHero,Web 搜索：集成 Tavily 搜索引擎，联网查询实时信息
