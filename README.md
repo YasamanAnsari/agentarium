@@ -19,9 +19,9 @@ Eight tables in `data/core/`, described field by field in [docs/schema.md](docs/
 | `agent_packages.csv` | registry package that names an agent's repository, with its monthly downloads |
 | `agent_results.csv` | SWE-bench submission matched to an agent by its listed site |
 
-`data/derived/occupation_coverage.csv` joins the activity links, through O*NET's own crosswalk, to the tasks of 798 occupations, with BLS wages and employment. `data/reference/` holds the O*NET 29.2 and BLS May 2025 files it is computed from. `data/agent_declined.csv` counts, for each day, what the inclusion rules refused and why. `data/raw/` holds a manifest of the URL, time and SHA-256 of every page the catalog was built from.
+`data/derived/occupation_coverage.csv` joins the activity links, through O*NET's own crosswalk, to the tasks of 798 occupations, with BLS wages and employment. `data/derived/activity_usage.csv` sets each work activity's share of agent claims beside its share of Claude.ai use in the Anthropic Economic Index. `data/reference/` holds the O*NET 29.2, BLS May 2025 and Economic Index files they are computed from. `data/agent_declined.csv` counts, for each day, what the inclusion rules refused and why. `data/raw/` holds a manifest of the URL, time and SHA-256 of every page the catalog was built from.
 
-This catalog includes information from the O*NET 29.2 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under the CC BY 4.0 license. O*NET® is a trademark of USDOL/ETA. `agent_packages.csv` is derived from ecosyste.ms data and shared under CC BY-SA 4.0.
+This catalog includes information from the O*NET 29.2 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under the CC BY 4.0 license. O*NET® is a trademark of USDOL/ETA. `agent_packages.csv` is derived from ecosyste.ms data and shared under CC BY-SA 4.0. `activity_usage.csv` includes data from the Anthropic Economic Index, released by Anthropic under CC BY; `data/reference/anthropic_economic_index/` names the release in use.
 
 ## What counts as an agent
 
@@ -66,6 +66,7 @@ uv run --env-file .env agentarium collect dependents --ecosystem pypi --package 
 uv run --env-file .env agentarium collect hackernews --query agent --since 2026-10-01 --min-points 100
 uv run --env-file .env agentarium collect web --url https://example.com
 uv run --extra pulls --env-file .env agentarium collect aws-marketplace --category "AI Agents & Tools"
+uv run python -m agentarium.aei       # newest Anthropic Economic Index release, if not on file
 uv run python -m agentarium.derived
 uv run pytest
 ```

@@ -185,12 +185,28 @@ Computed by `src/agentarium/derived.py` after every daily run; never edited by h
 
 A claimed task means the text of at least five agents says they perform the same one of the task's work activities. The bar of five keeps a single mistaken link from claiming a task; it is a fixed choice, not a measured error rate. A claimed task does not show that those agents do the task well, that anyone uses them for that task, or how much of the task they cover. 301 of O*NET's 18,796 task statements have no activity link and can never be claimed.
 
+## data/derived/activity_usage.csv
+
+Computed by `src/agentarium/derived.py` with `occupation_coverage.csv`; never edited by hand. One row per O*NET Detailed Work Activity that at least one agent claims or that the Anthropic Economic Index publishes for Claude.ai in the latest month of its newest release on file.
+
+| Column | Content |
+|---|---|
+| `dwa_id` | The DWA ID from O*NET 29.2. |
+| `title` | O*NET's title for the activity. |
+| `agents` | Agents with a row for this activity in `agent_activities.csv`. `0` when only the Index has the activity. |
+| `agent_share` | This activity's percentage of all rows in `agent_activities.csv`, to two decimals. The column sums to 100. |
+| `claude_share` | The Index's global `pct` for the activity ("percentage of the geography's total in this category node"), copied as published. Empty when the Index publishes no row, which does not mean zero. |
+| `claude_month` | The month `claude_share` covers, e.g. `2026-05`. |
+
+The two shares count different things. `agent_share` counts what agents' documentation says they can do, one row per agent and activity, as a language model read it. `claude_share` counts what people asked one assistant to do, in Claude chat and Cowork on Free, Pro and Max plans, without API use. The table shows where the two distributions differ; it does not show how much any agent is used.
+
 ## Reference files
 
 `data/reference/` holds outside files the catalog and the derived tables are checked or computed against.
 
 - `onet/29.2/`: `DWA Reference.txt`, `Tasks to DWAs.txt`, `Task Statements.txt` and `Occupation Data.txt`, unmodified from the tab-separated O*NET 29.2 database (`db_29_2_text.zip`, SHA-256 `67c137c93d6663afcfbd97cc86ab1ff57b21bd6d7c65392462189df5b427823f`). This catalog includes information from the O*NET 29.2 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under the CC BY 4.0 license. O*NET® is a trademark of USDOL/ETA.
 - `bls/oews_national_m2025.csv`: the `detailed` occupation rows of the BLS Occupational Employment and Wage Statistics national file for May 2025 (`oesm25nat.zip`, SHA-256 `b5855a37f3e03e779f6fbf173d3bbc94aeeff33426aef32fa95ce6d025bab1af`), with the columns `OCC_CODE`, `OCC_TITLE`, `TOT_EMP` and `A_MEAN` copied as published, including BLS's `*` for a wage it does not publish. BLS data is in the public domain.
+- `anthropic_economic_index/<release>/aei_claude_ai_global_dwa_pct.csv`, one folder per release of the Anthropic Economic Index (Hugging Face dataset `Anthropic/EconomicIndex`): the rows of that release's `data/aei_claude_ai_<date>.csv` with `geo_id` `GLOBAL`, `category_name` `onet`, `hierarchy_level` `1` (Detailed Work Activity) and `metric_id` `pct`. All ten columns and every value are copied as published, byte for byte, in the file's order. `manifest.json` beside it gives the URL (with the dataset commit), size and SHA-256 of the published file. `uv run python -m agentarium.aei` (`src/agentarium/aei.py`) fetches the newest release when its folder is not on file and stops with an error, writing nothing, if the file is laid out differently; the derived table reads the newest release on file. On file: `release_2026_06_26` (April and May 2026; published file SHA-256 `f974b358bce0e5a8417510c61da4342234cd0de9d9d0b62acf4c6dbcf8ec7b68`; Massenkoff et al., "Anthropic Economic Index report: Cadences", 26 June 2026). Released under CC BY.
 
 ## Licenses of outside data
 

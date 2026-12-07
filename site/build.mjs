@@ -12,6 +12,7 @@ const TABLES = [
   ...['agents', 'tasks', 'agent_tasks', 'attributes', 'agent_attributes', 'agent_activities', 'agent_packages', 'agent_results']
     .map(name => [`core/${name}.csv`, `${name}.csv`]),
   ['derived/occupation_coverage.csv', 'occupation_coverage.csv'],
+  ['derived/activity_usage.csv', 'activity_usage.csv'],
   ['reference/onet/29.2/DWA Reference.txt', 'onet_dwa_reference.txt'],
 ];
 
