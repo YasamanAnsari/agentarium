@@ -376,6 +376,12 @@ body:has(#specimen-dialog[open]){overflow:hidden}
 @media(max-width:760px){#specimen-dialog .ap-description{-webkit-line-clamp:3}}
 @media(max-width:430px){.ap-description-toggle{grid-column:1/-1;padding-top:0;margin-top:-6px}}
 /* Share-of-agents beside share-of-workers rows, and the definitions printed in the method section. */
+.wage-plot{display:block;width:100%;height:auto;margin:18px 0 6px}
+.wage-plot circle[data-soc]{cursor:pointer}
+.wage-plot circle[data-soc]:hover,.wage-plot circle[data-soc]:focus-visible{stroke:#24374c;stroke-width:1.6;outline:none}
+.wage-plot circle.selected{stroke:#24374c;stroke-width:2;fill-opacity:.85}
+.wage-detail{min-height:1.6em;margin:0 0 6px;font-size:12px;line-height:1.6;color:#536276}
+.wage-detail strong,#wage-headline{color:#24374c;font-weight:600}
 .share-chart .occupation-row{grid-template-columns:minmax(0,1.6fr) 1fr 104px}
 .share-chart .occupation-number{white-space:nowrap}
 .figure-note .inline-link{font-size:12px;color:#3d6b9a}

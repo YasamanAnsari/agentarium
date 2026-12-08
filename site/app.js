@@ -658,8 +658,8 @@ function renderObservationField(){
 
 // Occupation figures, from agent_occupation_labels.csv: each agent counts under its primary occupation.
 const OCCUPATION_ROWS = 10;
-// Bands of mean annual wage, by their lower bound. The cut points are this page's, chosen for round numbers.
-const WAGE_BANDS = [[0,'Under $50k'],[50000,'$50k to $75k'],[75000,'$75k to $100k'],[100000,'$100k to $150k'],[150000,'$150k and over']];
+// The mean annual wage the wage plot's one-line summary splits at. The cut point is this page's, chosen as a round number.
+const WELL_PAID = 100000;
 const percent = share=>`${(share*100).toFixed(share&&share<.1?1:0)}%`;
 const count = n=>Number(n).toLocaleString('en-US');
 /** Rows of {label, agents, workers}: each row's share of all agents beside its share of all US workers. */
@@ -677,7 +677,8 @@ function renderShares(selector,rows){
 function renderOccupations(){
   const labeled=DATA.filter(d=>d.occupationLabel?.occupation_primary).map(d=>d.occupationLabel);
   if(!labeled.length){
-    for(const chart of ['occupation','wage','group'])$(`#${chart}-chart`).innerHTML='<p class="habitat-empty mono">NO OCCUPATIONS ARE LINKED YET</p>';
+    for(const chart of ['occupation','group'])$(`#${chart}-chart`).innerHTML='<p class="habitat-empty mono">NO OCCUPATIONS ARE LINKED YET</p>';
+    $('#wage-plot').innerHTML='<text x="270" y="165" text-anchor="middle" fill="#7f94ad" font-size="12" font-family="monospace">NO OCCUPATIONS ARE LINKED YET</text>';
     return;
   }
   const counts=[...groupBy(labeled,'occupation_primary')].map(([code,rows])=>({code,agents:rows.length})).sort((a,b)=>b.agents-a.agents);
@@ -691,15 +692,9 @@ function renderOccupations(){
     return `<div class="occupation-row" title="${esc(detail)}"><span class="occupation-label">${esc(occupationTitle(code))}</span><span class="occupation-track"><span style="width:${agents/top[0].agents*100}%"></span></span><span class="occupation-number mono">${agents}</span></div>`;
   }).join('');
 
-  const band=wage=>WAGE_BANDS.findLastIndex(([floor])=>Number(wage)>=floor);
-  const paid=labeled.filter(label=>label.annual_mean_wage_primary);
-  const waged=OCCUPATIONS.filter(o=>o.annual_mean_wage&&o.employment);
-  renderShares('#wage-chart',WAGE_BANDS.map(([,label],i)=>({
-    label,
-    agents:paid.filter(agent=>band(agent.annual_mean_wage_primary)===i).length,
-    workers:waged.filter(o=>band(o.annual_mean_wage)===i).reduce((sum,o)=>sum+Number(o.employment),0)
-  })));
-  $('#wage-tag').textContent=`US workers are those in the ${waged.length} occupations that have O*NET tasks and a published wage. ${agentCount(labeled.length-paid.length)} whose occupation has no published wage ${labeled.length-paid.length===1?'is':'are'} left out.`;
+  const pooledAgents=new Map();
+  for(const {occupation_primary:code} of labeled)pooledAgents.set(code.slice(0,7),(pooledAgents.get(code.slice(0,7))||0)+1);
+  renderWagePlot(pooledAgents,labeled.length);
 
   const groups=new Map(Object.entries(MAJOR_GROUPS).map(([code,label])=>[code,{label,agents:0,workers:0}]));
   const groupOf=code=>{
@@ -713,6 +708,52 @@ function renderOccupations(){
   $('#group-chart').style.setProperty('--rows',Math.ceil(rows.length/2));
   renderShares('#group-chart',rows);
 }
+
+let WAGE_POINTS = new Map();
+/** One circle per occupation: mean annual wage across, agents with it as primary occupation up, area for US employment. */
+function renderWagePlot(agentsBySoc,labeledAgents){
+  // An occupation needs a published wage and employment to be placed.
+  const plotted=OCCUPATIONS.filter(o=>Number(o.annual_mean_wage)&&Number(o.employment)).map(o=>({soc:o.soc_code,title:o.title,wage:Number(o.annual_mean_wage),workers:Number(o.employment),agents:agentsBySoc.get(o.soc_code)||0}));
+  WAGE_POINTS=new Map(plotted.map(o=>[o.soc,o]));
+  const sum=(rows,key)=>rows.reduce((total,o)=>total+o[key],0);
+  const agents=sum(plotted,'agents'),workers=sum(plotted,'workers');
+  const wellPaid=plotted.filter(o=>o.wage>=WELL_PAID);
+  $('#wage-headline').textContent=`${percent(sum(wellPaid,'agents')/agents)} of agents describe the work of occupations that pay $${WELL_PAID/1000}k or more. ${percent(sum(wellPaid,'workers')/workers)} of US workers hold those occupations.`;
+  $('#wage-tag').textContent=`${agentCount(labeledAgents-agents)} without a published wage ${labeledAgents-agents===1?'is':'are'} left out.`;
+
+  const left=52,right=526,plotTop=16,bottom=204,edge=14;
+  const axis='fill="#7f94ad" font-size="12" font-family="monospace"';
+  const logs=plotted.map(o=>Math.log10(o.wage));
+  const lo=Math.min(...logs),hi=Math.max(...logs);
+  const most=Math.max(...plotted.map(o=>o.agents)),maxWorkers=Math.max(...plotted.map(o=>o.workers));
+  const x=wage=>left+edge+(Math.log10(wage)-lo)/(hi-lo)*(right-left-2*edge);
+  // Square-root scale: most occupations have a handful of agents, and a linear scale would press them into one line.
+  const y=n=>bottom-Math.sqrt(n/most)*(bottom-plotTop-edge);
+  let html='<title>Occupations by mean annual wage and number of agents</title><desc>One circle per occupation. Horizontal position is its mean annual wage on a log scale; vertical position is the number of agents whose primary occupation it is, on a square-root scale; circle area is its US employment.</desc>';
+  for(const n of [0,5,25,50,100,200,500,1000].filter(n=>n<=most))html+=`<line x1="${left}" y1="${y(n)}" x2="${right}" y2="${y(n)}" stroke="#20324826"/><text x="${left-8}" y="${y(n)+4}" text-anchor="end" ${axis}>${n}</text>`;
+  for(const wage of [25000,50000,100000,200000])if(Math.log10(wage)>=lo&&Math.log10(wage)<=hi)html+=`<text x="${x(wage)}" y="${bottom+27}" text-anchor="middle" ${axis}>$${wage/1000}k</text>`;
+  html+=`<line x1="${x(WELL_PAID)}" y1="${plotTop}" x2="${x(WELL_PAID)}" y2="${bottom}" stroke="#20324855" stroke-dasharray="3 4"/>`;
+  html+=`<text x="${left}" y="${plotTop-4}" ${axis} letter-spacing="1">↑ AGENTS (SQUARE-ROOT SCALE)</text><text x="${right}" y="${bottom+42}" text-anchor="end" ${axis} letter-spacing="1">MEAN ANNUAL WAGE →</text>`;
+  // Largest first, so small occupations stay visible on top.
+  for(const o of plotted.slice().sort((a,b)=>b.workers-a.workers)){
+    // Area proportional to employment; the smallest occupations are drawn at a minimum size so they stay visible.
+    const r=Math.max(1.5,13*Math.sqrt(o.workers/maxWorkers));
+    const label=`${o.title} · ${agentCount(o.agents)} · $${count(o.wage)} mean annual wage · ${count(o.workers)} US workers`;
+    html+=`<circle data-soc="${esc(o.soc)}" ${o.agents?'tabindex="0" ':''}role="button" aria-label="${esc(label)}" cx="${x(o.wage).toFixed(1)}" cy="${y(o.agents).toFixed(1)}" r="${r.toFixed(1)}" fill="${o.agents?'#3e7ec8':'#9aa7b6'}" fill-opacity="${o.agents?.45:.18}" stroke="${o.agents?'#3e7ec8':'none'}" stroke-width=".8"><title>${esc(label)}</title></circle>`;
+  }
+  $('#wage-plot').innerHTML=html;
+  // Opens on the occupation with the most agents, as a worked example of how to read a circle.
+  showOccupation($(`#wage-plot circle[data-soc="${plotted.find(o=>o.agents===most).soc}"]`));
+}
+function showOccupation(circle){
+  const o=WAGE_POINTS.get(circle.dataset.soc);
+  $$('#wage-plot circle.selected').forEach(c=>c.classList.remove('selected'));
+  circle.classList.add('selected');
+  circle.parentNode.append(circle);
+  $('#wage-detail').innerHTML=`<strong>${esc(o.title)}</strong> (SOC ${esc(o.soc)}) · ${agentCount(o.agents)} · $${count(o.wage)} mean wage · ${count(o.workers)} US workers`;
+}
+$('#wage-plot').addEventListener('click',e=>{const c=e.target.closest('circle[data-soc]');if(c)showOccupation(c);});
+$('#wage-plot').addEventListener('keydown',e=>{const c=e.target.closest('circle[data-soc]');if(c&&(e.key==='Enter'||e.key===' ')){e.preventDefault();showOccupation(c);}});
 
 // Titles of the 2018 Standard Occupational Classification major groups, by the first two digits of a SOC code.
 const MAJOR_GROUPS = {
