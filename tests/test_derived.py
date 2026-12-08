@@ -1,5 +1,6 @@
 """Derived tables, computed from hand-written links over the real O*NET 29.2 and PCF 8.0 files."""
 
+import csv
 import json
 import re
 
@@ -50,6 +51,17 @@ def test_occupation_labels_carry_job_zones_and_the_primary_wage() -> None:
     assert wage.isdigit()
     [unlabeled] = derived.agent_occupation_labels(catalog | {"agent_occupations": []})
     assert unlabeled == {column: "" for column in derived.COLUMNS["agent_occupation_labels"]} | {"agent_id": AGENT_ID}
+
+
+def test_an_agents_industries_are_where_its_occupation_is_employed() -> None:
+    rows = derived.agent_industries(small_catalog())
+    assert {(row["agent_id"], row["soc_code"]) for row in rows} == {(AGENT_ID, "15-1252")}
+    shares = [float(row["employment_share"]) for row in rows]
+    assert shares == sorted(shares, reverse=True) and sum(shares) == pytest.approx(100, abs=0.2)
+    assert rows[0]["naics"] == "54", "most software developers work in professional services"
+    published = {naics: number for naics, _, number in derived._sector_employment()["15-1252"]}
+    assert float(rows[0]["employment_share"]) == pytest.approx(published["54"] / sum(published.values()) * 100, abs=0.01)
+    assert derived.agent_industries(small_catalog() | {"agent_occupations": []}) == []
 
 
 def test_process_labels_use_the_classifier_columns() -> None:
@@ -107,6 +119,15 @@ def test_activity_usage_sets_agent_claims_beside_published_index_values() -> Non
     assert all(rows[code].values())
     assert (rows[unpublished]["agent_share"], rows[unpublished]["claude_share"]) == ("25.00", ""), "not published is not zero"
     assert set(rows) == {dwa for dwa, _ in claude | api} | {unpublished}
+
+
+def test_the_economic_index_names_activities_by_their_onet_ids() -> None:
+    titles = onet.activities()
+    for source in derived.INDEX_SOURCES.values():
+        with (aei.latest_release() / aei.extract_name(source, "dwa")).open(encoding="utf-8", newline="") as f:
+            rows = list(csv.DictReader(f))
+        assert rows and {row["category_name"] for row in rows} == {"onet"}
+        assert all(titles[row["node_external_id"]] == row["node_name"] for row in rows), source
 
 
 def test_economic_index_extract_copies_only_the_global_activity_rows() -> None:

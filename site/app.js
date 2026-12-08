@@ -42,6 +42,7 @@ let ACTIVITY_TITLES = new Map();
 let ONET_TASKS = new Map();
 let INDUSTRIES = new Map();
 let OCCUPATIONS = [];
+let OCCUPATION_TITLES = new Map();
 // O*NET's Job Zone titles: how much preparation the work of an occupation needs.
 const JOB_ZONES = {1:'little or no preparation',2:'some preparation',3:'medium preparation',4:'considerable preparation',5:'extensive preparation'};
 const PUBLISHER_BASES = {
@@ -88,10 +89,11 @@ async function fetchOk(path){
   return response;
 }
 async function loadCatalog(){
-  const names=['agents','listings','github_repos','aws_listings','publishers','processes','attributes','agent_tasks','agent_processes','agent_attributes','agent_activities','agent_occupations','agent_packages','agent_metrics','agent_results','occupation_coverage','agent_occupation_labels','process_coverage','task_usage','activity_usage'];
-  const [tables,dwaText,release]=await Promise.all([
+  const names=['agents','listings','github_repos','aws_listings','publishers','processes','attributes','agent_tasks','agent_processes','agent_attributes','agent_activities','agent_occupations','agent_packages','agent_metrics','occupation_coverage','agent_occupation_labels','agent_industries','process_coverage','task_usage','activity_usage'];
+  const [tables,dwaText,occupationText,release]=await Promise.all([
     Promise.all(names.map(t=>fetchTable(`data/${t}.csv`))),
     fetchOk('data/onet_dwa_reference.txt').then(r=>r.text()),
+    fetchOk('data/onet_occupation_data.txt').then(r=>r.text()),
     fetchOk('data/release.json').then(r=>r.json())
   ]);
   const t=Object.fromEntries(names.map((name,i)=>[name,tables[i]]));
@@ -102,13 +104,15 @@ async function loadCatalog(){
   OCCUPATIONS=t.occupation_coverage;
   USAGE=t.activity_usage;
   $('#release-date').textContent=`RELEASE ${release.date}`;
-  // O*NET's tab-separated file: Element ID, IWA ID, DWA ID, DWA Title.
-  ACTIVITY_TITLES=new Map(dwaText.split(/\r?\n/).slice(1).filter(Boolean).map(line=>line.split('\t')).map(f=>[f[2],f[3]]));
+  const tabbed=text=>text.split(/\r?\n/).slice(1).filter(Boolean).map(line=>line.split('\t'));
+  // O*NET's tab-separated files. DWA Reference: Element ID, IWA ID, DWA ID, DWA Title. Occupation Data: O*NET-SOC Code, Title, Description.
+  ACTIVITY_TITLES=new Map(tabbed(dwaText).map(f=>[f[2],f[3]]));
+  OCCUPATION_TITLES=new Map(tabbed(occupationText).map(f=>[f[0],f[1]]));
   const processOf=new Map(t.processes.map(p=>[p.pcf_id,p])),publisherOf=new Map(t.publishers.map(p=>[p.publisher_id,p]));
   const repoOf=new Map(t.github_repos.map(r=>[r.listing_key,r])),awsOf=new Map(t.aws_listings.map(r=>[r.listing_key,r]));
   const of=name=>groupBy(t[name],'agent_id');
   const listingsOf=of('listings'),statementsOf=of('agent_tasks'),labelsOf=of('agent_processes'),attributesOf=of('agent_attributes');
-  const activitiesOf=of('agent_activities'),packagesOf=of('agent_packages'),metricsOf=of('agent_metrics'),resultsOf=of('agent_results');
+  const activitiesOf=of('agent_activities'),packagesOf=of('agent_packages'),metricsOf=of('agent_metrics'),industriesOf=of('agent_industries');
   const occupationsOf=of('agent_occupations'),occupationLabelOf=new Map(t.agent_occupation_labels.map(l=>[l.agent_id,l]));
   ONET_TASKS=new Map(t.task_usage.map(task=>[task.onet_task_id,task.statement]));
   // Each industry's definition starts "NAICS 2022 sector <code>, <title>:".
@@ -130,8 +134,10 @@ async function loadCatalog(){
       statements:mine(statementsOf).sort((a,b)=>Number(a.task_no)-Number(b.task_no)),
       categories,groups:labels.filter(l=>l.level==='2'),categoryIds:categories.map(l=>l.process.hierarchy_id),
       primary:categories.find(l=>l.role==='primary')?.process.hierarchy_id||'',
-      attributes:mine(attributesOf),activities:mine(activitiesOf),packages:mine(packagesOf),
-      results:mine(resultsOf).sort((a,b)=>b.date.localeCompare(a.date))};
+      // The audience label is left off the site; it stays in agent_attributes.csv.
+      attributes:mine(attributesOf).filter(a=>a.attribute!=='audience'),activities:mine(activitiesOf),packages:mine(packagesOf),
+      // The sectors that employ the primary occupation, largest share first, as agent_industries.csv orders them.
+      industries:mine(industriesOf)};
   });
 }
 const isMarketplace = d=>d.kind==='Marketplace listing';
@@ -302,58 +308,158 @@ function renderTable(){
   $$('.agent-link').forEach(b=>b.addEventListener('click',()=>showSpecimen(b.dataset.agent)));
 }
 
-const quoted=(head,c,color)=>`<li style="--evidence-color:${color}">${head}<blockquote>“${esc(c.evidence_quote)}”</blockquote>${sourceLink(c.source_url,'Quoted from '+shortUrl(c.source_url)+' →')}</li>`;
 const words=value=>value.replaceAll('_',' ');
+const occupationTitle=code=>OCCUPATION_TITLES.get(code)||code;
+// BLS names its government sector with a long list of what it leaves out; the figures keep the name only.
+const sectorName=title=>title.replace(/, excluding .*$/,'');
+// Facts the profile's "At a glance" panel leaves out.
 function profileRows(d){
-  const one=name=>d.attributes.find(a=>a.attribute===name)?.value;
-  const tools=d.attributes.filter(a=>a.attribute==='tool_class').map(a=>words(a.value));
-  const industries=d.attributes.filter(a=>a.attribute==='industry').map(a=>INDUSTRIES.get(a.value));
+  const stated=d.attributes.filter(a=>a.attribute==='industry').map(a=>INDUSTRIES.get(a.value));
   const more=d.listings.filter(l=>l.match_rule!=='identity');
-  const zone=d.occupationLabel?.job_zone_primary,low=d.occupationLabel?.job_zone_min,high=d.occupationLabel?.job_zone_max;
+  const low=d.occupationLabel?.job_zone_min,high=d.occupationLabel?.job_zone_max;
   const p=d.publisherRow;
   const rows=[
     ['Publisher type',esc(`${words(p.type)}, from ${PUBLISHER_BASES[p.type_basis]}`)],
-    ['Industry',industries.length&&esc(industries.join(', '))],
-    ['Preparation level',zone&&esc(`Job Zone ${zone}, ${JOB_ZONES[zone]}, for its primary occupation${low!==high?`; ${low} to ${high} across its occupations`:''}`)],
-    ['Autonomy',one('autonomy')&&esc(words(one('autonomy')))],
-    ['Audience',one('audience')&&esc(words(one('audience')))],
-    ['Tools',tools.length&&esc(tools.join(', '))],
+    ['Industries of its occupation',d.industries.slice(0,3).map(i=>`${esc(sectorName(i.naics_title))} · ${Math.round(i.employment_share)}% of workers`).join('<br>')],
+    ['Stated industry',esc(stated.join(', '))],
+    ['Job Zones of its occupations',low&&low!==high&&esc(`${low} to ${high}`)],
     ['Pricing model',d.pricing_model&&esc(d.pricing_model.split(';').join(', '))],
-    ['License',d.license&&esc(d.license)],
-    ['Also listed at',more.length&&more.map(l=>sourceLink(l.url,shortUrl(l.url))).join('<br>')],
+    ['Also listed at',more.map(l=>sourceLink(l.url,shortUrl(l.url))).join('<br>')],
     ['Downloads',d.downloads&&`${Number(d.downloads.value).toLocaleString('en-US')} in the month to ${esc(d.downloads.month)}, over the ${d.packages.length} package${d.packages.length===1?'':'s'} that name this repository`],
-    // The per-level GAIA scores stay in agent_results.csv.
-    ['Benchmarks',d.results.length&&d.results.filter(r=>!r.metric.startsWith('score_level')).map(r=>sourceLink(r.source_url,`${r.benchmark} · ${r.submission} · ${words(r.metric)} ${r.value} · ${r.date}`)).join('<br>')]
+    ['First seen',esc(d.first_seen)]
   ];
   return rows.filter(([,value])=>value).map(([label,value])=>`<div><dt>${label}</dt><dd>${value}</dd></div>`).join('');
 }
-function showSpecimen(id){
-  const d=DATA.find(d=>d.id===id);if(!d)return;
-  const category=shownCategory(d);
-  const statement=no=>d.statements.find(t=>t.task_no===no);
-  // A label with the task statement it points at.
-  const supported=(head,label,color)=>{const t=statement(label.task_no);return quoted(head,{evidence_quote:t.statement,source_url:t.source_url},color);};
-  const processes=d.categories.length?`<ol class="evidence-list">${d.categories.map(c=>{
-    const id=c.process.hierarchy_id,color=styleFor(id).color;
-    const head=`<span class="task-tag">${esc(id)}</span> <strong>${esc(c.process.name)}</strong> <span class="task-tag${c.role==='primary'?' main-tag':''}">${esc(c.role.toUpperCase())}</span> <span class="task-tag">CONFIDENCE ${esc(c.confidence)}</span>`;
-    const groups=d.groups.filter(g=>g.process.parent_pcf_id===c.pcf_id).map(g=>supported(`<span class="task-tag">${esc(g.process.hierarchy_id)}</span> <strong>${esc(g.process.name)}</strong>`,g,color)).join('');
-    return supported(head,c,color)+(groups&&`<li class="process-groups"><ol class="evidence-list">${groups}</ol></li>`);
-  }).join('')}</ol>`:'<p class="specimen-summary">The text the collection saved supported no process label.</p>';
-  const statements=d.statements.length?`<div class="specimen-tasks"><h3>TASK STATEMENTS · ${d.statements.length}</h3><ol class="evidence-list">${d.statements.map(t=>quoted(`<span class="task-tag">${esc(t.task_no)}</span> <span class="task-tag">${t.origin==='source'?'LISTED BY THE SOURCE':'FOUND IN THE TEXT'}</span>`,{evidence_quote:t.statement,source_url:t.source_url},'#9caac1')).join('')}</ol></div>`:'';
-  const profile=d.attributes.length?`<div class="specimen-tasks"><h3>HOW IT WORKS · ${d.attributes.length}</h3><ol class="evidence-list">${d.attributes.map(a=>quoted(`<span class="task-tag">${esc(a.attribute)}</span> <strong>${esc(words(a.value))}</strong>`,a,'#7f8ea3')).join('')}</ol></div>`:'';
-  const activities=d.activities.length?`<div class="specimen-tasks"><h3>WORK ACTIVITIES · O*NET 29.2 · ${d.activities.length}</h3><ol class="evidence-list">${d.activities.map(a=>quoted(`<span class="task-tag">${esc(a.dwa_id)}</span> <strong>${esc(ACTIVITY_TITLES.get(a.dwa_id)||a.dwa_id)}</strong>`,a,'#3fa6c9')).join('')}</ol></div>`:'';
-  // Each occupation, primary first, with every agent task paired with one of the occupation's O*NET tasks.
-  const byOccupation=groupBy(d.occupations.slice().sort((a,b)=>(a.role==='primary'?0:1)-(b.role==='primary'?0:1)),'onet_soc_code');
-  const occupations=byOccupation.size?`<div class="specimen-tasks"><h3>OCCUPATIONS · O*NET 29.2 · ${byOccupation.size}</h3><ol class="evidence-list">${[...byOccupation].map(([code,pairs])=>{
-    const o=OCCUPATIONS.find(row=>row.soc_code===code.slice(0,7));
-    const head=`<span class="task-tag">${esc(code)}</span> <strong>${esc(o?.title||code)}</strong> <span class="task-tag${pairs[0].role==='primary'?' main-tag':''}">${esc(pairs[0].role.toUpperCase())}</span>${o?.job_zone?` <span class="task-tag">JOB ZONE ${esc(o.job_zone)}</span>`:''}`;
-    const matched=pairs.map(pair=>{const t=statement(pair.task_no);return quoted(`<span class="task-tag">${esc(pair.task_no)}</span> Matches the O*NET task <strong>${esc(ONET_TASKS.get(pair.onet_task_id)||pair.onet_task_id)}</strong>`,{evidence_quote:t.statement,source_url:t.source_url},'#3e7ec8');}).join('');
-    return `<li style="--evidence-color:#3e7ec8">${head}</li><li class="process-groups"><ol class="evidence-list">${matched}</ol></li>`;
-  }).join('')}</ol></div>`:'';
-  const publisher=d.publisherRow.evidence_quote?`<div class="specimen-tasks"><h3>PUBLISHER TYPE</h3><ol class="evidence-list">${quoted(`<strong>${esc(d.publisher)}</strong> <span class="task-tag">${esc(d.publisherRow.type.toUpperCase())}</span>`,d.publisherRow,'#4779be')}</ol></div>`:'';
-  $('#specimen-details').innerHTML=`<div class="specimen-hero">${fishSVG(category)}<div><p class="eyebrow">${esc(d.id)} / ${esc(shortName(category))}</p><h2 id="specimen-title">${esc(d.name)}</h2></div></div><p class="specimen-summary">${esc(d.description)}</p><dl class="specimen-data"><div><dt>Homepage</dt><dd>${sourceLink(d.url,shortUrl(d.url))}</dd></div><div><dt>Source</dt><dd>${sourceLink(d.source_url,shortUrl(d.source_url))}</dd></div><div><dt>Publisher</dt><dd>${esc(d.publisher)} · ${esc(d.kind)}</dd></div>${d.created_on?`<div><dt>Repository created</dt><dd>${esc(d.created_on)}</dd></div>`:''}${starsOf(d)?`<div><dt>GitHub stars</dt><dd>${starsOf(d).toLocaleString('en-US')}</dd></div>`:''}${profileRows(d)}</dl><div class="specimen-tasks"><h3>PROCESSES · APQC PCF 8.0 · ${d.categories.length+d.groups.length}</h3>${processes}</div>${statements}${profile}${activities}${occupations}${publisher}<p class="specimen-disclaimer">Each quote is copied from the source text the collection saved. It records what the project says it does, not a measured capability. A process label says which business process the stated tasks are steps of. A Job Zone is the preparation the occupation's work needs, not a seniority of the agent. Downloads and benchmark results are measured by their sources.</p>`;
-  $('#specimen-dialog').showModal();
+
+// The agent profile: a header, five tabs and a footer inside #specimen-dialog.
+const AP_ICONS={
+  external:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M10 5H5a1 1 0 0 0-1 1v13a1 1 0 0 0 1 1h13a1 1 0 0 0 1-1v-5"/></svg>',
+  github:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 20c-4 1-4-2-6-2m12 4v-4c0-1 .1-1.6-.5-2.2 3.2-.4 6.5-1.6 6.5-7.1 0-1.6-.6-2.8-1.5-3.8.2-.5.7-2-.2-3.8 0 0-1.2-.4-3.9 1.5a13.6 13.6 0 0 0-7 0C5.2.7 4 .9 4 .9c-.9 1.8-.4 3.3-.2 3.8C2.9 5.7 2.3 7 2.3 8.5c0 5.5 3.3 6.7 6.5 7.1-.5.5-.8 1.1-.8 2.2V22" transform="translate(1 0) scale(.9)"/></svg>',
+  copy:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M15 8V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h4"/></svg>',
+  expand:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>',
+  search:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>'
+};
+let apCurrent=null;
+let apDescriptionObserver=null;
+const apStatement=(d,no)=>d.statements.find(t=>t.task_no===no);
+// `label` is HTML the caller has already escaped; an address that is not a web link shows as plain text.
+const apLink=(url,label,cls='')=>/^https?:\/\//i.test(url||'')?`<a class="${cls}" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${label}</a>`:label.replace(/<svg.*?<\/svg>/g,'');
+const apBadge=(text,cls='')=>`<span class="ap-badge ${cls}">${esc(text)}</span>`;
+const apEmpty=text=>`<div class="ap-empty">${esc(text)}</div>`;
+const apTaskButton=no=>`<button type="button" class="ap-task-jump" data-ap-task="${esc(no)}">Task ${esc(no)}</button>`;
+function apEvidence(quote,url,no,caption='View source evidence'){
+  if(!quote)return '';
+  return `<details class="ap-evidence"><summary>${caption}${no?`<span class="ap-evidence-task">TASK ${esc(no)}</span>`:''}</summary><div class="ap-evidence-body"><blockquote>“${esc(quote)}”</blockquote><div class="ap-source">${apLink(url,esc(shortUrl(url)))}${no?`<span>·</span>${apTaskButton(no)}`:''}</div></div></details>`;
 }
+function apProcessCard(d,c,compact=false){
+  const groups=d.groups.filter(g=>g.process.parent_pcf_id===c.pcf_id),t=apStatement(d,c.task_no);
+  return `<article class="ap-card"><div class="ap-process-mark" style="background:${styleFor(c.process.hierarchy_id).color}"></div><div class="ap-card-inner"><div class="ap-card-heading-row"><div><div class="ap-badges">${apBadge('APQC '+c.process.hierarchy_id,'purple')}${apBadge(c.role==='primary'?'Primary process':'Secondary process','primary-badge')}</div><h4 class="ap-card-title">${esc(c.process.name)}</h4></div>${!compact?`<span class="ap-confidence">Model score<br><b>${esc(c.confidence)}</b> / 1</span>`:''}</div></div>${compact?'':apEvidence(t?.statement,t?.source_url,c.task_no)}${groups.map(g=>{const gt=apStatement(d,g.task_no);return `<div class="ap-group"><p class="ap-group-title"><code>${esc(g.process.hierarchy_id)}</code>${esc(g.process.name)}</p></div>${compact?'':apEvidence(gt?.statement,gt?.source_url,g.task_no)}`;}).join('')}</article>`;
+}
+// Each occupation, primary first, with the agent tasks paired with its O*NET tasks.
+function apOccupationData(d){
+  return [...groupBy(d.occupations.slice().sort((a,b)=>(a.role==='primary'?0:1)-(b.role==='primary'?0:1)),'onet_soc_code')];
+}
+function apOccupationCard(d,code,pairs,compact=false){
+  const zone=OCCUPATIONS.find(r=>r.soc_code===code.slice(0,7))?.job_zone;
+  return `<article class="ap-card"><div class="ap-card-inner"><div class="ap-badges">${apBadge(code,'blue')}${apBadge(pairs[0].role==='primary'?'Primary occupation':'Secondary occupation','primary-badge')}</div><h4 class="ap-card-title">${esc(occupationTitle(code))}</h4><p class="ap-card-caption">${pairs.length} task ${pairs.length===1?'match':'matches'}${zone?` · Job Zone ${esc(zone)}`:''}</p></div>${!compact?`<div class="ap-occupation-matches"><p class="ap-section-label">Matched occupational tasks</p>${pairs.map(p=>{const t=apStatement(d,p.task_no);return `<article class="ap-card"><div class="ap-pair">${apBadge('O*NET TASK '+p.onet_task_id,'blue')}<p class="ap-card-title">${esc(ONET_TASKS.get(p.onet_task_id)||p.onet_task_id)}</p></div>${apEvidence(t?.statement,t?.source_url,p.task_no,'View agent task & evidence')}</article>`;}).join('')}</div>${JOB_ZONES[zone]?`<p class="ap-preparation">Job Zone ${esc(zone)} means ${esc(JOB_ZONES[zone])} for this occupation’s work.</p>`:''}`:''}</article>`;
+}
+function apAttributeCards(d){
+  const label=a=>a.attribute==='industry'?['stated industry',INDUSTRIES.get(a.value)]:[words(a.attribute),words(a.value)];
+  return d.attributes.map(a=>`<article class="ap-card"><div class="ap-card-inner"><h4 class="ap-card-title">${esc(label(a)[0])} <span class="ap-badge">${esc(label(a)[1])}</span></h4></div>${apEvidence(a.evidence_quote,a.source_url)}</article>`).join('');
+}
+function apMetadata(d){
+  const autonomy=d.attributes.find(a=>a.attribute==='autonomy')?.value;
+  const tools=d.attributes.filter(a=>a.attribute==='tool_class').map(a=>words(a.value));
+  const zone=d.occupationLabel?.job_zone_primary,industry=d.industries[0];
+  const license=d.license==='NOASSERTION'?'Not specified':d.license;
+  const rows=[
+    ['Publisher',esc(d.publisher)],['Publisher type',esc(words(d.publisherRow.type))],
+    ['Repository created',esc(d.created_on)],['GitHub stars',starsOf(d)&&starsOf(d).toLocaleString('en-US')],
+    ['Autonomy',autonomy&&esc(words(autonomy))],
+    ['Main industry',industry&&`${esc(sectorName(industry.naics_title))}<br>${Math.round(industry.employment_share)}% of its occupation’s workers`],
+    ['Preparation level',zone&&`Job Zone ${esc(zone)}<br>${esc(JOB_ZONES[zone])}`],
+    ['License',esc(license)],
+    ['Tools',tools.length&&`<div class="ap-tools">${tools.map(t=>`<span>${esc(t)}</span>`).join('')}</div>`]
+  ];
+  return `<aside class="ap-meta"><h3 class="ap-section-label">At a glance</h3><dl>${rows.filter(([,v])=>v).map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl><p class="ap-meta-note">Industry and preparation level describe the agent’s primary occupation. They are not read from the agent’s text.</p></aside>`;
+}
+function apOverview(d){
+  const occupations=apOccupationData(d);
+  return `<div class="ap-overview-grid"><div><section class="ap-block"><div class="ap-mini-heading"><h3 class="ap-section-label">Business processes</h3>${d.categories.length?'<button class="ap-text-button" data-ap-go="processes">View evidence</button>':''}</div>${d.categories.map(c=>apProcessCard(d,c,true)).join('')||apEmpty('No process label is supported by the saved text.')}</section><section class="ap-block"><div class="ap-mini-heading"><h3 class="ap-section-label">Connected occupations</h3>${occupations.length?'<button class="ap-text-button" data-ap-go="occupations">View task matches</button>':''}</div>${occupations.slice(0,2).map(([c,p])=>apOccupationCard(d,c,p,true)).join('')||apEmpty('No occupational task matches are recorded.')}${occupations.length>2?`<button class="ap-text-button" data-ap-go="occupations">View all ${occupations.length} occupations</button>`:''}</section><details class="ap-attributes"><summary>How it works · ${d.attributes.length} source-backed attributes</summary><div class="ap-attributes-grid">${apAttributeCards(d)||apEmpty('No attributes are recorded.')}</div></details><details class="ap-attributes"><summary>More record details</summary><dl class="ap-facts">${profileRows(d)}</dl>${apEvidence(d.publisherRow.evidence_quote,d.publisherRow.source_url,undefined,'View publisher evidence')}</details></div>${apMetadata(d)}</div>`;
+}
+// The labels that point at one task statement. An activity link carries the statement's text as its quote.
+function apTaskRelations(d,t){
+  return {
+    processes:[...d.categories,...d.groups].filter(l=>l.task_no===t.task_no),
+    occupations:new Set(d.occupations.filter(l=>l.task_no===t.task_no).map(l=>l.onet_soc_code)).size,
+    activities:d.activities.filter(l=>l.evidence_quote===t.statement).length
+  };
+}
+const apIsMapped=r=>r.processes.length||r.occupations||r.activities;
+function apTaskCard(d,t){
+  const r=apTaskRelations(d,t);
+  return `<article class="ap-card ap-task" id="ap-task-${esc(t.task_no)}"><div class="ap-card-inner"><div class="ap-task-top">${apBadge('TASK '+t.task_no)}<span class="ap-task-origin">${t.origin==='source_list'?'Listed by the source':'Found in the source text'}</span></div><p class="ap-task-text">${esc(t.statement)}</p>${apIsMapped(r)?`<div class="ap-task-maps">${r.processes.map(l=>`<button data-ap-go="processes">APQC ${esc(l.process.hierarchy_id)}</button>`).join('')}${r.activities?`<button data-ap-go="activities">${r.activities} work ${r.activities===1?'activity':'activities'}</button>`:''}${r.occupations?`<button data-ap-go="occupations">${r.occupations} linked ${r.occupations===1?'occupation':'occupations'}</button>`:''}</div>`:''}</div><details class="ap-evidence"><summary>Source</summary><div class="ap-evidence-body"><div class="ap-source">${apLink(t.source_url,esc(shortUrl(t.source_url)))}<span>· Copied word for word from the source</span></div></div></details></article>`;
+}
+function apTasks(){
+  return `<h3 class="ap-section-heading">What the agent says it does</h3><p class="ap-section-description">Task statements copied from the agent’s own text. Open a source or follow a mapping to see where it fits.</p><div class="ap-task-toolbar"><label class="ap-search-wrap">${AP_ICONS.search}<input type="search" class="ap-search" id="ap-task-search" placeholder="Search task statements…" aria-label="Search task statements"></label><label class="ap-mapped-label"><input id="ap-mapped" type="checkbox">With mappings only</label></div><p class="ap-results" id="ap-task-results" aria-live="polite"></p><div class="ap-task-list" id="ap-task-list"></div>`;
+}
+function apProcesses(d){
+  return `<h3 class="ap-section-heading">Where the work fits</h3><p class="ap-section-description">Business processes in APQC’s Process Classification Framework 8.0. Each label connects to a task statement and its source.</p>${d.categories.map(c=>apProcessCard(d,c)).join('')||apEmpty('No process label is supported by the saved text.')}<p class="ap-confidence-help">Model scores rank an agent’s process categories. They are not probabilities or measures of how well the agent works.</p>`;
+}
+function apActivities(d){
+  return `<h3 class="ap-section-heading">Work activities</h3><p class="ap-section-description">Detailed Work Activities in O*NET 29.2 that the agent’s text says it performs. Open an activity to see the quote behind it.</p>${d.activities.map(a=>{const t=d.statements.find(t=>t.statement===a.evidence_quote);return `<article class="ap-card"><div class="ap-card-inner">${apBadge(a.dwa_id,'blue')}<h4 class="ap-card-title">${esc(ACTIVITY_TITLES.get(a.dwa_id)||a.dwa_id)}</h4></div>${apEvidence(a.evidence_quote,a.source_url,t?.task_no)}</article>`;}).join('')||apEmpty('No work activities are recorded for this agent.')}`;
+}
+function apOccupations(d){
+  return `<h3 class="ap-section-heading">The occupations behind the tasks</h3><p class="ap-section-description">The agent’s task statements matched to occupational tasks in O*NET 29.2. Open the evidence of a match to compare the two texts.</p>${apOccupationData(d).map(([c,p])=>apOccupationCard(d,c,p)).join('')||apEmpty('No occupational task matches are recorded for this agent.')}`;
+}
+function apRenderTaskList(){
+  const d=apCurrent;
+  const q=$('#ap-task-search').value.trim().toLowerCase(),mapped=$('#ap-mapped').checked;
+  const rows=d.statements.filter(t=>(!q||t.statement.toLowerCase().includes(q))&&(!mapped||apIsMapped(apTaskRelations(d,t))));
+  $('#ap-task-list').innerHTML=rows.map(t=>apTaskCard(d,t)).join('')||apEmpty('No task statements match these filters.');
+  $('#ap-task-results').textContent=`${rows.length} of ${d.statements.length} task statements`;
+}
+function apSwitch(tab,focus=false){
+  const root=$('#specimen-details');
+  root.querySelectorAll('[role=tab]').forEach(b=>{const selected=b.dataset.apTab===tab;b.setAttribute('aria-selected',String(selected));b.tabIndex=selected?0:-1;if(selected&&focus)b.focus();});
+  root.querySelectorAll('[role=tabpanel]').forEach(p=>p.hidden=p.id!=='ap-panel-'+tab);
+  root.querySelector('.ap-scroll').scrollTop=0;
+}
+function showSpecimen(id){
+  const d=DATA.find(r=>r.id===id);if(!d)return;
+  apCurrent=d;
+  const category=primaryOf(d),s=styleFor(category),dialog=$('#specimen-dialog');
+  dialog.style.setProperty('--profile-accent',s.color);dialog.style.setProperty('--profile-soft',s.color+'12');
+  const tabs=[['overview','Overview',null,apOverview],['tasks','Tasks',d.statements.length,apTasks],['processes','Processes',d.categories.length+d.groups.length,apProcesses],['activities','Work activities',d.activities.length,apActivities],['occupations','Occupations',apOccupationData(d).length,apOccupations]];
+  $('#specimen-details').innerHTML=`<div class="ap-topline"><strong>AGENTARIUM</strong><span>/</span><span>AGENT PROFILE</span><span class="ap-id">${esc(d.id.toUpperCase())}</span></div><button type="button" class="ap-expand" id="ap-expand" aria-label="${dialog.classList.contains('expanded')?'Restore popup size':'Expand popup'}" aria-pressed="${dialog.classList.contains('expanded')}">${AP_ICONS.expand}</button><header class="ap-hero"><div class="ap-avatar">${fishSVG(category)}</div><div class="ap-hero-copy"><p class="ap-category">${esc(category===NONE?'No process label':shortName(category))} / ${esc(s.species)}</p><h2 id="specimen-title">${esc(d.name)}</h2><p class="ap-description" id="ap-description">${esc(d.description)}</p><button class="ap-description-toggle" id="ap-description-toggle" aria-expanded="false" aria-controls="ap-description" hidden>Read full description</button></div><div class="ap-actions">${apLink(d.url,AP_ICONS.external+'Homepage','ap-btn primary')}${apLink(d.source_url,(/github\.com/i.test(d.source_url)?AP_ICONS.github+'GitHub':AP_ICONS.external+'Source'),'ap-btn')}</div></header><div class="ap-tabs" role="tablist" aria-label="Agent profile sections">${tabs.map(([id,title,n],i)=>`<button type="button" class="ap-tab" id="ap-tab-${id}" role="tab" data-ap-tab="${id}" aria-controls="ap-panel-${id}" aria-selected="${i===0}" tabindex="${i===0?0:-1}">${title}${n!==null?`<span class="ap-count">${n}</span>`:''}</button>`).join('')}</div><div class="ap-scroll">${tabs.map(([id,,,render],i)=>`<section class="ap-panel" id="ap-panel-${id}" role="tabpanel" aria-labelledby="ap-tab-${id}" tabindex="0" ${i?'hidden':''}>${render(d)}</section>`).join('')}</div><footer class="ap-foot"><p>Each quote is copied from the text the collection saved. It records what the project says the agent does, not a measured capability.</p><button type="button" class="ap-copy" id="ap-copy">${AP_ICONS.copy}<span>Copy profile link</span></button><span class="sr-only" id="ap-copy-status" role="status" aria-live="polite"></span></footer>`;
+  apRenderTaskList();
+  $('#ap-task-search').addEventListener('input',apRenderTaskList);
+  $('#ap-mapped').addEventListener('change',apRenderTaskList);
+  $('#ap-expand').addEventListener('click',()=>{const expanded=dialog.classList.toggle('expanded');$('#ap-expand').setAttribute('aria-pressed',String(expanded));$('#ap-expand').setAttribute('aria-label',expanded?'Restore popup size':'Expand popup');});
+  $('#ap-copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(location.href);$('#ap-copy span').textContent='Link copied';$('#ap-copy-status').textContent='Profile link copied.';}catch{$('#ap-copy-status').textContent='Copy this profile’s address from your browser.';$('#ap-copy span').textContent='Use browser address';}});
+  const url=new URL(location.href);url.searchParams.set('agent',id);history.replaceState(null,'',url);
+  if(!dialog.open)dialog.showModal();
+  // The description is cut to two lines; the toggle shows only when that hides some of it.
+  const description=$('#ap-description'),descriptionToggle=$('#ap-description-toggle');
+  if(apDescriptionObserver)apDescriptionObserver.disconnect();
+  const measureDescription=()=>{descriptionToggle.hidden=!description.classList.contains('ap-description-open')&&description.scrollHeight<=description.clientHeight+1;};
+  descriptionToggle.addEventListener('click',()=>{const expanded=description.classList.toggle('ap-description-open');descriptionToggle.setAttribute('aria-expanded',String(expanded));descriptionToggle.textContent=expanded?'Show less':'Read full description';measureDescription();});
+  apDescriptionObserver=new ResizeObserver(measureDescription);apDescriptionObserver.observe(description);measureDescription();
+  dialog.querySelector('.dialog-close').focus({preventScroll:true});
+}
+$('#specimen-details').addEventListener('click',e=>{
+  const tab=e.target.closest('[data-ap-tab]'),go=e.target.closest('[data-ap-go]'),jump=e.target.closest('[data-ap-task]');
+  if(tab)apSwitch(tab.dataset.apTab);
+  if(go)apSwitch(go.dataset.apGo,true);
+  if(jump){apSwitch('tasks',true);$('#ap-task-search').value='';$('#ap-mapped').checked=false;apRenderTaskList();const task=document.getElementById('ap-task-'+jump.dataset.apTask);if(task){task.scrollIntoView({block:'center',behavior:'instant'});task.classList.add('ap-highlight');}}
+});
+$('#specimen-details').addEventListener('keydown',e=>{
+  const tab=e.target.closest('[role=tab]');if(!tab)return;
+  const tabs=[...$('#specimen-details').querySelectorAll('[role=tab]')],at=tabs.indexOf(tab);
+  const next=e.key==='ArrowRight'?(at+1)%tabs.length:e.key==='ArrowLeft'?(at+tabs.length-1)%tabs.length:e.key==='Home'?0:e.key==='End'?tabs.length-1:null;
+  if(next!==null){e.preventDefault();apSwitch(tabs[next].dataset.apTab,true);}
+});
+$('#specimen-dialog').addEventListener('close',()=>{const url=new URL(location.href);url.searchParams.delete('agent');history.replaceState(null,'',url);});
 
 function downloadCSV(){
   const rows=getFiltered();
@@ -384,7 +490,7 @@ function updateScroll(){
   $('#level-number').textContent=`${String(closest+1).padStart(2,'0')} / ${pad(sections.length)}`;
   $('#next-label').textContent=closest===sections.length-1?'OVERVIEW ↑':'CONTINUE ↓';
   $('#next-depth').setAttribute('aria-label',closest===sections.length-1?'Return to overview':'Continue to '+sections[closest+1].dataset.label);
-  const ids=['surface','habitat','functions','functions','functions','functions','functions','functions','catalog','method'];
+  const ids=['surface','habitat','functions','functions','functions','functions','functions','functions','functions','catalog','method'];
   $$('.site-header nav a').forEach(a=>{if(a.hash==='#'+ids[closest])a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});
 }
 
@@ -476,7 +582,7 @@ function renderCatalog(){
   $('#overview-tasks').textContent=pad(STATEMENTS);
   $('#overview-claims').textContent=pad(LABELS);
   presentCategories().forEach(id=>{const option=document.createElement('option');option.value=id;option.textContent=id===NONE?categoryName(id):`${id} ${categoryName(id)}`;$('#catalog-function').append(option);});
-  renderHabitat();renderFigures();renderProcessGroups();renderObservationField();renderOccupations();renderGroups();renderProfiles();renderUsage();renderTable();
+  renderHabitat();renderFigures();renderProcessGroups();renderObservationField();renderOccupations();renderAutonomy();renderIndustries();renderUsage();renderTable();
 }
 function showLoadError(error){
   $('#creatures').innerHTML='<p class="habitat-empty mono">THE CATALOG COULD NOT BE LOADED. PLEASE RELOAD THE PAGE.</p>';
@@ -485,7 +591,7 @@ function showLoadError(error){
 }
 
 renderScenery();applyMotion();resize();requestAnimationFrame(animation);
-loadCatalog().then(renderCatalog,showLoadError);
+loadCatalog().then(()=>{renderCatalog();const requested=new URL(location.href).searchParams.get('agent');if(requested)showSpecimen(requested);},showLoadError);
 $('#habitat-shuffle').addEventListener('click',renderCreatures);
 reducedQuery.addEventListener('change',e=>{motionPaused=e.matches;applyMotion();});
 $('#habitat-pause').addEventListener('click',()=>{habitatPaused=!habitatPaused;$('#habitat-ocean').classList.toggle('is-paused',habitatPaused);$('#habitat-pause').textContent=habitatPaused?'> Resume habitat':'II Pause habitat';$('#habitat-pause').setAttribute('aria-pressed',String(habitatPaused));});
@@ -495,8 +601,6 @@ $('#previous-page').addEventListener('click',()=>{page=Math.max(0,page-1);render
 $('#next-page').addEventListener('click',()=>{page++;renderTable();});
 for(const [key,first] of [['name',1],['stars',-1],['created',-1]])$(`#sort-${key}`).addEventListener('click',()=>{sortDirection=sortBy===key?-sortDirection:first;sortBy=key;page=0;renderTable();});
 $('#download-csv').addEventListener('click',downloadCSV);
-$('#wage-plot').addEventListener('click',e=>{const c=e.target.closest('circle[data-soc]');if(c)showOccupation(c);});
-$('#wage-plot').addEventListener('keydown',e=>{const c=e.target.closest('circle[data-soc]');if(c&&(e.key==='Enter'||e.key===' ')){e.preventDefault();showOccupation(c);}});
 $$('[data-dialog]').forEach(b=>b.addEventListener('click',()=>$('#'+b.dataset.dialog).showModal()));
 $$('dialog').forEach(dialog=>{
   dialog.querySelector('.dialog-close').addEventListener('click',()=>dialog.close());
@@ -509,7 +613,9 @@ $$('a[href^="#"]').forEach(link=>link.addEventListener('click',event=>{
   if(!section)return;
   event.preventDefault();
   if(location.hash!==link.hash)history.pushState(null,'',link.hash);
-  navigateToSection(sections.indexOf(section));
+  // A definition sits far below the top of its section, so the page goes to the definition itself.
+  if(target.closest('.definitions'))target.scrollIntoView({behavior:reducedQuery.matches?'auto':'smooth'});
+  else navigateToSection(sections.indexOf(section));
   if(link.classList.contains('skip-link')){target.setAttribute('tabindex','-1');target.focus({preventScroll:true});}
 }));
 window.addEventListener('popstate',()=>{const target=document.getElementById(location.hash.slice(1))||sections[0];const section=target.closest('.depth-section');if(section)navigateToSection(sections.indexOf(section));});
@@ -550,49 +656,62 @@ function renderObservationField(){
   svg.querySelectorAll('a').forEach(a=>a.addEventListener('click',event=>{event.preventDefault();showSpecimen(a.dataset.agent);}));
 }
 
-// Occupation coverage, from data/occupation_coverage.csv: the share of each occupation's O*NET tasks that agents claim.
-const OCCUPATION_ROWS = 12;
-const shareOf = o=>Number(o.tasks_claimed)/Number(o.tasks);
+// Occupation figures, from agent_occupation_labels.csv: each agent counts under its primary occupation.
+const OCCUPATION_ROWS = 10;
+// Bands of mean annual wage, by their lower bound. The cut points are this page's, chosen for round numbers.
+const WAGE_BANDS = [[0,'Under $50k'],[50000,'$50k to $75k'],[75000,'$75k to $100k'],[100000,'$100k to $150k'],[150000,'$150k and over']];
 const percent = share=>`${(share*100).toFixed(share&&share<.1?1:0)}%`;
+const count = n=>Number(n).toLocaleString('en-US');
+/** Rows of {label, agents, workers}: each row's share of all agents beside its share of all US workers. */
+function renderShares(selector,rows){
+  const total=key=>rows.reduce((sum,row)=>sum+row[key],0);
+  const agents=total('agents'),workers=total('workers');
+  const max=Math.max(...rows.flatMap(row=>[row.agents/agents,row.workers/workers]));
+  const bar=share=>`<span style="width:${share/max*100}%"></span>`;
+  $(selector).innerHTML=rows.map(row=>{
+    const a=row.agents/agents,w=row.workers/workers;
+    const detail=`${row.label}: ${agentCount(row.agents)} of ${agents} (${percent(a)}); ${count(row.workers)} of ${count(workers)} US workers (${percent(w)})`;
+    return `<div class="occupation-row" title="${esc(detail)}"><span class="occupation-label">${esc(row.label)}</span><span class="usage-track" role="img" aria-label="${esc(detail)}">${bar(a)}${bar(w)}</span><span class="occupation-number mono">${percent(a)} · ${percent(w)}</span></div>`;
+  }).join('');
+}
 function renderOccupations(){
-  const claimed=OCCUPATIONS.filter(o=>Number(o.tasks_claimed));
-  $('#occupation-tag').textContent=`${claimed.length} of ${OCCUPATIONS.length} occupations have a claimed task.`;
-  const axis='fill="#7f94ad" font-size="12" font-family="monospace"';
-  if(!claimed.length){
-    $('#occupation-chart').innerHTML='<p class="habitat-empty mono">NO WORK ACTIVITIES ARE LINKED YET</p>';
-    $('#wage-plot').innerHTML=`<text x="270" y="165" text-anchor="middle" ${axis}>NO WORK ACTIVITIES ARE LINKED YET</text>`;
+  const labeled=DATA.filter(d=>d.occupationLabel?.occupation_primary).map(d=>d.occupationLabel);
+  if(!labeled.length){
+    for(const chart of ['occupation','wage','group'])$(`#${chart}-chart`).innerHTML='<p class="habitat-empty mono">NO OCCUPATIONS ARE LINKED YET</p>';
     return;
   }
-  const top=claimed.slice().sort((a,b)=>shareOf(b)-shareOf(a)||Number(b.tasks_claimed)-Number(a.tasks_claimed)).slice(0,OCCUPATION_ROWS);
-  $('#occupation-chart').innerHTML=top.map(o=>`<div class="occupation-row" title="${esc(o.title)}: ${o.tasks_claimed} of ${o.tasks} tasks, claimed by ${agentCount(Number(o.agents))}"><span class="occupation-label">${esc(o.title)}</span><span class="occupation-track"><span style="width:${shareOf(o)*100}%"></span></span><span class="occupation-number mono">${percent(shareOf(o))}</span></div>`).join('');
+  const counts=[...groupBy(labeled,'occupation_primary')].map(([code,rows])=>({code,agents:rows.length})).sort((a,b)=>b.agents-a.agents);
+  $('#occupation-tag').textContent=`${labeled.length} of ${agentCount(DATA.length)} have one, across ${counts.length} occupations.`;
+  // BLS publishes wages and employment by 6-digit SOC code, which pools O*NET occupations such as 15-1299.04.
+  const pooled=new Map(OCCUPATIONS.map(o=>[o.soc_code,o]));
+  const top=counts.slice(0,OCCUPATION_ROWS);
+  $('#occupation-chart').innerHTML=top.map(({code,agents})=>{
+    const o=pooled.get(code.slice(0,7));
+    const detail=`${code} ${occupationTitle(code)}: ${agentCount(agents)}${o?.annual_mean_wage?` · SOC ${o.soc_code} mean annual wage $${count(o.annual_mean_wage)}`:''}${o?.employment?` · ${count(o.employment)} employed`:''}`;
+    return `<div class="occupation-row" title="${esc(detail)}"><span class="occupation-label">${esc(occupationTitle(code))}</span><span class="occupation-track"><span style="width:${agents/top[0].agents*100}%"></span></span><span class="occupation-number mono">${agents}</span></div>`;
+  }).join('');
 
-  const plotted=OCCUPATIONS.filter(o=>Number(o.annual_mean_wage)&&Number(o.employment));
-  const left=58,right=522,plotTop=18,bottom=282;
-  const wages=plotted.map(o=>Math.log10(Number(o.annual_mean_wage)));
-  const lo=Math.min(...wages),hi=Math.max(...wages),shareMax=Math.max(...plotted.map(shareOf));
-  const yMax=Math.ceil(shareMax*4)/4||.25;
-  const x=wage=>left+(Math.log10(wage)-lo)/(hi-lo)*(right-left);
-  const y=share=>bottom-share/yMax*(bottom-plotTop);
-  const maxEmployment=Math.max(...plotted.map(o=>Number(o.employment)));
-  let html='<title>Occupations by mean annual wage and share of tasks claimed by agents</title><desc>One circle per occupation. Horizontal position is its mean annual wage on a log scale; vertical position is the share of its O*NET tasks that at least five agents claim; circle area is its employment.</desc>';
-  for(let s=0;s<=yMax+1e-9;s+=yMax/4)html+=`<line x1="${left}" y1="${y(s)}" x2="${right}" y2="${y(s)}" stroke="#20324826"/><text x="${left-8}" y="${y(s)+4}" text-anchor="end" ${axis}>${percent(s)}</text>`;
-  for(const wage of [25000,50000,100000,200000])if(Math.log10(wage)>=lo&&Math.log10(wage)<=hi)html+=`<text x="${x(wage)}" y="${bottom+18}" text-anchor="middle" ${axis}>$${wage/1000}k</text>`;
-  html+=`<text x="${left}" y="${plotTop-6}" ${axis} letter-spacing="1">↑ SHARE OF TASKS CLAIMED</text><text x="${right}" y="${bottom+38}" text-anchor="end" ${axis} letter-spacing="1">MEAN ANNUAL WAGE →</text>`;
-  // Largest first, so small occupations stay visible on top.
-  for(const o of plotted.slice().sort((a,b)=>Number(b.employment)-Number(a.employment))){
-    // Area proportional to employment; the smallest occupations are drawn at a minimum size so they stay visible.
-    const r=Math.max(1.5,12*Math.sqrt(Number(o.employment)/maxEmployment));
-    html+=`<circle data-soc="${esc(o.soc_code)}" tabindex="0" role="button" aria-label="${esc(o.title)}" cx="${x(Number(o.annual_mean_wage)).toFixed(1)}" cy="${y(shareOf(o)).toFixed(1)}" r="${r.toFixed(1)}" fill="${Number(o.tasks_claimed)?'#3e7ec8':'#9aa7b6'}" fill-opacity="${Number(o.tasks_claimed)?.45:.18}" stroke="${Number(o.tasks_claimed)?'#3e7ec8':'none'}" stroke-width=".8"><title>${esc(o.title)} · $${Number(o.annual_mean_wage).toLocaleString('en-US')} · ${Number(o.employment).toLocaleString('en-US')} employed · ${percent(shareOf(o))} of tasks claimed</title></circle>`;
-  }
-  $('#wage-plot').innerHTML=html;
-  $('#wage-detail').textContent='Select a circle to see its occupation.';
-}
-function showOccupation(circle){
-  const o=OCCUPATIONS.find(row=>row.soc_code===circle.dataset.soc);
-  $$('#wage-plot circle.selected').forEach(c=>c.classList.remove('selected'));
-  circle.classList.add('selected');
-  circle.parentNode.append(circle);
-  $('#wage-detail').innerHTML=`<strong>${esc(o.title)}</strong> (SOC ${esc(o.soc_code)}) · $${Number(o.annual_mean_wage).toLocaleString('en-US')} mean wage · ${Number(o.employment).toLocaleString('en-US')} employed · ${o.tasks_claimed} of ${o.tasks} tasks claimed (${percent(shareOf(o))}) by ${agentCount(Number(o.agents))} · ${o.tasks_matched} matched directly to an agent task · Job Zone ${esc(o.job_zone)}`;
+  const band=wage=>WAGE_BANDS.findLastIndex(([floor])=>Number(wage)>=floor);
+  const paid=labeled.filter(label=>label.annual_mean_wage_primary);
+  const waged=OCCUPATIONS.filter(o=>o.annual_mean_wage&&o.employment);
+  renderShares('#wage-chart',WAGE_BANDS.map(([,label],i)=>({
+    label,
+    agents:paid.filter(agent=>band(agent.annual_mean_wage_primary)===i).length,
+    workers:waged.filter(o=>band(o.annual_mean_wage)===i).reduce((sum,o)=>sum+Number(o.employment),0)
+  })));
+  $('#wage-tag').textContent=`US workers are those in the ${waged.length} occupations that have O*NET tasks and a published wage. ${agentCount(labeled.length-paid.length)} whose occupation has no published wage ${labeled.length-paid.length===1?'is':'are'} left out.`;
+
+  const groups=new Map(Object.entries(MAJOR_GROUPS).map(([code,label])=>[code,{label,agents:0,workers:0}]));
+  const groupOf=code=>{
+    const group=groups.get(code.slice(0,2));
+    if(!group)throw new Error(`no major group title for SOC code ${code}`);
+    return group;
+  };
+  for(const label of labeled)groupOf(label.occupation_primary).agents++;
+  for(const o of OCCUPATIONS)groupOf(o.soc_code).workers+=Number(o.employment);
+  const rows=[...groups.values()].sort((a,b)=>b.agents-a.agents||b.workers-a.workers);
+  $('#group-chart').style.setProperty('--rows',Math.ceil(rows.length/2));
+  renderShares('#group-chart',rows);
 }
 
 // Titles of the 2018 Standard Occupational Classification major groups, by the first two digits of a SOC code.
@@ -604,38 +723,23 @@ const MAJOR_GROUPS = {
   39:'Personal Care and Service',41:'Sales and Related',43:'Office and Administrative Support',45:'Farming, Fishing, and Forestry',
   47:'Construction and Extraction',49:'Installation, Maintenance, and Repair',51:'Production',53:'Transportation and Material Moving'
 };
-// Occupation coverage pooled by major group: tasks claimed over tasks, summed across the group's occupations.
-function renderGroups(){
-  const groups=new Map();
-  for(const o of OCCUPATIONS){
-    const code=o.soc_code.slice(0,2);
-    if(!MAJOR_GROUPS[code])throw new Error(`occupation_coverage.csv: no major group title for SOC code ${o.soc_code}`);
-    if(!groups.has(code))groups.set(code,{title:MAJOR_GROUPS[code],tasks:0,tasks_claimed:0,employment:0});
-    const g=groups.get(code);
-    g.tasks+=Number(o.tasks);g.tasks_claimed+=Number(o.tasks_claimed);g.employment+=Number(o.employment);
-  }
-  const rows=[...groups.values()].sort((a,b)=>shareOf(b)-shareOf(a));
-  $('#group-chart').style.setProperty('--rows',Math.ceil(rows.length/2));
-  $('#group-chart').innerHTML=rows.map(g=>`<div class="occupation-row" title="${esc(g.title)}: ${g.tasks_claimed} of ${g.tasks} tasks · ${g.employment.toLocaleString('en-US')} employed in its occupations with a BLS estimate"><span class="occupation-label">${esc(g.title)}</span><span class="occupation-track"><span style="width:${shareOf(g)*100}%"></span></span><span class="occupation-number mono">${percent(shareOf(g))}</span></div>`).join('');
-}
-
-// Agent profiles, from agent_attributes.csv: among agents whose text states an attribute, the share with each value.
-const AUDIENCES = [['practitioner','#4779be'],['non_expert','#c9874a'],['organization','#239ba4']];
-// From most to least user control.
+// The five autonomy levels, from most to least user control.
 const AUTONOMY_LEVELS = [['operator','#c9d8ec'],['collaborator','#9dbbe0'],['consultant','#6f9bd1'],['approver','#3e7ec8'],['observer','#24487a']];
-function renderMix(attribute,values,name){
-  const valueOf=d=>d.attributes.find(a=>a.attribute===attribute)?.value;
+// From agent_attributes.csv: among agents whose text states an autonomy level, the share at each level.
+function renderAutonomy(){
+  const levelOf=d=>d.attributes.find(a=>a.attribute==='autonomy')?.value;
   const sources=[['All agents',DATA],['GitHub and websites',DATA.filter(d=>!isMarketplace(d))],['AWS Marketplace',DATA.filter(isMarketplace)]];
-  const byTask=presentCategories().map(t=>[shortName(t),DATA.filter(d=>primaryOf(d)===t)]);
+  const byCategory=presentCategories().map(t=>[shortName(t),DATA.filter(d=>primaryOf(d)===t)]);
   const row=([label,agents],i,list)=>{
-    const counts=values.map(([value])=>agents.filter(d=>valueOf(d)===value).length);
+    const counts=AUTONOMY_LEVELS.map(([level])=>agents.filter(d=>levelOf(d)===level).length);
     const total=counts.reduce((sum,n)=>sum+n,0);
     if(!total)return '';
-    const shares=values.map(([value],k)=>`${words(value)} ${Math.round(counts[k]/total*100)}%`).join(', ');
-    return `<div class="owner-row${list===byTask&&i===0?' mix-break':''}"><span class="owner-row-label">${esc(label)}</span><div class="owner-track" role="img" aria-label="${esc(label)}, ${agentCount(total)}: ${esc(shares)}">${values.map(([value,color],k)=>counts[k]?`<span class="owner-segment" style="flex:${counts[k]};background:${color}" title="${esc(words(value))}: ${counts[k]} of ${total}"></span>`:'').join('')}</div><span class="mix-count mono">${total}</span></div>`;
+    const shares=AUTONOMY_LEVELS.map(([level],k)=>`${level} ${Math.round(counts[k]/total*100)}%`).join(', ');
+    return `<div class="owner-row${list===byCategory&&i===0?' mix-break':''}"><span class="owner-row-label">${esc(label)}</span><div class="owner-track" role="img" aria-label="${esc(label)}, ${agentCount(total)}: ${esc(shares)}">${AUTONOMY_LEVELS.map(([level,color],k)=>counts[k]?`<span class="owner-segment" style="flex:${counts[k]};background:${color}" title="${esc(level)}: ${counts[k]} of ${total}"></span>`:'').join('')}</div><span class="mix-count mono">${total}</span></div>`;
   };
-  $(`#${name}-chart`).innerHTML=sources.map(row).join('')+byTask.map(row).join('')||'<p class="habitat-empty mono">NO AGENT STATES THIS YET</p>';
-  $(`#${name}-legend`).innerHTML=values.map(([value,color])=>`<span class="legend-item"><i class="legend-dot" style="background:${color}"></i>${esc(words(value))}</span>`).join('');
+  $('#autonomy-tag').textContent=`${DATA.filter(levelOf).length} of ${agentCount(DATA.length)} state one.`;
+  $('#autonomy-chart').innerHTML=sources.map(row).join('')+byCategory.map(row).join('')||'<p class="habitat-empty mono">NO AGENT STATES THIS YET</p>';
+  $('#autonomy-legend').innerHTML=AUTONOMY_LEVELS.map(([level,color])=>`<span class="legend-item"><i class="legend-dot" style="background:${color}"></i>${esc(level)}</span>`).join('');
 }
 // Agent claims beside Claude.ai use, from activity_usage.csv: each O*NET activity's share of all activity claims
 // and of Claude.ai use in the Anthropic Economic Index. An empty claude_share was not published.
@@ -659,17 +763,25 @@ function renderUsage(){
   const [claimed,used]=lists.map(([,rows])=>rows[0]);
   $('#usage-summary').textContent=`“${name(claimed)}” leads agent claims at ${shown(share(claimed,'agent_share'))}% and is ${shown(share(claimed,'claude_share'))}% of Claude use. “${name(used)}” leads Claude use at ${shown(share(used,'claude_share'))}% and is ${shown(share(used,'agent_share'))}% of agent claims.`;
 }
-function renderProfiles(){
-  renderMix('audience',AUDIENCES,'audience');
-  renderMix('autonomy',AUTONOMY_LEVELS,'autonomy');
-  renderIndustries();
-}
-// Agents per NAICS sector, from agent_attributes.csv; an agent can name more than one.
+// From agent_industries.csv: each agent counts once, split over the NAICS sectors that employ its primary occupation.
 function renderIndustries(){
-  const counts=new Map();
-  for(const d of DATA)for(const a of d.attributes)if(a.attribute==='industry')counts.set(a.value,(counts.get(a.value)||0)+1);
-  const rows=[...counts].sort((a,b)=>b[1]-a[1]),max=Math.max(1,...rows.map(([,n])=>n));
-  $('#industry-tag').textContent=`${DATA.filter(d=>d.attributes.some(a=>a.attribute==='industry')).length} of ${agentCount(DATA.length)} name one.`;
-  $('#industry-chart').style.setProperty('--rows',Math.ceil(rows.length/2));
-  $('#industry-chart').innerHTML=rows.map(([value,n])=>`<div class="occupation-row" title="${esc(INDUSTRIES.get(value))}: ${agentCount(n)}"><span class="occupation-label">${esc(INDUSTRIES.get(value))}</span><span class="occupation-track"><span style="width:${n/max*100}%"></span></span><span class="occupation-number mono">${n}</span></div>`).join('')||'<p class="habitat-empty mono">NO AGENT NAMES AN INDUSTRY YET</p>';
+  const located=DATA.filter(d=>d.industries.length);
+  if(!located.length){
+    $('#industry-chart').innerHTML='<p class="habitat-empty mono">NO OCCUPATIONS ARE LINKED YET</p>';
+    return;
+  }
+  const sectors=new Map();
+  for(const d of located)d.industries.forEach((row,rank)=>{
+    if(!sectors.has(row.naics))sectors.set(row.naics,{naics:row.naics,title:sectorName(row.naics_title),agents:0,largest:0});
+    const sector=sectors.get(row.naics);
+    sector.agents+=Number(row.employment_share)/100;
+    if(rank===0)sector.largest++;
+  });
+  const rows=[...sectors.values()].sort((a,b)=>b.agents-a.agents).slice(0,OCCUPATION_ROWS);
+  $('#industry-tag').textContent=`${located.length} of ${agentCount(DATA.length)} have an occupation with BLS industry figures.`;
+  $('#industry-chart').innerHTML=rows.map(s=>`<div class="occupation-row" title="NAICS ${esc(s.naics)} ${esc(s.title)}: ${percent(s.agents/located.length)} of agents; the largest sector for ${agentCount(s.largest)}"><span class="occupation-label">${esc(s.title)}</span><span class="occupation-track"><span style="width:${s.agents/rows[0].agents*100}%"></span></span><span class="occupation-number mono">${percent(s.agents/located.length)}</span></div>`).join('');
+  // The example is the occupation most agents have as their primary one.
+  const [code,agents]=[...groupBy(located.map(d=>d.occupationLabel),'occupation_primary')].sort((a,b)=>b[1].length-a[1].length)[0];
+  const [first,second]=DATA.find(d=>d.id===agents[0].agent_id).industries;
+  $('#industry-example').textContent=`An agent that does the work of ${occupationTitle(code)}, for example, counts ${Math.round(first.employment_share)}% under ${sectorName(first.naics_title)} and ${Math.round(second.employment_share)}% under ${sectorName(second.naics_title)}.`;
 }

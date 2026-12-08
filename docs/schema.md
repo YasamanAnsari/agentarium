@@ -1,6 +1,6 @@
 # Catalog schema
 
-The catalog is 18 CSV files in `data/core/`. `src/agentarium/schema.py` defines them and is the only code that writes them. `data/derived/` holds tables computed from them, and `data/reference/` holds outside reference files, copied as published. [definitions.md](definitions.md) defines the terms used here and cites their sources.
+The catalog is 17 CSV files in `data/core/`. `src/agentarium/schema.py` defines them and is the only code that writes them. `data/derived/` holds tables computed from them, and `data/reference/` holds outside reference files, copied as published. [definitions.md](definitions.md) defines the terms used here and cites their sources.
 
 | Group | Tables |
 |---|---|
@@ -8,7 +8,7 @@ The catalog is 18 CSV files in `data/core/`. `src/agentarium/schema.py` defines 
 | Publishers | `publishers`, `publisher_ids`, `publisher_metrics` |
 | What the text says an agent does | `agent_tasks`, `agent_processes`, `agent_activities`, `agent_occupations`, `agent_attributes` |
 | Vocabularies | `processes`, `attributes` |
-| Numbers reported by sources | `agent_metrics`, `agent_packages`, `agent_results` |
+| Numbers reported by sources | `agent_metrics`, `agent_packages` |
 | Provenance | `runs` |
 
 ## File conventions
@@ -240,7 +240,7 @@ Primary key: `attribute` and `value` together. Maintained by hand; a profile cla
 - `autonomy` is the user's role while the agent works, in the five levels of Feng, McDonald and Zhang, *Levels of Autonomy for AI Agents* (2025): `operator`, `collaborator`, `consultant`, `approver`, `observer`. A system at the `operator` level does not meet the agent criteria, so new readings never assign it. Rows from before that rule keep it until the agent is read again.
 - `tool_class` is what the agent acts through, in nine classes: `browser`, `code_execution`, `file_system`, `email_calendar`, `business_systems`, `payments`, `voice`, `search_retrieval`, `custom_apis`.
 - `audience` is who the agent is for: `practitioner`, `non_expert` or `organization`.
-- `industry` is a NAICS 2022 sector the agent is built for, one value per sector (20), such as `health_care` for sector 62. Each definition names the sector's code and title. See [definitions.md](definitions.md#industry).
+- `industry` is a NAICS 2022 sector the agent's text says it is built for (its stated industry), one value per sector (20), such as `health_care` for sector 62. Each definition names the sector's code and title. The industries computed from an agent's occupation are in `agent_industries.csv`. See [definitions.md](definitions.md#industry).
 
 ## agent_attributes.csv
 
@@ -288,27 +288,6 @@ Primary key: `agent_id`, `ecosystem` and `package` together. One row per registr
 
 Every package that names the repository is kept, because the lookup cannot tell the project's own package from third-party copies that republish it. A run refreshes the 200 agents checked longest ago.
 
-## agent_results.csv
-
-Primary key: `agent_id`, `benchmark`, `submission`, `date` and `metric` together. One row per number a public benchmark reports for a submission matched to an agent.
-
-| Column | Required | Content |
-|---|---|---|
-| `agent_id` | yes | Must exist in `agents.csv`. |
-| `benchmark` | yes | `swe-bench-` and the split folder (`lite`, `verified`, `test`, `multimodal`, `multilingual`), or `gaia-test` or `gaia-validation`. |
-| `submission` | yes | The benchmark's own name for the submission: the SWE-bench folder name, or the GAIA leaderboard's model name. |
-| `metric` | yes | See below. |
-| `value` | yes | The number as published. |
-| `date` | yes | The submission date. |
-| `source_url` | yes | The submission's folder, or the leaderboard dataset. |
-
-| Benchmark | Metrics | Matched by |
-|---|---|---|
-| SWE-bench, from [SWE-bench/experiments](https://github.com/SWE-bench/experiments) | `resolved_instances`: the length of the `resolved` list in the submission's `results/results.json`. The split's size is not stored. | The submission's listed site equals the address of the agent or of one of its listings. |
-| GAIA, from [gaia-benchmark/results_public](https://huggingface.co/datasets/gaia-benchmark/results_public) | `score`, `score_level1`, `score_level2`, `score_level3`, as the leaderboard publishes them. | The row's address equals the address of the agent or of one of its listings. |
-
-Addresses are compared lowercased, with `http` as `https` and without `www.`, a trailing slash or `.git`. A GAIA row that shares only its name with an agent is never published as a result. It goes to the private merge review list for a person to judge. SWE-bench submissions with `mini-swe-agent_version` in their metadata are skipped: those are the SWE-bench team's runs of a model inside their own minimal harness. Unmatched submissions are counted in the run log.
-
 ## runs.csv
 
 Primary key: `run_id`. One row per run that merged an agent.
@@ -334,7 +313,7 @@ An agent's `run_id` therefore says which models, prompts and reference versions 
 - When an agent is read again, its task statements, process labels, activities, occupations and profile rows become exactly those the new reading found, after the judges' review.
 - An agent that a later reading declines is removed with its listings and every row that names either. A publisher left with no agent is removed too.
 - Only an agent's identity listing is read for labels. Its other listings refresh `listings`, their detail table and `agent_metrics`.
-- Each benchmark's rows in `agent_results.csv` are rebuilt from the benchmark's source. A benchmark whose pull fails keeps the rows it had. A package lookup replaces that agent's packages only when it succeeds.
+- A package lookup replaces that agent's packages only when it succeeds.
 
 ## agent_declined.csv
 
@@ -388,7 +367,7 @@ The file holds counts only. Each declined record is also kept, with the model's 
 | Column | Content |
 |---|---|
 | `date` | The day the sample was drawn. |
-| `sample` | `agents`, `declined_by_model`, `declined_by_rule`, `process_links`, `activity_links`, `occupation_links`, `industry_claims`, `publisher_types` or `merges`. |
+| `sample` | `agents`, `declined_by_model`, `declined_by_rule`, `process_links`, `activity_links`, `occupation_links`, `industry_claims`, `autonomy_claims`, `publisher_types` or `merges`. |
 | `reviewed` | How many sampled rows a person answered. |
 | `correct` | How many of those the person judged correct. |
 | `share_correct` | `correct` divided by `reviewed`, to two decimals. |
@@ -399,7 +378,7 @@ The samples cover agents a recorded run has read. Each is drawn at random with a
 
 `data/raw/<source>/<date>/<record id>-<timestamp>.json` holds each fetched record exactly as received, with its `source_url`, its `retrieved_at` time and the text that was read. Files are created once and never overwritten.
 
-Git tracks only `data/raw/<source>/<date>/manifest.json`, which lists every raw file in that folder with its `url`, `fetched_at` time, size in `bytes` and `sha256`. The hash identifies exactly which version of a page a row was built from. The sources are `github`, `aws`, `web`, `packages`, `swe-bench`, `gaia` and `publishers`. A `publishers` file holds one publisher's own pages, each as a section with its address, its text and the type basis a passage of it gives: an AWS seller's profile description (`seller_profile_text`), a GitHub user's name, company, bio and website (`github_profile_text`), and the copyright lines of the LICENSE files of that user's repositories in the catalog (`license_copyright`). `agentarium collect publishers` saves them for every AWS seller and GitHub user account in the catalog.
+Git tracks only `data/raw/<source>/<date>/manifest.json`, which lists every raw file in that folder with its `url`, `fetched_at` time, size in `bytes` and `sha256`. The hash identifies exactly which version of a page a row was built from. The sources are `github`, `aws`, `web`, `packages` and `publishers`. A `publishers` file holds one publisher's own pages, each as a section with its address, its text and the type basis a passage of it gives: an AWS seller's profile description (`seller_profile_text`), a GitHub user's name, company, bio and website (`github_profile_text`), and the copyright lines of the LICENSE files of that user's repositories in the catalog (`license_copyright`). `agentarium collect publishers` saves them for every AWS seller and GitHub user account in the catalog.
 
 Each collection command also appends one row per saved record to `data/staging/discoveries.csv` (`date`, `channel`, `query`, `listing_key`). The file is not tracked. A run moves its rows into the maintainers' private log, from which the number of agents each search has found is counted.
 
@@ -441,6 +420,20 @@ One row per agent a recorded run has read.
 | `annual_mean_wage_primary` | The BLS mean annual wage, May 2025, of the primary occupation's 6-digit SOC code. Empty where BLS publishes none. |
 
 The Job Zone is the preparation level of the work the agent claims to do, as [definitions.md](definitions.md#job-zone) explains, not a seniority level of the agent. An agent whose text supports no occupation has empty cells.
+
+### agent_industries.csv
+
+One row per agent and NAICS sector that employs people in the agent's primary occupation. An agent's rows run from the largest share down, so its first row is the sector where most of that work is done.
+
+| Column | Content |
+|---|---|
+| `agent_id` | The agent. |
+| `soc_code` | The 6-digit SOC code of the agent's primary occupation. |
+| `naics` | The sector's code as BLS gives it, such as `54` or `31-33`. `99` is BLS's government sector. |
+| `naics_title` | The sector's title as BLS gives it. |
+| `employment_share` | The sector's percentage of the occupation's US employment, May 2025, over the sectors BLS publishes a figure for. An agent's shares add up to 100. |
+
+An agent with no primary occupation has no row, and neither has one whose occupation BLS publishes no sector employment for. A cell BLS marks `**` is left out, not estimated. These are the industries of the work an agent describes, as [definitions.md](definitions.md#industry) explains. The sector an agent's text names is the `industry` attribute in `agent_attributes.csv`.
 
 ### agent_process_labels.csv
 
@@ -521,6 +514,7 @@ The two shares count different things. `agent_share` counts what agents' documen
 
 - `onet/29.2/`: `DWA Reference.txt`, `IWA Reference.txt`, `Tasks to DWAs.txt`, `Task Statements.txt`, `Occupation Data.txt` and `Job Zones.txt`, unmodified from the tab-separated O*NET 29.2 database (`db_29_2_text.zip`, SHA-256 `67c137c93d6663afcfbd97cc86ab1ff57b21bd6d7c65392462189df5b427823f`). This catalog includes information from the O*NET 29.2 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under the CC BY 4.0 license. O*NET® is a trademark of USDOL/ETA.
 - `bls/oews_national_m2025.csv`: the `detailed` occupation rows of the BLS Occupational Employment and Wage Statistics national file for May 2025 (`oesm25nat.zip`, SHA-256 `b5855a37f3e03e779f6fbf173d3bbc94aeeff33426aef32fa95ce6d025bab1af`), with the columns `OCC_CODE`, `OCC_TITLE`, `TOT_EMP` and `A_MEAN` copied as published, including BLS's `*` for a wage it does not publish. BLS data is in the public domain.
+- `bls/oews_sector_m2025.csv`: the `detailed` occupation rows of the national sector file of the same survey (`natsector_M2025_dl.xlsx` in `oesm25in4.zip`, SHA-256 `3ef0e42fab1b42a7dac8a3a9b3e7024f5d7a07eff308bff5fc91808061ec08e1`), with the columns `NAICS`, `NAICS_TITLE`, `OCC_CODE` and `TOT_EMP` copied as published, including BLS's `**` for employment it does not publish.
 - `bls/soc_2018_major_groups.csv`: the 23 major group codes and titles of the 2018 Standard Occupational Classification, copied from the BLS structure file (`soc_structure_2018.xlsx`, SHA-256 `ade08af40923266f3a854842e888ca3e93c15b26a147c20a2b12a61f4c4f4077`). The 22 groups that have O*NET task statements are offered to the model; 55 Military Specific Occupations has none.
 - `anthropic_economic_index/release_2026_06_26/`: `aei_claude_ai_global_dwa.csv` and `aei_1p_api_global_dwa.csv`, the lines of the release's two data files that are global, at the Detailed Work Activity level, and one of the four metrics in `activity_usage.csv`; and `aei_claude_ai_global_task.csv` and `aei_1p_api_global_task.csv`, the same at the O*NET task level, for `task_usage.csv`. The lines are copied byte for byte by `src/agentarium/aei.py`. `manifest.json` gives the address, size and SHA-256 of each full file they were cut from. Anthropic releases the Economic Index data under CC BY.
 
@@ -528,7 +522,6 @@ The two shares count different things. `agent_share` counts what agents' documen
 
 - `processes.csv` and the tables that refer to it use the APQC PCF under the notice above.
 - `agent_packages.csv` and the `downloads_last_month` rows of `agent_metrics.csv` are derived from ecosyste.ms data, which is licensed CC BY-SA 4.0; they are shared under the same license.
-- `agent_results.csv` copies numbers from SWE-bench/experiments and from the GAIA leaderboard dataset, neither of which states a license, and links to each source.
 - `activity_usage.csv` and `task_usage.csv` include Anthropic Economic Index values, released under CC BY.
 
 ## Accuracy

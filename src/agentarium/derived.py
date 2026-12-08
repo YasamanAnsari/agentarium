@@ -14,6 +14,7 @@ from agentarium import ROOT, aei, onet, schema
 
 DERIVED_DIR = ROOT / "data" / "derived"
 BLS_PATH = ROOT / "data" / "reference" / "bls" / "oews_national_m2025.csv"
+BLS_SECTOR_PATH = ROOT / "data" / "reference" / "bls" / "oews_sector_m2025.csv"
 # ponytail: a fixed bar that keeps one mistaken link from claiming a task; it is not a measured error rate.
 # Set it from the reviewed accuracy sample once that exists.
 MIN_AGENTS = 5
@@ -31,6 +32,7 @@ COLUMNS = {
         "agent_id", "occupation_primary", "occupations_secondary",
         "job_zone_primary", "job_zone_min", "job_zone_max", "annual_mean_wage_primary",
     ),
+    "agent_industries": ("agent_id", "soc_code", "naics", "naics_title", "employment_share"),
     "agent_process_labels": ("agent_id", "l1_primary", "l2_primary", "l1_secondary", "l2_secondary"),
     "process_coverage": ("pcf_id", "hierarchy_id", "level", "name", "agents_primary", "agents_secondary"),
     "activity_usage": ("dwa_id", "title", *USAGE_COLUMNS),
@@ -127,6 +129,43 @@ def agent_occupation_labels(catalog: schema.Catalog) -> list[dict[str, str]]:
             "job_zone_max": str(max(agent_zones)) if agent_zones else "",
             "annual_mean_wage_primary": bls.get(primary[:7], {}).get("A_MEAN", ""),
         })
+    return rows
+
+
+def _sector_employment() -> dict[str, list[tuple[str, str, int]]]:
+    """BLS employment of each SOC occupation in each NAICS sector, as (sector code, title, employment).
+
+    A cell BLS does not publish ('**') is left out, never estimated.
+    """
+    sectors: dict[str, list[tuple[str, str, int]]] = defaultdict(list)
+    with BLS_SECTOR_PATH.open(encoding="utf-8", newline="") as f:
+        for row in csv.DictReader(f):
+            if row["TOT_EMP"] != "**":
+                sectors[row["OCC_CODE"]].append((row["NAICS"], row["NAICS_TITLE"], int(row["TOT_EMP"])))
+    return sectors
+
+
+def agent_industries(catalog: schema.Catalog) -> list[dict[str, str]]:
+    """One row per agent and NAICS sector that employs people in the agent's primary occupation.
+
+    `employment_share` is the sector's percentage of the occupation's employment, over the sectors
+    BLS publishes a figure for. An agent's rows are ordered from the largest share down, so its first
+    row is the sector where most of that work is done. An agent with no primary occupation, or whose
+    occupation BLS publishes no sector employment for, has no row.
+    """
+    sectors = _sector_employment()
+    rows = []
+    for label in agent_occupation_labels(catalog):
+        soc = label["occupation_primary"][:7]
+        employment = sectors.get(soc, [])
+        total = sum(number for _, _, number in employment)
+        rows += [
+            {
+                "agent_id": label["agent_id"], "soc_code": soc, "naics": naics, "naics_title": title,
+                "employment_share": f"{number / total * 100:.2f}",
+            }
+            for naics, title, number in sorted(employment, key=lambda sector: -sector[2])
+        ]
     return rows
 
 
@@ -260,7 +299,8 @@ def write(catalog: schema.Catalog | None = None, folder: Path = DERIVED_DIR) -> 
     schema.validate(catalog)
     folder.mkdir(parents=True, exist_ok=True)
     for table in (
-        occupation_coverage, agent_occupation_labels, agent_process_labels, process_coverage, activity_usage, task_usage,
+        occupation_coverage, agent_occupation_labels, agent_industries, agent_process_labels, process_coverage,
+        activity_usage, task_usage,
     ):
         with (folder / f"{table.__name__}.csv").open("w", encoding="utf-8", newline="") as f:
             writer = csv.DictWriter(f, fieldnames=COLUMNS[table.__name__], lineterminator="\n")

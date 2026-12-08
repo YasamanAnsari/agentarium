@@ -119,11 +119,6 @@ AGENT_METRICS = Table(
     ("agent_id", "metric", "month", "value", "source_url"),
     ("agent_id", "metric", "month"),
 )
-AGENT_RESULTS = Table(
-    "agent_results",
-    ("agent_id", "benchmark", "submission", "metric", "value", "date", "source_url"),
-    ("agent_id", "benchmark", "submission", "date", "metric"),
-)
 PUBLISHER_METRICS = Table(
     "publisher_metrics",
     ("publisher_id", "metric", "month", "value", "source_url"),
@@ -149,7 +144,7 @@ RUNS = Table(
 TABLES = (
     AGENTS, LISTINGS, GITHUB_REPOS, AWS_LISTINGS, PUBLISHERS, PUBLISHER_IDS, PROCESSES, AGENT_TASKS,
     AGENT_PROCESSES, ATTRIBUTES, AGENT_ATTRIBUTES, AGENT_ACTIVITIES, AGENT_OCCUPATIONS, AGENT_PACKAGES,
-    AGENT_METRICS, AGENT_RESULTS, PUBLISHER_METRICS, RUNS,
+    AGENT_METRICS, PUBLISHER_METRICS, RUNS,
 )
 SINGLE_VALUED = frozenset({"autonomy", "audience"})  # attributes an agent has at most one value of
 CHANNEL_DETAIL = {"github": GITHUB_REPOS, "aws": AWS_LISTINGS}  # channels whose listings have a detail row
@@ -247,11 +242,9 @@ FORMATS: dict[str, Callable[[str], object]] = {
     "agent_attributes.value": _SLUG,
     "attributes.value": _SLUG,
     "agent_metrics.value": _NUMBER,
-    "agent_results.value": _NUMBER,
     "publisher_metrics.value": _NUMBER,
     "metric": re.compile(r"[a-z][a-z0-9]*([_.][a-z0-9]+)*").fullmatch,
     "ecosystem": re.compile(r"[a-z0-9][a-z0-9.-]*").fullmatch,
-    "benchmark": re.compile(r"[a-z0-9]+(-[a-z0-9]+)*").fullmatch,
     "pcf_version": _one_of(PCF_VERSION),
     "onet_version": _one_of(onet.ONET_VERSION),
     "screen_prompt": _SHA256,

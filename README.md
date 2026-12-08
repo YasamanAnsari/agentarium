@@ -19,18 +19,20 @@ Seventeen tables in `data/core/`, described field by field in [docs/schema.md](d
 | `agent_tasks.csv` | task statement: a passage of an agent's text that says what it does |
 | `agent_processes.csv` | process label, primary or secondary, tied to a task statement |
 | `agent_activities.csv` | O*NET Detailed Work Activity an agent's text says it performs |
-| `attributes.csv`, `agent_attributes.csv` | profile value (autonomy level, tool class, audience), and each claim of one |
+| `agent_occupations.csv` | O*NET occupation whose task an agent's task statement matches, primary or secondary |
+| `attributes.csv`, `agent_attributes.csv` | profile value (autonomy level, tool class, audience, stated industry), and each claim of one |
 | `agent_metrics.csv` | number a source reports about an agent in one month: stars, forks, downloads, reviews |
 | `agent_packages.csv` | registry package that names an agent's repository |
-| `agent_results.csv` | number a public benchmark (SWE-bench, GAIA) reports for a submission matched to an agent |
 | `runs.csv` | run, with its model, prompt hashes and reference versions |
 
-`data/derived/` holds four tables computed from them:
+`data/derived/` holds seven tables computed from them:
 
+- `agent_occupation_labels.csv` gives each agent's primary and secondary occupations, their Job Zones and the primary occupation's BLS wage.
+- `agent_industries.csv` gives the NAICS sectors that employ people in each agent's primary occupation, with each sector's share of that employment.
 - `occupation_coverage.csv` joins the activity links, through O*NET's own crosswalk, to the tasks of 798 occupations, with their Job Zone and BLS wages and employment.
 - `process_coverage.csv` counts the agents under each PCF category and process group.
 - `agent_process_labels.csv` gives each agent's labels in four columns.
-- `activity_usage.csv` sets the activities agents claim beside the Anthropic Economic Index's usage values for the same activities.
+- `activity_usage.csv` and `task_usage.csv` set the activities and tasks agents claim beside the Anthropic Economic Index's usage values for the same O*NET activities and tasks.
 
 `data/derived/release.json` identifies the version. `data/reference/` holds the O*NET, BLS and Economic Index files the derived tables are computed from. `data/agent_declined.csv` counts, for each day, what the inclusion rules refused and why. `data/raw/` holds a manifest of the address, time and SHA-256 of every page the catalog was built from.
 
@@ -63,7 +65,7 @@ A maintenance run, kept in a separate repository with the model credentials and 
 | 4. Screen | Asks whether the text shows the three criteria, with a passage for each | model, checked by code |
 | 5. Label | Extracts task statements, then labels them with PCF categories, process groups, O*NET activities and profile values | model, checked by code |
 | 6. Merge | Writes the rows that pass the schema | code |
-| 7. Measure | Copies stars, reviews, downloads and benchmark results from their sources | code |
+| 7. Measure | Copies stars, reviews and downloads from their sources | code |
 | 8. Derive | Computes the tables in `data/derived/` | code |
 | 9. Audit | Draws random samples for a person to judge | code, then a person |
 | 10. Release | Publishes a dated version and builds the site | a person |

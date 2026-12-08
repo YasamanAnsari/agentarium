@@ -104,10 +104,6 @@ def small_catalog() -> schema.Catalog:
             {"agent_id": AGENT_ID, "metric": "stars", "month": "2026-11", "value": "1200", "source_url": REPO_URL},
             {"agent_id": AGENT_ID, "metric": "rating.g2", "month": "2026-11", "value": "4.6", "source_url": REPO_URL},
         ],
-        "agent_results": [
-            {"agent_id": AGENT_ID, "benchmark": "swe-bench-verified", "submission": "x", "metric": "resolved_instances", "value": "352",
-             "date": "2025-05-15", "source_url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/verified/x"},
-        ],
         "publisher_metrics": [],
         "runs": [
             {"run_id": RUN_ID, "date": "2026-12-07", "model": "gpt-5.4-mini", "reasoning_effort": "low",

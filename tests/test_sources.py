@@ -13,7 +13,6 @@ import pytest
 from agentarium import cli, sources
 from agentarium.sources import (
     address,
-    gaia,
     github_repo,
     is_product_link,
     publishers,
@@ -25,7 +24,6 @@ from agentarium.sources.aws_marketplace import is_public, listing_text
 from agentarium.sources.github import SEARCH_CAP, star_ranges
 from agentarium.sources.packages import add_once
 from agentarium.sources.publishers import copyright_lines
-from agentarium.sources.swe_bench import resolved_count
 
 
 def test_a_package_in_several_channels_is_one_entry() -> None:
@@ -37,15 +35,7 @@ def test_a_package_in_several_channels_is_one_entry() -> None:
         add_once(packages, ("nixpkgs", "pentestgpt"), 5)
 
 
-def test_resolved_is_a_list_of_instances_or_a_count() -> None:
-    assert resolved_count(["django__django-1", "astropy__astropy-2"], "x") == 2
-    assert resolved_count(48, "x") == 48  # the October 2024 multimodal submissions
-    for malformed in (None, True, "48"):
-        with pytest.raises(ValueError, match="neither"):
-            resolved_count(malformed, "x")
-
-
-def test_submission_sites_compare_as_addresses() -> None:
+def test_sites_compare_as_addresses() -> None:
     assert address("http://www.Kodu.ai/") == address("https://kodu.ai") == "https://kodu.ai"
     assert address("https://github.com/bytedance/trae-agent.git") == "https://github.com/bytedance/trae-agent"
     assert address("https://refact.ai/blog") != address("https://refact.ai")
@@ -210,29 +200,3 @@ def test_each_saved_record_is_logged_once_with_its_search(tmp_path: Path) -> Non
         ["dependents", "pypi:crewai stars>=1000", "github:2"],
         ["hackernews", "agent points>=100", "web:example.com"],
     ]
-
-
-def test_a_gaia_row_is_a_result_only_by_address(monkeypatch: pytest.MonkeyPatch) -> None:
-    def row(model: str, url: str, date: str = "2026-01-02") -> dict[str, object]:
-        return {"model": model, "url": url, "date": date,
-                "score": 0.5, "score_level1": 0.75, "score_level2": 0.5, "score_level3": 0.0}
-
-    board = {"validation": [], "test": [
-        row("Helper v2", "https://GitHub.com/acme/helper/"),
-        row("Helper", ""),
-        row("Other", "https://example.org"),
-        row("Twice", "https://github.com/acme/helper"), row("Twice", "https://github.com/acme/helper"),
-    ]}
-    monkeypatch.setattr(gaia, "leaderboard", board.__getitem__)
-    monkeypatch.setattr(gaia, "save_raw", lambda *args: None)
-    rows, review, counts = gaia.results(
-        [("ag_1", "https://github.com/acme/helper")], [("ag_1", "helper", "https://github.com/acme/helper")])
-    assert rows == [
-        {"agent_id": "ag_1", "benchmark": "gaia-test", "submission": "Helper v2", "metric": metric, "value": value,
-         "date": "2026-01-02", "source_url": gaia.SOURCE_URL}
-        for metric, value in (("score", "0.5"), ("score_level1", "0.75"), ("score_level2", "0.5"), ("score_level3", "0.0"))
-    ]
-    assert review == [{"agent_id_a": "ag_1", "name_a": "helper", "url_a": "https://github.com/acme/helper",
-                       "agent_id_b": "", "name_b": "Helper", "url_b": "", "reason": "gaia_name"}]
-    assert counts == {"matched": 1, "matched by name only, for review": 1, "unmatched": 1,
-                      "left out: no name, or several rows with one name and date": 2}

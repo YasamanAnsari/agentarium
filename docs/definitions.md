@@ -54,7 +54,9 @@ The user's role while the agent works, in the five levels of Feng, McDonald and 
 | 4 | Approver: the agent acts and asks approval for risky actions | `approver` |
 | 5 | Observer: the agent acts alone; the user can watch or stop it | `observer` |
 
-A system whose text places it at level 1 does not meet the autonomy criterion. The level is recorded only when the text states it.
+A system whose text places it at level 1 does not meet the autonomy criterion, so no agent in the catalog is an operator.
+
+The level is read from the agent's own text by the language model, in the same call as the other profile values. It is recorded only when the text states it, with the passage that states it, and code checks that the passage is in the saved text. An agent whose text does not say how much the user stays in control has no level. No second model reviews the level; a random sample of the levels is drawn with every release for a person to judge.
 
 ## Listing
 
@@ -142,9 +144,13 @@ O\*NET's grouping of occupations "that need the same level of experience, educat
 
 ## Industry
 
-A sector of the North American Industry Classification System 2022 (20 sectors, such as 52 Finance and Insurance) [12] that the agent's text says it is built for: "for hospitals" is 62 Health Care and Social Assistance, "for law firms" is 54 Professional, Scientific, and Technical Services. An agent may have several sectors and none is primary. A function that every industry has, such as sales, hiring or coding, is not an industry, so an agent described only by its function has no sector. NAICS classifies establishments by what they produce; Agentarium uses the sectors for the customers an agent names, not for its publisher.
+A sector of the North American Industry Classification System 2022 (20 sectors, such as 52 Finance and Insurance) [12]. The catalog gives an agent industries in two ways and keeps them apart.
 
-The 36 AWS Marketplace listings that their sellers tagged with an industry are a check on these labels, not a source of them.
+**Industries of the agent's occupation.** The sectors that employ people in the agent's primary occupation, each with its share of that occupation's US employment in the BLS Occupational Employment and Wage Statistics for May 2025 [10]. An agent that does the work of Software Developers gets 41 percent Professional, Scientific, and Technical Services, 21 percent Information, and so on. This is computed, with no model reading: the occupation is the link, because the APQC framework is cross-industry and has no industry codes. It says where the kind of work the agent describes is done. It does not say who buys the agent. BLS reports government as one sector of its own (code 99 in its files), without state and local schools and hospitals and without the Postal Service, which it counts under education, health care and transportation. A cell BLS does not publish is left out and is not estimated.
+
+**Stated industry.** A sector that the agent's text says it is built for: "for hospitals" is 62 Health Care and Social Assistance, "for law firms" is 54 Professional, Scientific, and Technical Services. An agent may state several sectors and none is primary. A function that every industry has, such as sales, hiring or coding, is not an industry, so an agent described only by its function states none, and most agents state none. NAICS classifies establishments by what they produce; Agentarium uses the sectors for the customers an agent names, not for its publisher.
+
+The 36 AWS Marketplace listings that their sellers tagged with an industry are a check on the stated industries, not a source of them.
 
 ## Evidence
 
