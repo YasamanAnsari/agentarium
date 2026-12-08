@@ -1,0 +1,1208 @@
+{
+  "ag_0fd9731cc2-p1-20261123T195405268419Z.json": {
+    "bytes": 245388,
+    "fetched_at": "2026-11-23T19:54:05.268419+00:00",
+    "sha256": "a55e0fd248691c97b0895ce6311a9feafea7d14644619897744f987a1af796c4",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Ffrontman-ai%2Ffrontman&page=1&per_page=100"
+  },
+  "ag_1005b68085-p1-20261123T195405565881Z.json": {
+    "bytes": 219,
+    "fetched_at": "2026-11-23T19:54:05.565881+00:00",
+    "sha256": "d90931df6865b1705a9d3e9584bd71e66f238f7d9efd0f5a348e439bd7841b7c",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fcanwhite%2FKrebs&page=1&per_page=100"
+  },
+  "ag_103f994632-p1-20261123T195405850664Z.json": {
+    "bytes": 239,
+    "fetched_at": "2026-11-23T19:54:05.850664+00:00",
+    "sha256": "843157f5a5d381a0879f391d754f9828e5bcabda0ae7174e345caeebfbb4e43a",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Faugmentcode%2Faugment-swebench-agent&page=1&per_page=100"
+  },
+  "ag_12593e0f2b-p1-20261123T195406154337Z.json": {
+    "bytes": 226,
+    "fetched_at": "2026-11-23T19:54:06.154337+00:00",
+    "sha256": "41083ae975ed98ed429cb9ecf7f88177ba2db198fceb87bf478fe5c5ebcfcec0",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fzhihuanglab%2FTissueLab&page=1&per_page=100"
+  },
+  "ag_1296bc4687-p1-20261123T195406479231Z.json": {
+    "bytes": 228,
+    "fetched_at": "2026-11-23T19:54:06.479231+00:00",
+    "sha256": "e71c19ea631efb8f606fe99bc352d9fb811a7509deb1120128dd14925a0c6f40",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Felzobrito%2FESAA-Security&page=1&per_page=100"
+  },
+  "ag_13758ff0ca-p1-20261123T195406927410Z.json": {
+    "bytes": 472226,
+    "fetched_at": "2026-11-23T19:54:06.927410+00:00",
+    "sha256": "5a611417a8f4307eff8b2a4363fa7df9c7e5394aa9f7529c31f4ff9b3af83ac4",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fz80dev%2Flemon&page=1&per_page=100"
+  },
+  "ag_143fce6000-p1-20261123T195407227024Z.json": {
+    "bytes": 229,
+    "fetched_at": "2026-11-23T19:54:07.227024+00:00",
+    "sha256": "b9959d2e525cb5615c5bc41afa9b2625424bb72327914a4f937bee1502bb5164",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fhopit-ai%2Findia-trade-cli&page=1&per_page=100"
+  },
+  "ag_145145e4d4-p1-20261123T195407529314Z.json": {
+    "bytes": 237,
+    "fetched_at": "2026-11-23T19:54:07.529314+00:00",
+    "sha256": "3ffb53d812d287025079776e8aa84c6bc02ae7ff9746c8266fd122eca8705961",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fzubair-trabzada%2Fai-agency-claude&page=1&per_page=100"
+  },
+  "ag_14e8fb3dba-p1-20261123T195515460696Z.json": {
+    "bytes": 221,
+    "fetched_at": "2026-11-23T19:55:15.460696+00:00",
+    "sha256": "4c8ff77ee397343f4f4ff5fe0fe5237a85c422db5109ded19a39b3f9fd2408d5",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FLazyAGI%2FLazyMind&page=1&per_page=100"
+  },
+  "ag_15a7cadc0f-p1-20261123T195515793959Z.json": {
+    "bytes": 12742,
+    "fetched_at": "2026-11-23T19:55:15.793959+00:00",
+    "sha256": "547f1a17517fb12db7bd279e5e226117075daa56196098928c642f8c3885ffb4",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FK-Dense-AI%2Fagentic-data-scientist&page=1&per_page=100"
+  },
+  "ag_15d50fb147-p1-20261123T195516086848Z.json": {
+    "bytes": 238,
+    "fetched_at": "2026-11-23T19:55:16.086848+00:00",
+    "sha256": "2341ec38ff4bc21a48b6eec3bf50202145d64cba08588559749fd906a34265a2",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fpamelafox%2Fpersonal-linkedin-agent&page=1&per_page=100"
+  },
+  "ag_15e7621893-p1-20261123T195516399632Z.json": {
+    "bytes": 229,
+    "fetched_at": "2026-11-23T19:55:16.399632+00:00",
+    "sha256": "120cd6ab5551fad2b87eaaae01b1dc6771499fafb4d1a4430466155b6cbb65d2",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fdatagallery-ai%2Fdataagent&page=1&per_page=100"
+  },
+  "ag_15f7425b54-p1-20261123T195516688235Z.json": {
+    "bytes": 222,
+    "fetched_at": "2026-11-23T19:55:16.688235+00:00",
+    "sha256": "80b01cb69a39e77bcba59bb8730fd773f5fb4617b50c32174da4d45f1fc8796c",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Ficey1287%2FSuperMew&page=1&per_page=100"
+  },
+  "ag_16444e1b7f-p1-20261123T195517280035Z.json": {
+    "bytes": 225,
+    "fetched_at": "2026-11-23T19:55:17.280035+00:00",
+    "sha256": "6bcf4f9b302f33f63f597603c4b37608d3aafd9abb382fe2689758a06023b860",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fkentjuno%2Fainovel-cli&page=1&per_page=100"
+  },
+  "ag_16fb099b69-p1-20261123T195517745526Z.json": {
+    "bytes": 466781,
+    "fetched_at": "2026-11-23T19:55:17.745526+00:00",
+    "sha256": "31d5018c66b679e11328b6c789af3181a4396628a22f0b50b55c094727467ca4",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FAgent-Field%2FCodeAF&page=1&per_page=100"
+  },
+  "ag_192f1ff2a9-p1-20261123T195518100545Z.json": {
+    "bytes": 8808,
+    "fetched_at": "2026-11-23T19:55:18.100545+00:00",
+    "sha256": "e223d5e694baa5e556722ab4e5f3c433a6b1f8cbafcae5f3d104a1c3d09f2978",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2F1517005260%2Fstock-agent&page=1&per_page=100"
+  },
+  "ag_1a66e1fb48-p1-20261123T195518392362Z.json": {
+    "bytes": 228,
+    "fetched_at": "2026-11-23T19:55:18.392362+00:00",
+    "sha256": "9bc2b1a8e95e14ddd87413334d1b05e8314cc62555c2b5047b46c2047f1682c6",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fkrisyangdev%2FChatLLM-Web&page=1&per_page=100"
+  },
+  "ag_1ae7afa5e8-p1-20261123T195518702362Z.json": {
+    "bytes": 237,
+    "fetched_at": "2026-11-23T19:55:18.702362+00:00",
+    "sha256": "6a663d7e6db501c89c6c0d86e69df6fa1aa50e88652166d4d334182901ebd252",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FWhiteNightShadow%2Ffirefox-reverse&page=1&per_page=100"
+  },
+  "ag_1b1dbe224a-p1-20261123T195519022098Z.json": {
+    "bytes": 220,
+    "fetched_at": "2026-11-23T19:55:19.022098+00:00",
+    "sha256": "3e04940b3c853a16fb5ae12e32a9079a6c0028684c7d1a96b89c7942db6b7f39",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fmemex-lab%2Fmemex&page=1&per_page=100"
+  },
+  "ag_1b65d2ba7d-p1-20261123T195519315580Z.json": {
+    "bytes": 220,
+    "fetched_at": "2026-11-23T19:55:19.315580+00:00",
+    "sha256": "9cec3bc868d5ceeaaaa893ccff57e4af117b813227f76b855aa34644dc8e6f07",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FGortexAI%2Ffranco&page=1&per_page=100"
+  },
+  "ag_1c018fcc5b-p1-20261123T195519602193Z.json": {
+    "bytes": 223,
+    "fetched_at": "2026-11-23T19:55:19.602193+00:00",
+    "sha256": "43c18b5e5fd49e7ebfc093ab6e3f9d1657651cd8edfeecc88103ff79cc073c8b",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FZhou-Shilin%2FAether&page=1&per_page=100"
+  },
+  "ag_1c24d0fa78-p1-20261123T195519891563Z.json": {
+    "bytes": 223,
+    "fetched_at": "2026-11-23T19:55:19.891563+00:00",
+    "sha256": "8fd8ef2ccd8d35d66de183331e10334102a7b898da17fb04dab35730f53f6804",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FOriole-FDU%2FWisepen&page=1&per_page=100"
+  },
+  "ag_1dbaa4e2df-p1-20261123T195520272504Z.json": {
+    "bytes": 212561,
+    "fetched_at": "2026-11-23T19:55:20.272504+00:00",
+    "sha256": "dadf6cd231ee6286240d6497d5adf82314ac3aafb7d9d89eb977859993f1156b",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fmainplane-ai%2Fmainplane&page=1&per_page=100"
+  },
+  "ag_1eb5827234-p1-20261123T195520573394Z.json": {
+    "bytes": 224,
+    "fetched_at": "2026-11-23T19:55:20.573394+00:00",
+    "sha256": "6b76950f92b0f42da161e1a9d3baeb0c3dedf49176258df1ab8caf8d556c8707",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FZJU-REAL%2FHugAgentOS&page=1&per_page=100"
+  },
+  "ag_1ebbd96dc9-p1-20261123T195520867284Z.json": {
+    "bytes": 47824,
+    "fetched_at": "2026-11-23T19:55:20.867284+00:00",
+    "sha256": "1bf7611a1ddbf2a73998b990426c37904358f88849285aab901d8fceae2d39f0",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fhhszzzz%2Ftaibu&page=1&per_page=100"
+  },
+  "ag_1f52580881-p1-20261123T195521153695Z.json": {
+    "bytes": 10075,
+    "fetched_at": "2026-11-23T19:55:21.153695+00:00",
+    "sha256": "cb30a4fb82ca98257a2b14c50564e67ee6c3a9e66c0a1d238f0ca8bd0b48deb0",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fhenryalps%2FOpenManus&page=1&per_page=100"
+  },
+  "ag_1f8371e712-p1-20261123T195521433516Z.json": {
+    "bytes": 20758,
+    "fetched_at": "2026-11-23T19:55:21.433516+00:00",
+    "sha256": "7d8e891bdad33b73f8c4a2ecd2b28aaf5f989dd0c96a97c0182d101245576050",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FNVlabs%2FASPIRE&page=1&per_page=100"
+  },
+  "ag_1fe273bc2d-p1-20261123T195521737486Z.json": {
+    "bytes": 226,
+    "fetched_at": "2026-11-23T19:55:21.737486+00:00",
+    "sha256": "0b3321e102c84fd4493ff29795b923ff7e91f551eeae135335381d7e75aaf717",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fbrowser-use%2Fopen-duet&page=1&per_page=100"
+  },
+  "ag_202fa2582b-p1-20261123T195522053644Z.json": {
+    "bytes": 218,
+    "fetched_at": "2026-11-23T19:55:22.053644+00:00",
+    "sha256": "3a6c02a266d157b3239de0527f08b4e1e62f0d1f5d2d90552b8b95582c240612",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fsullyo%2Ffingen&page=1&per_page=100"
+  },
+  "ag_20d6ec28d2-p1-20261123T195522339121Z.json": {
+    "bytes": 226,
+    "fetched_at": "2026-11-23T19:55:22.339121+00:00",
+    "sha256": "b5685f2a8dff018c18a8627f6440aae34218f7482da5f7142f551884090e90f9",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Ftoolkit-ai%2Ftoolkit-ai&page=1&per_page=100"
+  },
+  "ag_2116b2fca9-p1-20261123T195522618506Z.json": {
+    "bytes": 225,
+    "fetched_at": "2026-11-23T19:55:22.618506+00:00",
+    "sha256": "f692df4850e04e3947289052f535260bdcbe42e3d3cc71b6c944e72452b96623",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fsudoprivacy%2Fsudocode&page=1&per_page=100"
+  },
+  "ag_212b01343d-p1-20261123T195522916924Z.json": {
+    "bytes": 225,
+    "fetched_at": "2026-11-23T19:55:22.916924+00:00",
+    "sha256": "19fbe2b9e3af038c0277952e6a38d74c94a0284a84aaf38132ece6d3eef84eb7",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FCode-Amadeus%2FAmadeus&page=1&per_page=100"
+  },
+  "ag_2169e129be-p1-20261123T195523221791Z.json": {
+    "bytes": 219,
+    "fetched_at": "2026-11-23T19:55:23.221791+00:00",
+    "sha256": "bf91d613f7ea73c404cdad22bed9d166dad9469b71da1d224562b4ef6728a069",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fgetclawe%2Fclawe&page=1&per_page=100"
+  },
+  "ag_2171d347a4-p1-20261123T195523482054Z.json": {
+    "bytes": 229,
+    "fetched_at": "2026-11-23T19:55:23.482054+00:00",
+    "sha256": "19c093308d04e4d6610b9db15f40b8a176d1323c70b7af24c33401c5bd2da9c4",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FCryptoDmitry%2FGhost-Agent&page=1&per_page=100"
+  },
+  "ag_228e08f094-p1-20261123T195404580403Z.json": {
+    "bytes": 223,
+    "fetched_at": "2026-11-23T19:54:04.580403+00:00",
+    "sha256": "f16fa936d30ed901ba3fa6cf1f6dfaeb3451e675f835a08d0c09a5e6e1a39e43",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fjuggler-ai%2Fjuggler&page=1&per_page=100"
+  },
+  "ag_54bdbeb5ea-p1-20261123T195402843801Z.json": {
+    "bytes": 234,
+    "fetched_at": "2026-11-23T19:54:02.843801+00:00",
+    "sha256": "50243c44d00ce4b32c2b751e540d84a9b3d8775ce84cb0fb6cb44bacf9e856eb",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Falphasecio%2Flangchain-examples&page=1&per_page=100"
+  },
+  "ag_58445239f5-p1-20261123T195403339364Z.json": {
+    "bytes": 1473868,
+    "fetched_at": "2026-11-23T19:54:03.339364+00:00",
+    "sha256": "ae384c7cf6c838ca1e08dfbbc3951a36b0d337b653f6c3fa6b35e232692a77a5",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fnotnotype%2Fneuro-book&page=1&per_page=100"
+  },
+  "ag_5bca583e5b-p1-20261123T195408025710Z.json": {
+    "bytes": 207443,
+    "fetched_at": "2026-11-23T19:54:08.025710+00:00",
+    "sha256": "73ad41741720f7088da821e21f7fc397f5b914c408e4eeb5db6695a596ef4161",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fdroidrun%2Fmobilerun&page=1&per_page=100"
+  },
+  "ag_5c153fcc40-p1-20261123T195408329434Z.json": {
+    "bytes": 218,
+    "fetched_at": "2026-11-23T19:54:08.329434+00:00",
+    "sha256": "addee6026d79ee3ef5b6d658ea48e8cb417e5416a7054dd85b5ea5574c393450",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fsqfcyily%2Fdeva&page=1&per_page=100"
+  },
+  "ag_5c19d799af-p1-20261123T195408669127Z.json": {
+    "bytes": 223,
+    "fetched_at": "2026-11-23T19:54:08.669127+00:00",
+    "sha256": "fa5a1700a2615263d58b7de259fcf70bc5adbb77c2635847135c39a504bc04e1",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fedenfunf%2Freelmimic&page=1&per_page=100"
+  },
+  "ag_5c6744e791-p1-20261123T195409155026Z.json": {
+    "bytes": 222,
+    "fetched_at": "2026-11-23T19:54:09.155026+00:00",
+    "sha256": "82492f9f79906914b9e90ddaf28c0188b9e8485d19d2a83d4858591b47c55550",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fishaan1013%2Fshadow&page=1&per_page=100"
+  },
+  "ag_5cc1c4853b-p1-20261123T195409457574Z.json": {
+    "bytes": 47520,
+    "fetched_at": "2026-11-23T19:54:09.457574+00:00",
+    "sha256": "3c89921b3f327fcbcd2f40dd54fe3fe3cd96bbe68e56dfa476268de4d21e19e1",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fmagnitudedev%2Fbrowser-agent&page=1&per_page=100"
+  },
+  "ag_5d620f2c72-p1-20261123T195409757117Z.json": {
+    "bytes": 225,
+    "fetched_at": "2026-11-23T19:54:09.757117+00:00",
+    "sha256": "a42c92656a9c848401bc99c4bc855deaa72047fbdf9b4d0b3f7f7aaeb9f49592",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fbytedance%2Ftrae-agent&page=1&per_page=100"
+  },
+  "ag_5ed74168a3-p1-20261123T195410068742Z.json": {
+    "bytes": 220,
+    "fetched_at": "2026-11-23T19:54:10.068742+00:00",
+    "sha256": "d6d46e22e35bd9575c1c9f1f0310570aaa37fb9b6a737fd934541d49cd42040b",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fwangzan101%2FMika&page=1&per_page=100"
+  },
+  "ag_5ee7309911-p1-20261123T195410799190Z.json": {
+    "bytes": 7116039,
+    "fetched_at": "2026-11-23T19:54:10.799190+00:00",
+    "sha256": "5c5fd7856b5c9ca8813c13989610eb3cbff44573e79b96ff55459dfd3f489d13",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fcontinuedev%2Fcontinue&page=1&per_page=100"
+  },
+  "ag_5f20b5c5db-p1-20261123T195411322332Z.json": {
+    "bytes": 604649,
+    "fetched_at": "2026-11-23T19:54:11.322332+00:00",
+    "sha256": "3629d2d3d0559b7de34753cd8e108ac173104fd8cfda2a17a59fc5a95154446e",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fphodal%2Frouta&page=1&per_page=100"
+  },
+  "ag_5f2a68a04d-p1-20261123T195411637181Z.json": {
+    "bytes": 229,
+    "fetched_at": "2026-11-23T19:54:11.637181+00:00",
+    "sha256": "7f7bac4806de44df5f2e4401a83d839af4a43e0fc2dcd31b476a6238c9fa0d69",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fwk42worldworld%2Fcybercode&page=1&per_page=100"
+  },
+  "ag_5f567a5370-p1-20261123T195411941310Z.json": {
+    "bytes": 223,
+    "fetched_at": "2026-11-23T19:54:11.941310+00:00",
+    "sha256": "982713775ecb79825f82f5daf2bdedb24ac5e94631fb75bbb945036113f3bd8d",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fbytebot-ai%2Fbytebot&page=1&per_page=100"
+  },
+  "ag_5fda672d97-p1-20261123T195412251711Z.json": {
+    "bytes": 43348,
+    "fetched_at": "2026-11-23T19:54:12.251711+00:00",
+    "sha256": "8d06aecf4f10278c2a7abcb4493aa46cfbe86f77f75e3ddf26c93ab493b4ff58",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FMiroMindAI%2FMiroThinker&page=1&per_page=100"
+  },
+  "ag_6019975f31-p1-20261123T195412755555Z.json": {
+    "bytes": 1776053,
+    "fetched_at": "2026-11-23T19:54:12.755555+00:00",
+    "sha256": "e0b80a44aec79110b0e6d0ca4629b8767636c4cb395b63e20d9668e16c691035",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fletta-ai%2Fletta-code&page=1&per_page=100"
+  },
+  "ag_609d54af64-p1-20261123T195413204744Z.json": {
+    "bytes": 227,
+    "fetched_at": "2026-11-23T19:54:13.204744+00:00",
+    "sha256": "80ae7be20e72c3ef9c7ecde0977dd1834f893915bdb9b940d993a9a960c57a30",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fspacedriveapp%2Fspacebot&page=1&per_page=100"
+  },
+  "ag_60d4d66ee2-p1-20261123T195413656833Z.json": {
+    "bytes": 567399,
+    "fetched_at": "2026-11-23T19:54:13.656833+00:00",
+    "sha256": "ca4010fb09c546785c86d65d1f071637fa3aad7b775e87fe07cbcd4dd70d53b7",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Faipoch%2Fopen-science&page=1&per_page=100"
+  },
+  "ag_61fdfa1a15-p1-20261123T195413959140Z.json": {
+    "bytes": 22305,
+    "fetched_at": "2026-11-23T19:54:13.959140+00:00",
+    "sha256": "56df13df1d3408d5008109297b3cfe7819e62cd63d3af0aa9b38e1bf17eac4a7",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FOpenGVLab%2FScaleCUA&page=1&per_page=100"
+  },
+  "ag_625c264dfe-p1-20261123T195414274337Z.json": {
+    "bytes": 226,
+    "fetched_at": "2026-11-23T19:54:14.274337+00:00",
+    "sha256": "d08cc1ad5dfb9deecf01089eb09502b4723e0992975462eb7408004107405050",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FMemento-Teams%2FMemento&page=1&per_page=100"
+  },
+  "ag_625e32be95-p1-20261123T195414554561Z.json": {
+    "bytes": 19213,
+    "fetched_at": "2026-11-23T19:54:14.554561+00:00",
+    "sha256": "486f75d4c08fff8936d0fc9b67ae073afbf212ce3da212facd1cf2d36032e699",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FStack-Cairn%2FLiveAgent&page=1&per_page=100"
+  },
+  "ag_627a708a0b-p1-20261123T195414852682Z.json": {
+    "bytes": 222,
+    "fetched_at": "2026-11-23T19:54:14.852682+00:00",
+    "sha256": "0d26489ab6506d9511e70ad9b64a98c3d60ba373e122f4b8ef69c75546b9fff8",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FJMAN730%2Fopendroid&page=1&per_page=100"
+  },
+  "ag_62afaecc8d-p1-20261123T195415353890Z.json": {
+    "bytes": 228,
+    "fetched_at": "2026-11-23T19:54:15.353890+00:00",
+    "sha256": "4638844abe6180aa1e720c662ec1711c493fd0f425007e383d7ff2685a959321",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Frasbt%2Fmini-coding-agent&page=1&per_page=100"
+  },
+  "ag_62f91c3e84-p1-20261123T195415653507Z.json": {
+    "bytes": 222,
+    "fetched_at": "2026-11-23T19:54:15.653507+00:00",
+    "sha256": "1210b06396c7e1aa79698b8d384fe90cd0c41f663198ba5b09e5fa032965312f",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fkellyvv%2FPhoneClaw&page=1&per_page=100"
+  },
+  "ag_6309a7cf89-p1-20261123T195415930362Z.json": {
+    "bytes": 227,
+    "fetched_at": "2026-11-23T19:54:15.930362+00:00",
+    "sha256": "bf983bf96a465d576892705e5a75d4d073614f9a4687be8630543148d374a8ce",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Folaxbt%2Fai-market-maker&page=1&per_page=100"
+  },
+  "ag_633d288a46-p1-20261123T195416244118Z.json": {
+    "bytes": 34933,
+    "fetched_at": "2026-11-23T19:54:16.244118+00:00",
+    "sha256": "dfb76728732b3f5200870db550bfe27d1155c016a0b982e11ef1ef951bff8cd0",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fpipeshub-ai%2Fpipeshub-ai&page=1&per_page=100"
+  },
+  "ag_63515cfd01-p1-20261123T195416553881Z.json": {
+    "bytes": 229,
+    "fetched_at": "2026-11-23T19:54:16.553881+00:00",
+    "sha256": "370383e72d1c3f86e700b099370ffcc0a48f468fc6c2f4e31811556b2b9cf3dd",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fblendi-remade%2Fagentcraft&page=1&per_page=100"
+  },
+  "ag_635b3665af-p1-20261123T195416838157Z.json": {
+    "bytes": 227,
+    "fetched_at": "2026-11-23T19:54:16.838157+00:00",
+    "sha256": "58983d99ef4f1db03307eb3cb9e15f2527f8a67743c07575cd6c1a860f94f15d",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fammaarreshi%2Fgemma-chat&page=1&per_page=100"
+  },
+  "ag_6404711e9e-p1-20261123T195417120026Z.json": {
+    "bytes": 11712,
+    "fetched_at": "2026-11-23T19:54:17.120026+00:00",
+    "sha256": "1b6ecc718bba2934c2aaa86d88d16f628131bf79429e731f9ab3d231728c1588",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fvijaythecoder%2Fawesome-claude-agents&page=1&per_page=100"
+  },
+  "ag_6412967aaa-p1-20261123T195417436838Z.json": {
+    "bytes": 228,
+    "fetched_at": "2026-11-23T19:54:17.436838+00:00",
+    "sha256": "a393f415fe660a732b47f675dd15ac5055c560a08aba091a38f76b0372737f24",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fddcat-ai%2Fopen-ai-canvas&page=1&per_page=100"
+  },
+  "ag_6501b4ac07-p1-20261123T195417822129Z.json": {
+    "bytes": 169822,
+    "fetched_at": "2026-11-23T19:54:17.822129+00:00",
+    "sha256": "a365a9f6d70fee8ac6ccf354b655a6b9609cda48569f4a39e9bd3f2db8a673cc",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fchaterm%2FChaterm&page=1&per_page=100"
+  },
+  "ag_650e4bdbb1-p1-20261123T195418170979Z.json": {
+    "bytes": 114118,
+    "fetched_at": "2026-11-23T19:54:18.170979+00:00",
+    "sha256": "9e102b4f595f58e0131f02440a570af9eb18553f808ec459c7cfe4918947494c",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fariacom%2FSeal-Report&page=1&per_page=100"
+  },
+  "ag_654ca7f75e-p1-20261123T195418441904Z.json": {
+    "bytes": 15906,
+    "fetched_at": "2026-11-23T19:54:18.441904+00:00",
+    "sha256": "5dcab8277e56bec44190da00b4bd27fe9dc9dcc323fe0c20b6114defad075168",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fxataio%2Fagent&page=1&per_page=100"
+  },
+  "ag_6577929de5-p1-20261123T195418730212Z.json": {
+    "bytes": 25645,
+    "fetched_at": "2026-11-23T19:54:18.730212+00:00",
+    "sha256": "963a0efb0bc966ec9a105c3e9037fcad92a02ac5f94973f80df80d45c1d1ed5a",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fopenfilm%2Fopenfilm&page=1&per_page=100"
+  },
+  "ag_66239c21a0-p1-20261123T195419027359Z.json": {
+    "bytes": 10794,
+    "fetched_at": "2026-11-23T19:54:19.027359+00:00",
+    "sha256": "f2ceb5a57a8e3d03d2d681f34a5b5c1732b3b2b90abfafe4b454983cb6e63957",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fsnarktank%2Fralph&page=1&per_page=100"
+  },
+  "ag_670afbc34a-p1-20261123T195419352849Z.json": {
+    "bytes": 106412,
+    "fetched_at": "2026-11-23T19:54:19.352849+00:00",
+    "sha256": "e1471f16d1ce56b895fb7a4e0dc29a017ce8f4154297623372147d3fa58285c9",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fjohnbean393%2FSidekick&page=1&per_page=100"
+  },
+  "ag_695b43295a-p1-20261123T195419634242Z.json": {
+    "bytes": 224,
+    "fetched_at": "2026-11-23T19:54:19.634242+00:00",
+    "sha256": "df4d6c2e107c7421abc8adaad38b9cd62f0fbcbc1f334f9f87092e4e1e6b3d27",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fhuohua325%2FMemslides&page=1&per_page=100"
+  },
+  "ag_69dbd516cb-p1-20261123T195419940984Z.json": {
+    "bytes": 19217,
+    "fetched_at": "2026-11-23T19:54:19.940984+00:00",
+    "sha256": "32ccddac9490de2ac8ee46b7ba0ebf9d5bfb0a7c315142dd27bc6f18514b3028",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Flmnr-ai%2Findex&page=1&per_page=100"
+  },
+  "ag_6a117fba01-p1-20261123T195420368455Z.json": {
+    "bytes": 141569,
+    "fetched_at": "2026-11-23T19:54:20.368455+00:00",
+    "sha256": "7ac76d47d9e370e3f8f3cb4bc750b66a67151a99d081a6ef24b5a1072b7f43b3",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FAIPentest%2FCyberStrikeAI&page=1&per_page=100"
+  },
+  "ag_6a2d1f36c0-p1-20261123T195420886950Z.json": {
+    "bytes": 2346168,
+    "fetched_at": "2026-11-23T19:54:20.886950+00:00",
+    "sha256": "693f5ad7fabcec80ee40541df80269bc94b97500d0d3c8e2596d6b86a3b46698",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FNousResearch%2Fhermes-agent&page=1&per_page=100"
+  },
+  "ag_6a6a0a3455-p1-20261123T195421372237Z.json": {
+    "bytes": 565043,
+    "fetched_at": "2026-11-23T19:54:21.372237+00:00",
+    "sha256": "2ce43ecde4d407c2181038b0e739dd158bc07a3ad1e56ada92d754f65ffa72e6",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FHolmesGPT%2Fholmesgpt&page=1&per_page=100"
+  },
+  "ag_6a8a088329-p1-20261123T195421689620Z.json": {
+    "bytes": 21922,
+    "fetched_at": "2026-11-23T19:54:21.689620+00:00",
+    "sha256": "3fd4ea6ce7c2276a95cd77b8c3c44625843aa58206ddcd3dea25d6578a48be57",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FDimiMikadze%2Forca&page=1&per_page=100"
+  },
+  "ag_6ae4360ea4-p1-20261123T195421985812Z.json": {
+    "bytes": 21324,
+    "fetched_at": "2026-11-23T19:54:21.985812+00:00",
+    "sha256": "71b8d3890d0d448f432925ff1a4a9d34006b23e0f0c9f61715e9f646a9fc64d9",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FSamuelSchmidgall%2FAgentLaboratory&page=1&per_page=100"
+  },
+  "ag_6afb9227c0-p1-20261123T195422272917Z.json": {
+    "bytes": 224,
+    "fetched_at": "2026-11-23T19:54:22.272917+00:00",
+    "sha256": "10d53fe0b88868ca951c67fbe5b0f21980ff314ef938450b655fb6df710154ab",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fomnimind-ai%2FOmniBot&page=1&per_page=100"
+  },
+  "ag_6b2eca7b67-p1-20261123T195422592581Z.json": {
+    "bytes": 21545,
+    "fetched_at": "2026-11-23T19:54:22.592581+00:00",
+    "sha256": "078f9c826cc6e8582d4e805dab8af699a79bb548db8b1cd99609edf783cb9221",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FSkyworkAI%2FDeepResearchAgent&page=1&per_page=100"
+  },
+  "ag_6b8da24589-p1-20261123T195422890145Z.json": {
+    "bytes": 217,
+    "fetched_at": "2026-11-23T19:54:22.890145+00:00",
+    "sha256": "f1239d74b1ef822e6b6190f20c6576e866c65549dd832fe75c8d772230541c70",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fntegrals%2F10x&page=1&per_page=100"
+  },
+  "ag_6bf5f98465-p1-20261123T195423190808Z.json": {
+    "bytes": 35987,
+    "fetched_at": "2026-11-23T19:54:23.190808+00:00",
+    "sha256": "6a8ef70210b4371f4bdc5e359448501d1735a10c3748ba10ef594fbb82475c21",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2F666ghj%2FBettaFish&page=1&per_page=100"
+  },
+  "ag_6cd46d43db-p1-20261123T195423508622Z.json": {
+    "bytes": 76201,
+    "fetched_at": "2026-11-23T19:54:23.508622+00:00",
+    "sha256": "3d0eab157c884d20aa99acbb28fff11548a5b5f6dd732dc71d0dd82e9347ce31",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FHKUDS%2FDeepCode&page=1&per_page=100"
+  },
+  "ag_6d1bb7a396-p1-20261123T195423834497Z.json": {
+    "bytes": 56259,
+    "fetched_at": "2026-11-23T19:54:23.834497+00:00",
+    "sha256": "7c836066e6367ed5632d0c6cb5a125c2403d59afef9e0e2880f5d677fa293abe",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fgoogle-antigravity%2Fantigravity-cli&page=1&per_page=100"
+  },
+  "ag_6d6fd58a1f-p1-20261123T195424125429Z.json": {
+    "bytes": 232,
+    "fetched_at": "2026-11-23T19:54:24.125429+00:00",
+    "sha256": "b409020bfb68e747c77eaf70b93ba415bb248d57738a513a51571e4a1c4b588b",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FMaxMiksa%2FAutonomous-Company&page=1&per_page=100"
+  },
+  "ag_6eed090d92-p1-20261123T195424652394Z.json": {
+    "bytes": 1672086,
+    "fetched_at": "2026-11-23T19:54:24.652394+00:00",
+    "sha256": "b24301ae96e54f3b49478e519e404a8268d40ee878596e2f232155414d800f0a",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fbrowser-use%2Fbrowser-use&page=1&per_page=100"
+  },
+  "ag_6f01b03962-p1-20261123T195425133301Z.json": {
+    "bytes": 121317,
+    "fetched_at": "2026-11-23T19:54:25.133301+00:00",
+    "sha256": "629c6adfb28b73ada3eda365e5c41464a4d65dc5eae13de252a8fecfc71b8a01",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fcode-yeongyu%2Flazycodex&page=1&per_page=100"
+  },
+  "ag_6f174c8873-p1-20261123T195425437693Z.json": {
+    "bytes": 25600,
+    "fetched_at": "2026-11-23T19:54:25.437693+00:00",
+    "sha256": "88a1038856d2414743662e01ff1f49c1978385a4368817fd34e82ec178787d43",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fbytedance%2Fdeer-flow&page=1&per_page=100"
+  },
+  "ag_6f46d79b04-p1-20261123T195425726162Z.json": {
+    "bytes": 33411,
+    "fetched_at": "2026-11-23T19:54:25.726162+00:00",
+    "sha256": "da7740bbbcdafb5ac0bb11fab3a765dee1413b26eae093610e0d526f951eb328",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fvoocel%2Fainovel-cli&page=1&per_page=100"
+  },
+  "ag_6fb73253e1-p1-20261123T195426047025Z.json": {
+    "bytes": 13132,
+    "fetched_at": "2026-11-23T19:54:26.047025+00:00",
+    "sha256": "e7b7e216540741f5fa5cc9a6885b217422023fdf7140fe28e34621b570f22817",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fgadievron%2Fraptor&page=1&per_page=100"
+  },
+  "ag_702050efb0-p1-20261123T195426313953Z.json": {
+    "bytes": 238,
+    "fetched_at": "2026-11-23T19:54:26.313953+00:00",
+    "sha256": "3bf80b1aa065b9650cd91a13eb85353b1f4e5076a9ed816273703219e0f070ef",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FdarkzOGx%2Fyoutube-automation-agent&page=1&per_page=100"
+  },
+  "ag_70906fbb7e-p1-20261123T195426697326Z.json": {
+    "bytes": 275476,
+    "fetched_at": "2026-11-23T19:54:26.697326+00:00",
+    "sha256": "1748de4b44aadbacb4bd65aec84a10b0ef1a74606ad94c95d8d0d2031f6232c1",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fapache%2Fmaka&page=1&per_page=100"
+  },
+  "ag_70ef1cbfd8-p1-20261123T195427409869Z.json": {
+    "bytes": 440003,
+    "fetched_at": "2026-11-23T19:54:27.409869+00:00",
+    "sha256": "40b3b1455e65d8541f42e4fe27854f6cdd2f3e04a3ae698649a1e9b5285bbdf5",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FMayDay-wpf%2Fsnow-cli&page=1&per_page=100"
+  },
+  "ag_712f2974d7-p1-20261123T195427714797Z.json": {
+    "bytes": 224,
+    "fetched_at": "2026-11-23T19:54:27.714797+00:00",
+    "sha256": "64c902f484bd5fffe6ba637404adbf6ecb51481a3a2ead4fda91d1d867728739",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fghostwright%2Fphantom&page=1&per_page=100"
+  },
+  "ag_71ae1ae65b-p1-20261123T195427988984Z.json": {
+    "bytes": 71099,
+    "fetched_at": "2026-11-23T19:54:27.988984+00:00",
+    "sha256": "48e85095ffb391423b4a5d6895c4ae9d83acd9c904c3b2e34b7d0d36bd5b1366",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FAIPexStudio%2FAIPex&page=1&per_page=100"
+  },
+  "ag_71ce6741b5-p1-20261123T195428322539Z.json": {
+    "bytes": 34074,
+    "fetched_at": "2026-11-23T19:54:28.322539+00:00",
+    "sha256": "4ff8060e99236ca8d108d63b89d90ecddc416787728625c96155d144451e5b75",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fvirattt%2Fdexter&page=1&per_page=100"
+  },
+  "ag_722d878626-p1-20261123T195429316895Z.json": {
+    "bytes": 967941,
+    "fetched_at": "2026-11-23T19:54:29.316895+00:00",
+    "sha256": "5a5153235f0a37ba38e4312bcb760d18236119fc5c1429aa5cfd7d2a1e68de44",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fkhoj-ai%2Fkhoj&page=1&per_page=100"
+  },
+  "ag_729b778f40-p1-20261123T195429734010Z.json": {
+    "bytes": 228,
+    "fetched_at": "2026-11-23T19:54:29.734010+00:00",
+    "sha256": "6bdbacf93e34b43c45f37e9482a9705e02501cf643ed843c5292180de5845d7a",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fnexu-io%2Fmotion-anything&page=1&per_page=100"
+  },
+  "ag_72b672ffb8-p1-20261123T195430097625Z.json": {
+    "bytes": 211968,
+    "fetched_at": "2026-11-23T19:54:30.097625+00:00",
+    "sha256": "e76db14e515240f127a8fca853d12d75f3b2fc3f243c46cedec117c964fafcb1",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fsuperplanehq%2Fsuperplane&page=1&per_page=100"
+  },
+  "ag_73a5e16a07-p1-20261123T195430382123Z.json": {
+    "bytes": 23160,
+    "fetched_at": "2026-11-23T19:54:30.382123+00:00",
+    "sha256": "15f7d3af600c03e2c5b0d9d56ba7487a8477c29ff5e4a0b80b64f1bc9ddaf107",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FKritt-ai%2Fopen-kritt&page=1&per_page=100"
+  },
+  "ag_740765f687-p1-20261123T195430697431Z.json": {
+    "bytes": 27581,
+    "fetched_at": "2026-11-23T19:54:30.697431+00:00",
+    "sha256": "78e1605de4cc20f61abd80a3fbf019930dc3707c3cb03e7ac67dbfcc93cef68d",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fsamugit83%2Fredamon&page=1&per_page=100"
+  },
+  "ag_7425f9f2fd-p1-20261123T195430991177Z.json": {
+    "bytes": 23092,
+    "fetched_at": "2026-11-23T19:54:30.991177+00:00",
+    "sha256": "c2eca4874adf66e73bfe09e114ccbe022bb337f3db6256e22ccc5179493f3e1b",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FHKUDS%2FViMax&page=1&per_page=100"
+  },
+  "ag_7457831be6-p1-20261123T195431296634Z.json": {
+    "bytes": 225,
+    "fetched_at": "2026-11-23T19:54:31.296634+00:00",
+    "sha256": "2ebad996c7aca06296fe5d05d782dc91d7ddb373ecd32fd6077f7c947b025e8e",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fmelandlabs%2Fopenloomi&page=1&per_page=100"
+  },
+  "ag_748d2808ef-p1-20261123T195431614583Z.json": {
+    "bytes": 226,
+    "fetched_at": "2026-11-23T19:54:31.614583+00:00",
+    "sha256": "e832fc074a56c1d8715657e2df64f61f11df0c79ae4a6b8fb12af3790a1fccb7",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fwebbrain-one%2Fwebbrain&page=1&per_page=100"
+  },
+  "ag_74b0d623cd-p1-20261123T195431901388Z.json": {
+    "bytes": 238,
+    "fetched_at": "2026-11-23T19:54:31.901388+00:00",
+    "sha256": "5e01ff34079f9ed1c85d724a3d6c1f191cb6acb3321f66373331e873e021a303",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FNirDiamant%2FControllable-RAG-Agent&page=1&per_page=100"
+  },
+  "ag_754de49544-p1-20261123T195432169051Z.json": {
+    "bytes": 226,
+    "fetched_at": "2026-11-23T19:54:32.169051+00:00",
+    "sha256": "0a198fdab16cde8e5bb97cf9f6045d8667b2a728ff4d5fc2fe670c398659059c",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fkrillinai%2FOpenCreator&page=1&per_page=100"
+  },
+  "ag_755663ab05-p1-20261123T195432446931Z.json": {
+    "bytes": 222,
+    "fetched_at": "2026-11-23T19:54:32.446931+00:00",
+    "sha256": "a29def1995725646c4d1469f127de51cd806dbdc632ce37b8f0971719b12ee66",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fpoco-ai%2Fpoco-claw&page=1&per_page=100"
+  },
+  "ag_75d9a115e3-p1-20261123T195432872031Z.json": {
+    "bytes": 10607,
+    "fetched_at": "2026-11-23T19:54:32.872031+00:00",
+    "sha256": "9109f96e48da22e3b3603c603dd7c874f27925140c02eefb575b00c2dde764de",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fgoogle%2Fartemis&page=1&per_page=100"
+  },
+  "ag_75dee2b145-p1-20261123T195433403243Z.json": {
+    "bytes": 1539677,
+    "fetched_at": "2026-11-23T19:54:33.403243+00:00",
+    "sha256": "b729995e454c14d49f044b5749f1ca0eed850c0a2866eb490adb94231a5b6ee3",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fcodewhale-hq%2FCodewhale&page=1&per_page=100"
+  },
+  "ag_76565a7144-p1-20261123T195433724444Z.json": {
+    "bytes": 224,
+    "fetched_at": "2026-11-23T19:54:33.724444+00:00",
+    "sha256": "6cf8f4f8ee75f40607fce28277c44d8a75b325ecb306cc47b6fff2706a6bc40a",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Futkusen%2Fsast-skills&page=1&per_page=100"
+  },
+  "ag_76da2e659c-p1-20261123T195433993120Z.json": {
+    "bytes": 237,
+    "fetched_at": "2026-11-23T19:54:33.993120+00:00",
+    "sha256": "5daeb3c769d21eee56fe0258efe8f8efaac8a957834b6d44bf4a324727ec8484",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fstepanogil%2Fautonomous-hr-chatbot&page=1&per_page=100"
+  },
+  "ag_78edf2b530-p1-20261123T195434283664Z.json": {
+    "bytes": 226,
+    "fetched_at": "2026-11-23T19:54:34.283664+00:00",
+    "sha256": "0519a27d83baa4f0a61f07d1bc5b5277bb2d0cbcff3bc3bdd6063a5d16983d7c",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fkarpathy%2Fautoresearch&page=1&per_page=100"
+  },
+  "ag_793a6438b8-p1-20261123T195434720921Z.json": {
+    "bytes": 878424,
+    "fetched_at": "2026-11-23T19:54:34.720921+00:00",
+    "sha256": "ea19f1e3c3fb7582bf6f6e7ca840add7427f027145a7f0c20ecbf86b028a94c1",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fthe-open-agent%2Fopenagent&page=1&per_page=100"
+  },
+  "ag_798eeb4eb6-p1-20261123T195435027805Z.json": {
+    "bytes": 227,
+    "fetched_at": "2026-11-23T19:54:35.027805+00:00",
+    "sha256": "d5abfc7e3922e66ec61d486a0b72d92663cd65cbc23d4b4235f7cc8aaa613782",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FDoorman11991%2Fsmallcode&page=1&per_page=100"
+  },
+  "ag_79a5911ec6-p1-20261123T195435343339Z.json": {
+    "bytes": 20206,
+    "fetched_at": "2026-11-23T19:54:35.343339+00:00",
+    "sha256": "ff60f79c146ef26a9d413238bc26448243929c83610540e2dbba7c518b98f4d0",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FOpenBMB%2FAgentCPM-GUI&page=1&per_page=100"
+  },
+  "ag_7a835a077c-p1-20261123T195435639346Z.json": {
+    "bytes": 228,
+    "fetched_at": "2026-11-23T19:54:35.639346+00:00",
+    "sha256": "dc3b726feb88767820ff36372df813a08ce236be1e6e8645a6badeea4fb390c3",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fyilewang%2Fllm-for-zotero&page=1&per_page=100"
+  },
+  "ag_7b09b68069-p1-20261123T195436483961Z.json": {
+    "bytes": 21146,
+    "fetched_at": "2026-11-23T19:54:36.483961+00:00",
+    "sha256": "983db953c0d38b625a69c021ed6fac67730bbb8df842a33bc30a67e3a6614ab4",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FStartupHakk%2FOpenMonoAgent.ai&page=1&per_page=100"
+  },
+  "ag_7b45c12642-p1-20261123T195436749393Z.json": {
+    "bytes": 227,
+    "fetched_at": "2026-11-23T19:54:36.749393+00:00",
+    "sha256": "e4441deb01610a005b8d17ee70c416957d148ec32a9337360c234ef01bbf00da",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Feliasstravik%2Fshepherdr&page=1&per_page=100"
+  },
+  "ag_7b9b996208-p1-20261123T195437031006Z.json": {
+    "bytes": 218,
+    "fetched_at": "2026-11-23T19:54:37.031006+00:00",
+    "sha256": "40ecfa82c7b1897189525bc7042880052bbc3c3998bb2b9e8495728722db96f8",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fkuafuai%2Fandee&page=1&per_page=100"
+  },
+  "ag_7bb0811dcc-p1-20261123T195437512038Z.json": {
+    "bytes": 385921,
+    "fetched_at": "2026-11-23T19:54:37.512038+00:00",
+    "sha256": "1796fefd75ab9c36653c4a28001d40372026b52f9e7d33b158c603ceab66a48e",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fnixopus%2Fnixopus&page=1&per_page=100"
+  },
+  "ag_7beefd8ece-p1-20261123T195437802573Z.json": {
+    "bytes": 225,
+    "fetched_at": "2026-11-23T19:54:37.802573+00:00",
+    "sha256": "8a7b328663c79a07e66aa885820dea7d7f4b862d2103bd866de9c3620ce6b94a",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FLocoreMind%2Flocoagent&page=1&per_page=100"
+  },
+  "ag_7cd7de9545-p1-20261123T195438088521Z.json": {
+    "bytes": 239,
+    "fetched_at": "2026-11-23T19:54:38.088521+00:00",
+    "sha256": "d773b460eebbb8244416ef46932839bc315a69675ef700cfe76a751d2c440af5",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Falfredfrancis%2Fai-chatbot-framework&page=1&per_page=100"
+  },
+  "ag_7ce3ab9fd8-p1-20261123T195438465308Z.json": {
+    "bytes": 227,
+    "fetched_at": "2026-11-23T19:54:38.465308+00:00",
+    "sha256": "ff768adc61d6aadd5c1f59e874b9173089e866746ec9856a6c47fa8e047d45e6",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fjihe520%2FMathModelAgent&page=1&per_page=100"
+  },
+  "ag_7d52b0179e-p1-20261123T195438750730Z.json": {
+    "bytes": 10929,
+    "fetched_at": "2026-11-23T19:54:38.750730+00:00",
+    "sha256": "146de40efe7a3a5899bca5e27d4686d692d7049436cdd7749a27d24e788f6da6",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fopenai%2Fopenai-cua-sample-app&page=1&per_page=100"
+  },
+  "ag_7db11c7141-p1-20261123T195439032304Z.json": {
+    "bytes": 225,
+    "fetched_at": "2026-11-23T19:54:39.032304+00:00",
+    "sha256": "b16abb4627ff0818f21209f3e57d403b3b5f6c58b3bc0eab1e9da2aa0fa288ad",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FTrafficGuard%2Ftypedai&page=1&per_page=100"
+  },
+  "ag_7db1d49a0a-p1-20261123T195439377928Z.json": {
+    "bytes": 109301,
+    "fetched_at": "2026-11-23T19:54:39.377928+00:00",
+    "sha256": "7af2edbbb46084758c88772c93b0f53d292b4020039483f5ecc460c73a49094f",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FSWE-agent%2FSWE-agent&page=1&per_page=100"
+  },
+  "ag_7dd60f7b34-p1-20261123T195439761233Z.json": {
+    "bytes": 240835,
+    "fetched_at": "2026-11-23T19:54:39.761233+00:00",
+    "sha256": "3dbc291d969456c9dff8c165d0b0cf9695c48545d20e261ee285bbb83457dc10",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FGentleman-Programming%2Fgentle-shell&page=1&per_page=100"
+  },
+  "ag_7e1bc1eb23-p1-20261123T195440259502Z.json": {
+    "bytes": 225,
+    "fetched_at": "2026-11-23T19:54:40.259502+00:00",
+    "sha256": "50ef1208948d5eb9f5036aa2c0063711dfff13228ec1858ee42a038f094e6558",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fseahyinghang8%2Fblinky&page=1&per_page=100"
+  },
+  "ag_7e5ead4a18-p1-20261123T195440914282Z.json": {
+    "bytes": 460765,
+    "fetched_at": "2026-11-23T19:54:40.914282+00:00",
+    "sha256": "6d9023da61ff52098313dade591d57324b3ee4006b4c6ab725e08989b89d2ae5",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fdesplega-ai%2Fagent-swarm&page=1&per_page=100"
+  },
+  "ag_7e73e889f3-p1-20261123T195441208642Z.json": {
+    "bytes": 224,
+    "fetched_at": "2026-11-23T19:54:41.208642+00:00",
+    "sha256": "1b168d46d8b330282ef54b4b2fa31ead4c148e513c6a7f9c0d6b3d8d614331ad",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FEvoMap%2FAutoResearch&page=1&per_page=100"
+  },
+  "ag_7e882d098f-p1-20261123T195441577047Z.json": {
+    "bytes": 11537,
+    "fetched_at": "2026-11-23T19:54:41.577047+00:00",
+    "sha256": "232cc6fed333cfeadd1a4ec1acdbdafeabc8dec408408f1a2f87f536dbcf88a9",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FPickle-Pixel%2FApplyPilot&page=1&per_page=100"
+  },
+  "ag_7ec3cfafe4-p1-20261123T195442197518Z.json": {
+    "bytes": 233,
+    "fetched_at": "2026-11-23T19:54:42.197518+00:00",
+    "sha256": "34fd4f8215088c969892cb5840a6f1d59fb8c87276b57e8caeb372475c2114a0",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fheshengtao%2Fsuper-agent-party&page=1&per_page=100"
+  },
+  "ag_80154719b4-p1-20261123T195442475217Z.json": {
+    "bytes": 251,
+    "fetched_at": "2026-11-23T19:54:42.475217+00:00",
+    "sha256": "1a99f287ea8b8651bebcc3a8f3586c1cf43ae7ffefba03db0c3327368801bc30",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FExplosiveCoderflome%2FAI-Novel-Writing-Assistant&page=1&per_page=100"
+  },
+  "ag_80629be084-p1-20261123T195442792198Z.json": {
+    "bytes": 230,
+    "fetched_at": "2026-11-23T19:54:42.792198+00:00",
+    "sha256": "d9bbb73b9a70ce2221ae47251c9f30471a1612a64d50b67dcd93542820adf256",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FDoriandarko%2Fmake-it-heavy&page=1&per_page=100"
+  },
+  "ag_80accb485b-p1-20261123T195443088728Z.json": {
+    "bytes": 62353,
+    "fetched_at": "2026-11-23T19:54:43.088728+00:00",
+    "sha256": "0c0b25b241f5791f0346826804f74904447b6f6f62debe6b3d6a788f4ae2c193",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fvigolium%2Fvigolium&page=1&per_page=100"
+  },
+  "ag_80c9e53687-p1-20261123T195443385204Z.json": {
+    "bytes": 28671,
+    "fetched_at": "2026-11-23T19:54:43.385204+00:00",
+    "sha256": "713662bdd415c2fd812502b27cc489d561222782077b223600019e56fcef2a6e",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Ffuyuxiang%2Fecho-agent&page=1&per_page=100"
+  },
+  "ag_8106f5b68a-p1-20261123T195444989251Z.json": {
+    "bytes": 37376,
+    "fetched_at": "2026-11-23T19:54:44.989251+00:00",
+    "sha256": "ff8ca6106d21ba16b25d7d789deb72a0775db172ac249157a6d5ca4c96743525",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fai4s-research%2Fopen-science&page=1&per_page=100"
+  },
+  "ag_8187832c27-p1-20261123T195445423527Z.json": {
+    "bytes": 489318,
+    "fetched_at": "2026-11-23T19:54:45.423527+00:00",
+    "sha256": "bee7356c071ff36a03672454febd41c71921da1d5431eeefe34ebfd94c4c7416",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FMODSetter%2FSurfSense&page=1&per_page=100"
+  },
+  "ag_81af35cfa5-p1-20261123T195445719982Z.json": {
+    "bytes": 21107,
+    "fetched_at": "2026-11-23T19:54:45.719982+00:00",
+    "sha256": "21b9add53e2d4493c891d737edc4f67cf1173c272f4e915f0e984d32e0660013",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FGH05TCREW%2Fpentestagent&page=1&per_page=100"
+  },
+  "ag_81f5453feb-p1-20261123T195446034321Z.json": {
+    "bytes": 221,
+    "fetched_at": "2026-11-23T19:54:46.034321+00:00",
+    "sha256": "d6caa69772895c961d9c7694532b061715dee3c17448e61f1b61b45b4b2b7780",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fmicrosoft%2FJARVIS&page=1&per_page=100"
+  },
+  "ag_8284878223-p1-20261123T195446370852Z.json": {
+    "bytes": 105324,
+    "fetched_at": "2026-11-23T19:54:46.370852+00:00",
+    "sha256": "3f2d01edee1358344d6baea3193113ce56ecb6ab3e85c4428c02be6a9e1c9ef0",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FTencentCloud%2FOctop&page=1&per_page=100"
+  },
+  "ag_82f7018645-p1-20261123T195446670010Z.json": {
+    "bytes": 22090,
+    "fetched_at": "2026-11-23T19:54:46.670010+00:00",
+    "sha256": "55a6fe18b04f22807f8f355abd0c7647ee6535335090a7aeeb27e9917b41480d",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FConardLi%2Feasy-llm-cli&page=1&per_page=100"
+  },
+  "ag_83acc466f7-p1-20261123T195447044030Z.json": {
+    "bytes": 97770,
+    "fetched_at": "2026-11-23T19:54:47.044030+00:00",
+    "sha256": "b7992943c5218f9a209fa4e6f8579edf948d4a0f6ac25cf5e79855f43cdcbf60",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FHarnessMD%2Fmunder-difflin&page=1&per_page=100"
+  },
+  "ag_84706fefa6-p1-20261123T195447344732Z.json": {
+    "bytes": 229,
+    "fetched_at": "2026-11-23T19:54:47.344732+00:00",
+    "sha256": "c774128928b4a98ce92bee4f41da5ddc1a0a628709241217f2cd9d6232ec6ada",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FTaxyAI%2Fbrowser-extension&page=1&per_page=100"
+  },
+  "ag_84bc97e8f9-p1-20261123T195447918661Z.json": {
+    "bytes": 3454601,
+    "fetched_at": "2026-11-23T19:54:47.918661+00:00",
+    "sha256": "0675d2758e39ded2ef1e2248b0eec71b884204cd019d0522cc40b26df79da899",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Flangchain-ai%2Fopen-swe&page=1&per_page=100"
+  },
+  "ag_84de2ecd8e-p1-20261123T195448262491Z.json": {
+    "bytes": 218,
+    "fetched_at": "2026-11-23T19:54:48.262491+00:00",
+    "sha256": "eaad0327f92a58fff9459532cb6c5fa52493da740311618b603454be08213353",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Ftrycompai%2Fcrm&page=1&per_page=100"
+  },
+  "ag_855a5026a2-p1-20261123T195448573559Z.json": {
+    "bytes": 24649,
+    "fetched_at": "2026-11-23T19:54:48.573559+00:00",
+    "sha256": "f0b0140106fbfee52661b3680eeed3a515b5bc73f50e6b3752d4d504b1d5dcf0",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FOpenBMB%2FXAgent&page=1&per_page=100"
+  },
+  "ag_85b1319791-p1-20261123T195448877378Z.json": {
+    "bytes": 235,
+    "fetched_at": "2026-11-23T19:54:48.877378+00:00",
+    "sha256": "79891020eceb9caec964f8e0687864cb89dcef32a294654d5dc7277b8d2eaaa5",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Ftotec448-spec%2Fchat-on-steroids&page=1&per_page=100"
+  },
+  "ag_85e26838bc-p1-20261123T195449147946Z.json": {
+    "bytes": 10883,
+    "fetched_at": "2026-11-23T19:54:49.147946+00:00",
+    "sha256": "59dc5b697f20863cb3e960dc00089db926042dac95e72bca1dc5a7532d7d5312",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fvxcontrol%2Fpentagi&page=1&per_page=100"
+  },
+  "ag_8621ed45b0-p1-20261123T195449441380Z.json": {
+    "bytes": 224,
+    "fetched_at": "2026-11-23T19:54:49.441380+00:00",
+    "sha256": "d030e5af8b70386bc689118383afd03e1b3543a731b5b6b3fff1a4907f6d1963",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Ferik-megarad%2Fbeebot&page=1&per_page=100"
+  },
+  "ag_86247ff1cd-p1-20261123T195449722652Z.json": {
+    "bytes": 224,
+    "fetched_at": "2026-11-23T19:54:49.722652+00:00",
+    "sha256": "c6974fde88a889aa44e73b80d00c5e1f23867022f034d0ff3395b79ca9c4d605",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fagent0ai%2Fagent-zero&page=1&per_page=100"
+  },
+  "ag_86446ac6d0-p1-20261123T195450357933Z.json": {
+    "bytes": 53698,
+    "fetched_at": "2026-11-23T19:54:50.357933+00:00",
+    "sha256": "a9d59fa3ce4723e05d6fcc48b98896f1604f9771630236a542c699ea3412bd5d",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fsuperagent-ai%2Fgrok-cli&page=1&per_page=100"
+  },
+  "ag_8682cfb8d6-p1-20261123T195450709515Z.json": {
+    "bytes": 113548,
+    "fetched_at": "2026-11-23T19:54:50.709515+00:00",
+    "sha256": "bfb8d8bce61349040676d7fed1a3d1a46e6fe34af4a8366748745708964d36ea",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FOpenAgentPlatform%2FDive&page=1&per_page=100"
+  },
+  "ag_86b02ca800-p1-20261123T195450990640Z.json": {
+    "bytes": 12098,
+    "fetched_at": "2026-11-23T19:54:50.990640+00:00",
+    "sha256": "ffa5b2650eed450d1f4d1fe670843fbf4ab585c2330269e2356561bc6401407d",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FThe-Swarm-Corporation%2FAutoHedge&page=1&per_page=100"
+  },
+  "ag_86fa678bee-p1-20261123T195451284852Z.json": {
+    "bytes": 235,
+    "fetched_at": "2026-11-23T19:54:51.284852+00:00",
+    "sha256": "d05e720bb5638e001ce8a82e5dd04e50eed5a677e4c4f166174ead3c63ed6c74",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fopen-inspect%2Fbackground-agents&page=1&per_page=100"
+  },
+  "ag_872b06e371-p1-20261123T195451589676Z.json": {
+    "bytes": 24953,
+    "fetched_at": "2026-11-23T19:54:51.589676+00:00",
+    "sha256": "f28ab4b2555c7515b59eeea0167d88f700880544c76b2824ed351f0efafe6e37",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fmeridianlabs-ai%2Finspect_petri&page=1&per_page=100"
+  },
+  "ag_876e7856e7-p1-20261123T195451891482Z.json": {
+    "bytes": 63309,
+    "fetched_at": "2026-11-23T19:54:51.891482+00:00",
+    "sha256": "95d00028be5e788eca8fe2e4773b7b8c2ccd07c00d1360c2886e408f8600c000",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FHuman-Agent-Society%2FCORAL&page=1&per_page=100"
+  },
+  "ag_880f750993-p1-20261123T195452238251Z.json": {
+    "bytes": 120835,
+    "fetched_at": "2026-11-23T19:54:52.238251+00:00",
+    "sha256": "7eceb09d83757483cfee27f7cf3d595e2b59ec9b1b8e90214878db4227f04d03",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FOthersideAI%2Fself-operating-computer&page=1&per_page=100"
+  },
+  "ag_882d25b950-p1-20261123T195452530535Z.json": {
+    "bytes": 225,
+    "fetched_at": "2026-11-23T19:54:52.530535+00:00",
+    "sha256": "ece33a1b4d72b44aa55c49994c028bfeb3d4638d89c538b6f3eed6666816275c",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Frichardyc%2FChrome-GPT&page=1&per_page=100"
+  },
+  "ag_88681baa41-p1-20261123T195452851088Z.json": {
+    "bytes": 26469,
+    "fetched_at": "2026-11-23T19:54:52.851088+00:00",
+    "sha256": "6e4fbfa62cf21674254fe4f044c11459e28a299a81c6c3ecc9eb521314829818",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Flessweb%2Fdeepcode-cli&page=1&per_page=100"
+  },
+  "ag_892e4112d0-p1-20261123T195453163831Z.json": {
+    "bytes": 87672,
+    "fetched_at": "2026-11-23T19:54:53.163831+00:00",
+    "sha256": "f9e29a256693e7c4447b098ee4cc56da3fc010fa8d96479108b268f5ef5abf48",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fsimular-ai%2FAgent-S&page=1&per_page=100"
+  },
+  "ag_89851b73cf-p1-20261123T195453709635Z.json": {
+    "bytes": 425978,
+    "fetched_at": "2026-11-23T19:54:53.709635+00:00",
+    "sha256": "8c5abc4e37284e1fbc66adc01a89e3a12ba4f805fb848e208e12c52ea0024006",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fosaurus-ai%2Fosaurus&page=1&per_page=100"
+  },
+  "ag_89f04fdca7-p1-20261123T195455116067Z.json": {
+    "bytes": 225,
+    "fetched_at": "2026-11-23T19:54:55.116067+00:00",
+    "sha256": "ee10983ca037924e74d3ee964b88b8eea2a247cc87086496c68ec2c3443a13d2",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FEmpireProject%2FEmpire&page=1&per_page=100"
+  },
+  "ag_8a4ab3d162-p1-20261123T195455431492Z.json": {
+    "bytes": 65947,
+    "fetched_at": "2026-11-23T19:54:55.431492+00:00",
+    "sha256": "d2c69e75c29a75f665c4ce42ce72fad01a1216b0af726cb9a42595062d270afd",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FEverMind-AI%2FRaven&page=1&per_page=100"
+  },
+  "ag_8b785dff4a-p1-20261123T195455718433Z.json": {
+    "bytes": 54573,
+    "fetched_at": "2026-11-23T19:54:55.718433+00:00",
+    "sha256": "50e251981078ed94549ca68b82d505a9a540eb217f9bd6c201be8c425e5989c4",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FValueCell-ai%2Fvaluecell&page=1&per_page=100"
+  },
+  "ag_8b8470ee8f-p1-20261123T195456024454Z.json": {
+    "bytes": 21451,
+    "fetched_at": "2026-11-23T19:54:56.024454+00:00",
+    "sha256": "5de961b86a2d6a7092c0b544c96efc9f13fcf47e9874c2321576241c9bde6999",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fmyshell-ai%2FAIlice&page=1&per_page=100"
+  },
+  "ag_8bdbef86a5-p1-20261123T195456296970Z.json": {
+    "bytes": 233,
+    "fetched_at": "2026-11-23T19:54:56.296970+00:00",
+    "sha256": "87e219c9e81295af32e227520888b631f8487b1386e5348e177039c77cab38b2",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FSui-IB%2FInternalBeyond-Mobile&page=1&per_page=100"
+  },
+  "ag_8c07c9551a-p1-20261123T195456598712Z.json": {
+    "bytes": 21599,
+    "fetched_at": "2026-11-23T19:54:56.598712+00:00",
+    "sha256": "b55c3b28324972bdf213c7775650c74dfb15b972b1ea07d82b685edefc3d7a58",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FMininglamp-AI%2FMano-P&page=1&per_page=100"
+  },
+  "ag_8c5d74bb2b-p1-20261123T195456899422Z.json": {
+    "bytes": 22416,
+    "fetched_at": "2026-11-23T19:54:56.899422+00:00",
+    "sha256": "64faae4e3397bfdac65bd0eb0285a2b87320f38687bede822952fc82b84772d8",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fmicrosoft%2Ffara&page=1&per_page=100"
+  },
+  "ag_8cebe11e71-p1-20261123T195457587121Z.json": {
+    "bytes": 719922,
+    "fetched_at": "2026-11-23T19:54:57.587121+00:00",
+    "sha256": "368f07f5d57fc055d50da6aba459c3db2c2434bf330d622769c969faccd9c2f3",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FTraderAlice%2FOpenAlice&page=1&per_page=100"
+  },
+  "ag_8cf02d5b34-p1-20261123T195457902093Z.json": {
+    "bytes": 218,
+    "fetched_at": "2026-11-23T19:54:57.902093+00:00",
+    "sha256": "60a21a2113599637fbb167f915ccee80a02309d365671de1df90afee1ec81c3f",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fyetone%2Fcumora&page=1&per_page=100"
+  },
+  "ag_8d4802af5e-p1-20261123T195458165032Z.json": {
+    "bytes": 226,
+    "fetched_at": "2026-11-23T19:54:58.165032+00:00",
+    "sha256": "e0938e93aa8ad161b4b33740326f9ed2a81d7586414fff5b0ea2102703384579",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FopenBitFun%2FOpenBitFun&page=1&per_page=100"
+  },
+  "ag_8d68c292f2-p1-20261123T195458474476Z.json": {
+    "bytes": 225,
+    "fetched_at": "2026-11-23T19:54:58.474476+00:00",
+    "sha256": "eec415d3a4d1b2039c3240eb34140b11a27e99cf7840a77870e055ad91149b69",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fshiwenwen%2Fhope-agent&page=1&per_page=100"
+  },
+  "ag_8d87c74bc0-p1-20261123T195458764445Z.json": {
+    "bytes": 231,
+    "fetched_at": "2026-11-23T19:54:58.764445+00:00",
+    "sha256": "dea859c1bc5a1150cebf4c2f4948d5710d10665b9e2e7f18c9decef550eda0c7",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fs2b-dev%2Fsmart-second-brain&page=1&per_page=100"
+  },
+  "ag_8dc9c8896c-p1-20261123T195459191469Z.json": {
+    "bytes": 382968,
+    "fetched_at": "2026-11-23T19:54:59.191469+00:00",
+    "sha256": "4d1e00a7b5e4d3f896c26c5978ec01a3dd558681329d9b385fb0547c808b725d",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fassafelovic%2Fgpt-researcher&page=1&per_page=100"
+  },
+  "ag_8e1d219d6e-p1-20261123T195459519456Z.json": {
+    "bytes": 216,
+    "fetched_at": "2026-11-23T19:54:59.519456+00:00",
+    "sha256": "ad5033a4902da28241e6c7720831c3aeaf089cc5824da0746fecfe44f6990d23",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fyv1ing%2FZ3r0&page=1&per_page=100"
+  },
+  "ag_8e50a3c156-p1-20261123T195459859952Z.json": {
+    "bytes": 179617,
+    "fetched_at": "2026-11-23T19:54:59.859952+00:00",
+    "sha256": "2066c8422a9d8183fe199dd001268aa17eded7d7ac1d9beac79b3b25af69d0c3",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FSylinko%2FEverywhere&page=1&per_page=100"
+  },
+  "ag_8f75d8facb-p1-20261123T195500147814Z.json": {
+    "bytes": 10104,
+    "fetched_at": "2026-11-23T19:55:00.147814+00:00",
+    "sha256": "a5e1de185a0d3cd3676dc7fe9a1d011336569a7baaa6dba5d65dcc8ceadecd98",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FMinorJerry%2FWebVoyager&page=1&per_page=100"
+  },
+  "ag_901ab19dd4-p1-20261123T195501108618Z.json": {
+    "bytes": 4315514,
+    "fetched_at": "2026-11-23T19:55:01.108618+00:00",
+    "sha256": "d31a73d4fc4b0612e99adea00211dc92cdd623edd68f4a745f1598317d75e3bd",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fstakpak%2Fagent&page=1&per_page=100"
+  },
+  "ag_912ee78d21-p1-20261123T195502013607Z.json": {
+    "bytes": 128350,
+    "fetched_at": "2026-11-23T19:55:02.013607+00:00",
+    "sha256": "7d3efd0dd5b55549c2d9118d651750d229a166ab6f4c27c74568cc98fdb8173f",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fvstorm-co%2Fpydantic-deepagents&page=1&per_page=100"
+  },
+  "ag_9320a06fde-p1-20261123T195502309631Z.json": {
+    "bytes": 226,
+    "fetched_at": "2026-11-23T19:55:02.309631+00:00",
+    "sha256": "71c9619dcbaaff92ee88cd8e8b0852f9f21f35576bac0d24f0d521a3b1c1c6f1",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fddupont808%2FGPT-4V-Act&page=1&per_page=100"
+  },
+  "ag_9341c88f40-p1-20261123T195502618726Z.json": {
+    "bytes": 219,
+    "fetched_at": "2026-11-23T19:55:02.618726+00:00",
+    "sha256": "36397357d2b862556ca2926522c7bb578df263275843bcd1af648d39f70a87e5",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fsemanser%2Fcodel&page=1&per_page=100"
+  },
+  "ag_937c942115-p1-20261123T195502921289Z.json": {
+    "bytes": 222,
+    "fetched_at": "2026-11-23T19:55:02.921289+00:00",
+    "sha256": "f9e22a9a7cd6b5feefe64bb4344186cefca16605003f99600e25b26c3270d784",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Frazzant%2Fouroboros&page=1&per_page=100"
+  },
+  "ag_9380a133eb-p1-20261123T195503189588Z.json": {
+    "bytes": 221,
+    "fetched_at": "2026-11-23T19:55:03.189588+00:00",
+    "sha256": "8c37e23023950234cac539afcec522aa1da6afa17f432b4ce9b0a714a15377fc",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fhexdocom%2Flemonai&page=1&per_page=100"
+  },
+  "ag_93ea01cec4-p1-20261123T195503495666Z.json": {
+    "bytes": 17538,
+    "fetched_at": "2026-11-23T19:55:03.495666+00:00",
+    "sha256": "a7b9b3b82eb2d10a68a0a449594dc70e749c865b01f75c00bc818f6ea0155a90",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fhe-yufeng%2FCoreCoder&page=1&per_page=100"
+  },
+  "ag_945864a87f-p1-20261123T195505700496Z.json": {
+    "bytes": 45013502,
+    "fetched_at": "2026-11-23T19:55:05.700496+00:00",
+    "sha256": "a7e9e5a77133b956516fc03c9984bb9b083b3a2f49e0024a9758f00d5d695197",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fopenai%2Fcodex&page=1&per_page=100"
+  },
+  "ag_94de6757c8-p1-20261123T195506664671Z.json": {
+    "bytes": 84726,
+    "fetched_at": "2026-11-23T19:55:06.664671+00:00",
+    "sha256": "445b8f63e85c582121ac6996e2d3e919f672ac72e6786c757bc255d471a6e026",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FTwigpine%2Fzero&page=1&per_page=100"
+  },
+  "ag_953fc8ab4d-p1-20261123T195507048537Z.json": {
+    "bytes": 279790,
+    "fetched_at": "2026-11-23T19:55:07.048537+00:00",
+    "sha256": "9e0800d78da9e5d1feb00cf65159fb566e6edcb58161c99f8c7a2b429d410ae2",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FArmur-Ai%2FPentest-Swarm-AI&page=1&per_page=100"
+  },
+  "ag_971e1d5988-p1-20261123T195507351063Z.json": {
+    "bytes": 27942,
+    "fetched_at": "2026-11-23T19:55:07.351063+00:00",
+    "sha256": "fb354b5265ef3d6b69dbb1815defde5414802192c7607f9de9d1cbc7fe473474",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FAMAP-ML%2FLongHorizon-Harness&page=1&per_page=100"
+  },
+  "ag_97ab5fa39f-p1-20261123T195507663729Z.json": {
+    "bytes": 9813,
+    "fetched_at": "2026-11-23T19:55:07.663729+00:00",
+    "sha256": "dcca8a5a9e267911abb83b167b7758881edd267583fb23b7b34e3037035a849d",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fangusdevgo%2FSeep-Reverse-Lab&page=1&per_page=100"
+  },
+  "ag_9897d54384-p1-20261123T195507952944Z.json": {
+    "bytes": 220,
+    "fetched_at": "2026-11-23T19:55:07.952944+00:00",
+    "sha256": "7778bb2486c9b9ae952e4e4300935b0863664cc105f15eda891935e08479f1ed",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FHKUDS%2FAutoSwarm&page=1&per_page=100"
+  },
+  "ag_98bfbfd84e-p1-20261123T195508231420Z.json": {
+    "bytes": 226,
+    "fetched_at": "2026-11-23T19:55:08.231420+00:00",
+    "sha256": "2f33813b735c80c6e2cde46855927cd529c25dce02cd2ba3b4c9d96428d08486",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fcapitalone%2FVulnHunter&page=1&per_page=100"
+  },
+  "ag_98cb2ff624-p1-20261123T195511661114Z.json": {
+    "bytes": 76327158,
+    "fetched_at": "2026-11-23T19:55:11.661114+00:00",
+    "sha256": "159d490a7d068f53fb655aa298192b7006ed97d4c32f1b266fb4bb008fcc426a",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fcan1357%2Foh-my-pi&page=1&per_page=100"
+  },
+  "ag_98cb2ff624-p2-20261123T195513639738Z.json": {
+    "bytes": 2290064,
+    "fetched_at": "2026-11-23T19:55:13.639738+00:00",
+    "sha256": "7c0f8cca45550074ee2eabdc4b31112fd51be3afe231110b986a44faa3d644b2",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fcan1357%2Foh-my-pi&page=2&per_page=100"
+  },
+  "ag_98f373403d-p1-20261123T195514010846Z.json": {
+    "bytes": 129486,
+    "fetched_at": "2026-11-23T19:55:14.010846+00:00",
+    "sha256": "366ae3092db0d72a0b8e1367a2d9fac796b0ed08c28301cb3d289521367ab1fd",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FArcReel%2FArcReel&page=1&per_page=100"
+  },
+  "ag_9fe7e78892-p1-20261123T195514309813Z.json": {
+    "bytes": 230,
+    "fetched_at": "2026-11-23T19:55:14.309813+00:00",
+    "sha256": "07603f10965a53cb8e6bc19318a5a95c5a72a05f98460b3a89593703a64f99f0",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fersinkoc%2FAI-Video-Factory&page=1&per_page=100"
+  },
+  "ag_a23f0df4a3-p1-20261123T195514580205Z.json": {
+    "bytes": 229,
+    "fetched_at": "2026-11-23T19:55:14.580205+00:00",
+    "sha256": "fb42cfb95217f06d82a413ddcb80a35a216445168a6b7019d938a4fd537f9ab0",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FBackplaneWorks%2FBackplane&page=1&per_page=100"
+  },
+  "ag_a4a8486caf-p1-20261123T195403668066Z.json": {
+    "bytes": 239,
+    "fetched_at": "2026-11-23T19:54:03.668066+00:00",
+    "sha256": "627aa97954e2e55390241b7e597333f20f34c5d117957b9dec3ca63a19298d98",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fzgsfsec%2FFull-Chain-Sentinel-System&page=1&per_page=100"
+  },
+  "ag_a5cf93dc8c-p1-20261123T195404881410Z.json": {
+    "bytes": 225,
+    "fetched_at": "2026-11-23T19:54:04.881410+00:00",
+    "sha256": "4d7ba2137b0b0de80d96635485366a4ea18c6aeeca7ef3be02ed9de5c5555222",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fnyldn%2Fclaude-octopus&page=1&per_page=100"
+  },
+  "ag_e9da677036-p1-20261123T195403967074Z.json": {
+    "bytes": 226,
+    "fetched_at": "2026-11-23T19:54:03.967074+00:00",
+    "sha256": "3bb357ca061f3ffb8f6687362f2565cbe39acdea180d2b2a737ab78967804bec",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FKai-Jungsthoefel%2FSOMA&page=1&per_page=100"
+  },
+  "ag_f376346454-p1-20261123T195404289704Z.json": {
+    "bytes": 238,
+    "fetched_at": "2026-11-23T19:54:04.289704+00:00",
+    "sha256": "296ffa8f0e2157f77a740f1b6b90f29ddac463e6b9189a7762c209ead524b5e4",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2Fpierridotite%2Fmobile-agent-testers&page=1&per_page=100"
+  },
+  "ag_f3a49c291c-p1-20261123T195514871867Z.json": {
+    "bytes": 31485,
+    "fetched_at": "2026-11-23T19:55:14.871867+00:00",
+    "sha256": "6ae9e0021060e06b461899998fd3315cf688b5752c0a6ceb574837672d3a7d0f",
+    "url": "https://packages.ecosyste.ms/api/v1/packages/lookup?repository_url=https%3A%2F%2Fgithub.com%2FSourceWeft%2FSourceWeft&page=1&per_page=100"
+  }
+}

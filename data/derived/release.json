@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-08",
+  "run_id": "r20261208T083738Z",
+  "pcf_version": "8.0",
+  "onet_version": "29.2",
+  "economic_index_release": "release_2026_06_26",
+  "rows": {
+    "agent_activities": 7882,
+    "agent_attributes": 5479,
+    "agent_metrics": 4148,
+    "agent_occupations": 8258,
+    "agent_packages": 2225,
+    "agent_processes": 4475,
+    "agent_results": 48,
+    "agent_tasks": 17755,
+    "agents": 1552,
+    "attributes": 37,
+    "aws_listings": 360,
+    "github_repos": 1163,
+    "listings": 1564,
+    "processes": 87,
+    "publisher_ids": 1405,
+    "publisher_metrics": 0,
+    "publishers": 1405,
+    "runs": 4
+  }
+}

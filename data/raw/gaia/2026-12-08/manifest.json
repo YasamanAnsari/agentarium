@@ -1,0 +1,32 @@
+{
+  "test-20261208T061448447973Z.json": {
+    "bytes": 1927614,
+    "fetched_at": "2026-12-08T06:14:48.447973+00:00",
+    "sha256": "f5171a66cfbc57df4f7f7cf05732bfbf0c45b1b815e11b6d4494856f3a79a1c2",
+    "url": "https://huggingface.co/datasets/gaia-benchmark/results_public"
+  },
+  "test-20261208T062905021419Z.json": {
+    "bytes": 1927614,
+    "fetched_at": "2026-12-08T06:29:05.021419+00:00",
+    "sha256": "45b5070cd568583d685f488de60d99f65fd75a10b89b8774a9cdd55979efc8d6",
+    "url": "https://huggingface.co/datasets/gaia-benchmark/results_public"
+  },
+  "validation-20261208T061438304146Z.json": {
+    "bytes": 55181,
+    "fetched_at": "2026-12-08T06:14:38.304146+00:00",
+    "sha256": "d40d7f32caeb6f101436da74472e9aa4502d3139c31ecfe48fd52defe10d55e7",
+    "url": "https://huggingface.co/datasets/gaia-benchmark/results_public"
+  },
+  "validation-20261208T062354648885Z.json": {
+    "bytes": 55181,
+    "fetched_at": "2026-12-08T06:23:54.648885+00:00",
+    "sha256": "f3703007f97c3bf50d45bc4e391764c0ce45665e059bb26f86906ae577015e21",
+    "url": "https://huggingface.co/datasets/gaia-benchmark/results_public"
+  },
+  "validation-20261208T062856968368Z.json": {
+    "bytes": 55181,
+    "fetched_at": "2026-12-08T06:28:56.968368+00:00",
+    "sha256": "29f1ea57c2f906652cc4031de77c43e8a272cdf74227cbc10e71d380b1b57957",
+    "url": "https://huggingface.co/datasets/gaia-benchmark/results_public"
+  }
+}

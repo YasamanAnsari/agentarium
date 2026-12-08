@@ -1,0 +1,230 @@
+{
+  "lite-20240402_sweagent_claude3opus-20261123T195401610514Z.json": {
+    "bytes": 1398,
+    "fetched_at": "2026-11-23T19:54:01.610514+00:00",
+    "sha256": "2ae0a1f4b6caa197c4ea89004b3c4210cd85b966030ee72206c3881eab11b222",
+    "url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/lite/20240402_sweagent_claude3opus"
+  },
+  "lite-20240402_sweagent_gpt4-20261123T195401612117Z.json": {
+    "bytes": 1883,
+    "fetched_at": "2026-11-23T19:54:01.612117+00:00",
+    "sha256": "69ba86c4bcb5cc90fd9842647c298a04de25fd90d99c9be6a02b7e9427510611",
+    "url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/lite/20240402_sweagent_gpt4"
+  },
+  "lite-20240620_sweagent_claude3.5sonnet-20261123T195401622483Z.json": {
+    "bytes": 2300,
+    "fetched_at": "2026-11-23T19:54:01.622483+00:00",
+    "sha256": "d53780273b8641d4b1102f69f048a54a01c86a3e3a61f2f384ec0aca45fb4949",
+    "url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/lite/20240620_sweagent_claude3.5sonnet"
+  },
+  "lite-20240728_sweagent_gpt4o-20261123T195401633239Z.json": {
+    "bytes": 1861,
+    "fetched_at": "2026-11-23T19:54:01.633239+00:00",
+    "sha256": "2e8812d423ba0de7075ea91c8f1806fe97e510211c21388887adb4e1e57080fd",
+    "url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/lite/20240728_sweagent_gpt4o"
+  },
+  "lite-20241207_kodu_sonnet_v1-20261123T195401655640Z.json": {
+    "bytes": 4006,
+    "fetched_at": "2026-11-23T19:54:01.655640+00:00",
+    "sha256": "97a5804ff424b0c86be99c258c7612899e91395624e8ecf96b32717288a0cb85",
+    "url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/lite/20241207_kodu_sonnet_v1"
+  },
+  "lite-20241220_blackboxai_agent_v1-20261123T195401658643Z.json": {
+    "bytes": 4323,
+    "fetched_at": "2026-11-23T19:54:01.658643+00:00",
+    "sha256": "8c76cbc4d83215cfb8ef236a21440d773503f7b28ca113ad0c1c4f9279282971",
+    "url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/lite/20241220_blackboxai_agent_v1"
+  },
+  "lite-20250226_sweagent_claude-3-7-sonnet-20250219-20261123T195401669570Z.json": {
+    "bytes": 4466,
+    "fetched_at": "2026-11-23T19:54:01.669570+00:00",
+    "sha256": "b2882181efdc46c67ea1387e6578906c1e7722915b7ade226dc96f836b9b9719",
+    "url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/lite/20250226_sweagent_claude-3-7-sonnet-20250219"
+  },
+  "lite-20250425_Refact_Agent-20261123T195401673013Z.json": {
+    "bytes": 5329,
+    "fetched_at": "2026-11-23T19:54:01.673013+00:00",
+    "sha256": "32ff6e36ce2dbb81b5f7d2af75addbcb48f3028c3b1eb0bbe404dcc9448e9ad4",
+    "url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/lite/20250425_Refact_Agent"
+  },
+  "lite-20250526_sweagent_claude-4-sonnet-20250514-20261123T195401676478Z.json": {
+    "bytes": 5041,
+    "fetched_at": "2026-11-23T19:54:01.676478+00:00",
+    "sha256": "9e07ba2a4edbbcdda48139fa860fc10d871456d955a82feaa4b9b1542cbfd941",
+    "url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/lite/20250526_sweagent_claude-4-sonnet-20250514"
+  },
+  "multimodal-20241006_SWE-agent_JS_claude3.5-20261123T195401714716Z.json": {
+    "bytes": 438,
+    "fetched_at": "2026-11-23T19:54:01.714716+00:00",
+    "sha256": "370a0429249ca4c04f230bb4537813304b0e13712854c593ce85ea92d0c17f80",
+    "url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/multimodal/20241006_SWE-agent_JS_claude3.5"
+  },
+  "multimodal-20241006_SWE-agent_JS_gpt4o-20261123T195401716057Z.json": {
+    "bytes": 436,
+    "fetched_at": "2026-11-23T19:54:01.716057+00:00",
+    "sha256": "51c8a6b1d91afc09fad9a65b6dc4a5e5b8079f710c2be4d122bfdc3384aaf625",
+    "url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/multimodal/20241006_SWE-agent_JS_gpt4o"
+  },
+  "multimodal-20241006_SWE-agent_M_claude3.5-20261123T195401717407Z.json": {
+    "bytes": 437,
+    "fetched_at": "2026-11-23T19:54:01.717407+00:00",
+    "sha256": "17cbc5def7e9c5aeb145ea06cb2de423ab43cb5b26605d5537bc0c941fc68f09",
+    "url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/multimodal/20241006_SWE-agent_M_claude3.5"
+  },
+  "multimodal-20241006_SWE-agent_M_gpt4o-20261123T195401718667Z.json": {
+    "bytes": 435,
+    "fetched_at": "2026-11-23T19:54:01.718667+00:00",
+    "sha256": "de1f6cdf78a3b99f8b2086d016b70c3c47a52ec3089e6e1ac3a307c939db29b3",
+    "url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/multimodal/20241006_SWE-agent_M_gpt4o"
+  },
+  "multimodal-20241006_SWE-agent_claude3.5-20261123T195401719924Z.json": {
+    "bytes": 424,
+    "fetched_at": "2026-11-23T19:54:01.719924+00:00",
+    "sha256": "b357fc54901928d4884e597c247b3229d72addcafca4a6e48ce08fb245617b84",
+    "url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/multimodal/20241006_SWE-agent_claude3.5"
+  },
+  "multimodal-20241006_SWE-agent_gpt4o-20261123T195401721180Z.json": {
+    "bytes": 422,
+    "fetched_at": "2026-11-23T19:54:01.721180+00:00",
+    "sha256": "eb7bff10f8cf4b132ed0ede144a78a27cc56570c1c684d74486159768cdd3012",
+    "url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/multimodal/20241006_SWE-agent_gpt4o"
+  },
+  "multimodal-20250611_Refact_Agent_claude-4-sonnet-20261123T195401730735Z.json": {
+    "bytes": 6279,
+    "fetched_at": "2026-11-23T19:54:01.730735+00:00",
+    "sha256": "4bdfd5a347e5a9258addfd70de00a6e1fd78a00ea1c37175b154bfca27151b3c",
+    "url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/multimodal/20250611_Refact_Agent_claude-4-sonnet"
+  },
+  "test-20240402_sweagent_gpt4-20261123T195401741952Z.json": {
+    "bytes": 8381,
+    "fetched_at": "2026-11-23T19:54:01.741952+00:00",
+    "sha256": "eb1694bb3267d36cf6f8846f6111a913892b292a0373764bd852758d330f89f5",
+    "url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/test/20240402_sweagent_gpt4"
+  },
+  "test-20240728_sweagent_gpt4o-20261123T195401749409Z.json": {
+    "bytes": 7911,
+    "fetched_at": "2026-11-23T19:54:01.749409+00:00",
+    "sha256": "eae35b293c8cbdbaea94073ddaec48b6afc371efd57686301ae2e16898cfb253",
+    "url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/test/20240728_sweagent_gpt4o"
+  },
+  "test-20250227_sweagent-claude-3-7-20250219-20261123T195401754848Z.json": {
+    "bytes": 21991,
+    "fetched_at": "2026-11-23T19:54:01.754848+00:00",
+    "sha256": "1daf04070952bc17078352844811f532e5b154d17adb7955dd464759f669ead8",
+    "url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/test/20250227_sweagent-claude-3-7-20250219"
+  },
+  "verified-20240402_sweagent_claude3opus-20261123T195401766730Z.json": {
+    "bytes": 2559,
+    "fetched_at": "2026-11-23T19:54:01.766730+00:00",
+    "sha256": "201afa2dfda34a58ec80f4221a189fe2c5d5f37dab6341cc0e1845a65d8eb07d",
+    "url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/verified/20240402_sweagent_claude3opus"
+  },
+  "verified-20240402_sweagent_gpt4-20261123T195401768315Z.json": {
+    "bytes": 3458,
+    "fetched_at": "2026-11-23T19:54:01.768315+00:00",
+    "sha256": "ccf29b7e828b3441860f3318d4aa85fbf106284b3daa7f72d32189df79723442",
+    "url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/verified/20240402_sweagent_gpt4"
+  },
+  "verified-20240620_sweagent_claude3.5sonnet-20261123T195401773495Z.json": {
+    "bytes": 5004,
+    "fetched_at": "2026-11-23T19:54:01.773495+00:00",
+    "sha256": "80f858338798ca8320f4f621bf50e147904ee83227f5003d211f298a12e462df",
+    "url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/verified/20240620_sweagent_claude3.5sonnet"
+  },
+  "verified-20240728_sweagent_gpt4o-20261123T195401776911Z.json": {
+    "bytes": 3515,
+    "fetched_at": "2026-11-23T19:54:01.776911+00:00",
+    "sha256": "f8ab32ae44ca8fcf9f7b2a4d5038b38e80e2aea42684c5ca987b7b1c0336b579",
+    "url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/verified/20240728_sweagent_gpt4o"
+  },
+  "verified-20250110_blackboxai_agent_v1.1-20261123T195401817090Z.json": {
+    "bytes": 8948,
+    "fetched_at": "2026-11-23T19:54:01.817090+00:00",
+    "sha256": "9ead4f35d17ca9f2f5cd8d64662907d321b381a498909aa8621a3638b7d6c740",
+    "url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/verified/20250110_blackboxai_agent_v1.1"
+  },
+  "verified-20250225_sweagent_claude-3-7-sonnet-20261123T195401828763Z.json": {
+    "bytes": 9050,
+    "fetched_at": "2026-11-23T19:54:01.828763+00:00",
+    "sha256": "c8b8c593daa98f42d7f1c725f120e153ad24fcf87b8fe3b921acf1e0d8269e7a",
+    "url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/verified/20250225_sweagent_claude-3-7-sonnet"
+  },
+  "verified-20250316_augment_agent_v0-20261123T195401833549Z.json": {
+    "bytes": 9547,
+    "fetched_at": "2026-11-23T19:54:01.833549+00:00",
+    "sha256": "bf66af478bb7dc264420952b68734177c22cdda179f2e80c7521908463b11b11",
+    "url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/verified/20250316_augment_agent_v0"
+  },
+  "verified-20250515_Refact_Agent-20261123T195401843335Z.json": {
+    "bytes": 10073,
+    "fetched_at": "2026-11-23T19:54:01.843335+00:00",
+    "sha256": "45be462d991e852d71eea24beb5db8a0f0282b5e3214b13ecf769af1a20ae090",
+    "url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/verified/20250515_Refact_Agent"
+  },
+  "verified-20250519_trae-20261123T195401847282Z.json": {
+    "bytes": 10108,
+    "fetched_at": "2026-11-23T19:54:01.847282+00:00",
+    "sha256": "6bdc6ce19dbd6bfd0f7f7d50826696aa3f39f84044e70053d81190110fa59ce8",
+    "url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/verified/20250519_trae"
+  },
+  "verified-20250522_sweagent_claude-4-sonnet-20250514-20261123T195401850010Z.json": {
+    "bytes": 9494,
+    "fetched_at": "2026-11-23T19:54:01.850010+00:00",
+    "sha256": "cac4f8cb2e5301e2ffecb724a1bf29cb173caf4d861e1e6f8839a2688a642ed6",
+    "url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/verified/20250522_sweagent_claude-4-sonnet-20250514"
+  },
+  "verified-20250603_Refact_Agent_claude-4-sonnet-20261123T195401856616Z.json": {
+    "bytes": 10658,
+    "fetched_at": "2026-11-23T19:54:01.856616+00:00",
+    "sha256": "713bc583e38ea707ddba37b7d4b8590bac8fca6d0ddc3855e1499ea203091df3",
+    "url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/verified/20250603_Refact_Agent_claude-4-sonnet"
+  },
+  "verified-20250610_augment_agent_v1-20261123T195401858155Z.json": {
+    "bytes": 10243,
+    "fetched_at": "2026-11-23T19:54:01.858155+00:00",
+    "sha256": "0adc0daac8599da9e5a4702d4b723a90a9cf9bc7060a5a7954279dce5c885bf4",
+    "url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/verified/20250610_augment_agent_v1"
+  },
+  "verified-20250612_trae-20261123T195401860878Z.json": {
+    "bytes": 10822,
+    "fetched_at": "2026-11-23T19:54:01.860878+00:00",
+    "sha256": "324c851ba1e04078e5ecee8c89a9ec0448f7008d995e634f8d9e5ddcb1074063",
+    "url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/verified/20250612_trae"
+  },
+  "verified-20250623_warp-20261123T195401864733Z.json": {
+    "bytes": 10291,
+    "fetched_at": "2026-11-23T19:54:01.864733+00:00",
+    "sha256": "2f539eb796fc921ff10d4086e4f627c74b7cdf7f037c8467aba62a01088e468a",
+    "url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/verified/20250623_warp"
+  },
+  "verified-20250715_qodo_command-20261123T195401870914Z.json": {
+    "bytes": 10307,
+    "fetched_at": "2026-11-23T19:54:01.870914+00:00",
+    "sha256": "31a6a220575af9b2379501dfe9005cd03ee0799c02d11c9506b51a28a4241053",
+    "url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/verified/20250715_qodo_command"
+  },
+  "verified-20250725_sweagent_devstral_small_2507-20261123T195401881626Z.json": {
+    "bytes": 5691,
+    "fetched_at": "2026-11-23T19:54:01.881626+00:00",
+    "sha256": "7eeaf3bb1c4ef0e76612200cff2e634486f106bc656c98a12199c701fe2c7947",
+    "url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/verified/20250725_sweagent_devstral_small_2507"
+  },
+  "verified-20250901_warp-20261123T195401914805Z.json": {
+    "bytes": 10926,
+    "fetched_at": "2026-11-23T19:54:01.914805+00:00",
+    "sha256": "b040146ad134d7c572f6e4b3752e96fe3f184a2a899c5758762dd86f38d2c630",
+    "url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/verified/20250901_warp"
+  },
+  "verified-20250928_trae_doubao_seed_code-20261123T195401920057Z.json": {
+    "bytes": 11369,
+    "fetched_at": "2026-11-23T19:54:01.920057+00:00",
+    "sha256": "8007f8798afb16333d3b4d9e5457dc4037ecc9deb52e5502cde7d96ffc197831",
+    "url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/verified/20250928_trae_doubao_seed_code"
+  },
+  "verified-20251127_openhands_claude-opus-4-5-20261123T195401939269Z.json": {
+    "bytes": 11057,
+    "fetched_at": "2026-11-23T19:54:01.939269+00:00",
+    "sha256": "fcb5c1316feff31afffd56ff4f2deb952087241603ec8aed5c97e38cf0ee8210",
+    "url": "https://github.com/SWE-bench/experiments/tree/main/evaluation/verified/20251127_openhands_claude-opus-4-5"
+  }
+}

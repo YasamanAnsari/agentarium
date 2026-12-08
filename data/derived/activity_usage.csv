@@ -1,0 +1,957 @@
+dwa_id,title,agents,agent_share,claude_month,claude_share,claude_automation,claude_augmentation,claude_autonomy,api_month,api_share,api_automation,api_augmentation,api_autonomy
+4.A.1.a.1.I01.D01,Review art or design materials.,3,0.04,2026-05,0.01,44.86,55.14,2.77,2026-05,0.01,92.28,7.72,2.18
+4.A.1.a.1.I01.D04,Study scripts to determine project requirements.,5,0.06,2026-05,0.0,53.85,46.15,2.62,2026-05,0.0,90.63,9.38,2.33
+4.A.1.a.1.I01.D05,Review audio or video recordings.,7,0.09,2026-05,,,,,2026-05,0.0,97.56,2.44,1.98
+4.A.1.a.1.I02.D01,Read materials to determine needed actions.,54,0.69,2026-05,0.02,82.48,17.52,2.4,2026-05,0.15,99.41,0.59,1.87
+4.A.1.a.1.I02.D02,Read maps to determine routes.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.1.a.1.I02.D03,Review customer information.,6,0.08,2026-05,0.0,75.68,24.32,2.52,2026-05,,,,
+4.A.1.a.1.I02.D04,Read work orders or other instructions to determine product specifications or materials requirements.,3,0.04,2026-05,,,,,2026-05,0.0,100.0,0.0,2.12
+4.A.1.a.1.I02.D05,Read technical information needed to perform maintenance or repairs.,2,0.03,2026-05,0.0,66.86,33.14,2.53,2026-05,0.01,95.68,4.32,2.19
+4.A.1.a.1.I02.D07,Read documents to gather technical information.,84,1.07,2026-05,0.23,53.83,46.17,2.58,2026-05,0.29,96.32,3.68,2.01
+4.A.1.a.1.I02.D08,Review technical documents to plan work.,8,0.10,2026-05,0.01,66.8,33.2,2.51,2026-05,0.02,96.23,3.77,2.26
+4.A.1.a.1.I02.D10,Review work orders or schedules to determine operations or procedures.,2,0.03,2026-05,,,,,2026-05,0.01,99.54,0.46,2.2
+4.A.1.a.1.I02.D12,Evaluate reports or designs to determine work needs.,4,0.05,2026-05,,,,,2026-05,0.0,92.59,7.41,1.7
+4.A.1.a.1.I02.D13,Read work orders or descriptions of problems to determine repairs or modifications needed.,0,0.00,2026-05,,,,,2026-05,0.0,,,2.21
+4.A.1.a.1.I02.D14,"Interpret blueprints, specifications, or diagrams to inform installation, development or operation activities.",2,0.03,2026-05,0.0,61.7,38.3,2.58,2026-05,0.01,99.47,0.53,1.99
+4.A.1.a.1.I02.D15,Review details of technical drawings or specifications.,0,0.00,2026-05,0.0,60.47,39.53,2.81,2026-05,0.03,99.64,0.36,1.99
+4.A.1.a.1.I03.D01,Collect evidence for legal proceedings.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.1.a.1.I03.D04,Investigate legal issues.,1,0.01,2026-05,0.0,55.56,44.44,2.94,2026-05,0.0,95.89,4.11,2.08
+4.A.1.a.1.I03.D05,Examine records or other types of data to investigate criminal activities.,2,0.03,2026-05,0.0,72.83,27.17,3.04,2026-05,0.0,97.7,2.3,2.51
+4.A.1.a.1.I03.D07,Investigate illegal or suspicious activities.,4,0.05,2026-05,0.0,63.82,36.18,2.88,2026-05,0.03,97.69,2.31,2.65
+4.A.1.a.1.I04.D01,Obtain property information.,4,0.05,2026-05,0.0,81.25,18.75,3.06,2026-05,,,,
+4.A.1.a.1.I04.D02,Use databases to locate investigation details or other information.,29,0.37,2026-05,,,,,2026-05,0.0,98.29,1.71,2.61
+4.A.1.a.1.I04.D03,Search information sources to find specific data.,256,3.25,2026-05,5.86,51.26,48.74,2.62,2026-05,3.63,94.81,5.19,2.37
+4.A.1.a.1.I04.D04,Gather financial records.,15,0.19,2026-05,0.0,65.71,34.29,2.68,2026-05,0.0,95.89,4.11,2.29
+4.A.1.a.1.I04.D05,Retrieve information from electronic sources.,456,5.79,2026-05,5.01,67.3,32.7,2.74,2026-05,5.83,96.97,3.03,2.41
+4.A.1.a.1.I04.D06,Gather information in order to provide services to clients.,8,0.10,2026-05,0.08,60.62,39.38,2.63,2026-05,0.09,96.09,3.91,2.12
+4.A.1.a.1.I04.D07,"Search files, databases or reference materials to obtain needed information.",322,4.09,2026-05,0.94,69.29,30.71,2.79,2026-05,2.24,92.39,7.61,2.52
+4.A.1.a.1.I04.D08,Collect archival data.,4,0.05,2026-05,,,,,2026-05,,,,
+4.A.1.a.1.I05.D01,Evaluate information related to legal matters in public or personal records.,1,0.01,2026-05,0.0,63.39,36.61,2.65,2026-05,0.02,95.15,4.85,1.91
+4.A.1.a.1.I05.D02,Research relevant legal materials to aid decision making.,2,0.03,2026-05,0.04,38.18,61.82,2.66,2026-05,0.03,85.75,14.25,2.14
+4.A.1.a.1.I06.D01,Gather organizational performance information.,1,0.01,2026-05,0.02,92.29,7.71,2.94,2026-05,0.09,97.42,2.58,2.41
+4.A.1.a.1.I06.D02,Gather information about work conditions or locations.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.1.a.1.I06.D04,Collect data about project sites.,0,0.00,2026-05,0.0,84.21,15.79,2.85,2026-05,0.01,98.33,1.67,2.19
+4.A.1.a.1.I07.D01,Obtain information about goods or services.,29,0.37,2026-05,0.02,75.27,24.73,2.52,2026-05,0.03,97.9,2.1,2.33
+4.A.1.a.1.I08.D02,Research geological features or processes.,0,0.00,2026-05,0.0,25.0,75.0,2.81,2026-05,,,,
+4.A.1.a.1.I10.D06,Identify environmental concerns.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.1.a.1.I11.D01,Gather information for news stories.,5,0.06,2026-05,0.0,72.22,27.78,3.04,2026-05,0.0,97.89,2.11,2.33
+4.A.1.a.1.I12.D01,Gather medical information from patient histories.,2,0.03,2026-05,0.0,61.86,38.14,2.75,2026-05,0.01,98.77,1.23,2.03
+4.A.1.a.1.I12.D02,"Collect medical information from patients, family members, or other medical professionals.",1,0.01,2026-05,0.0,75.0,25.0,2.78,2026-05,0.02,96.89,3.11,1.99
+4.A.1.a.1.I12.D03,"Collect information from people through observation, interviews, or surveys.",0,0.00,2026-05,0.12,64.45,35.55,2.77,2026-05,0.23,95.59,4.41,2.06
+4.A.1.a.1.I12.D04,Collect information about clients.,2,0.03,2026-05,0.03,63.79,36.21,2.69,2026-05,0.16,97.07,2.93,2.06
+4.A.1.a.1.I13.D02,Research crop management methods.,0,0.00,2026-05,0.0,46.67,53.33,2.51,2026-05,,,,
+4.A.1.a.1.I14.D01,Conduct market research.,5,0.06,2026-05,0.01,52.88,47.12,2.88,2026-05,0.01,96.0,4.0,2.52
+4.A.1.a.1.I14.D02,Gather customer or product information to determine customer needs.,11,0.14,2026-05,0.07,65.96,34.04,2.82,2026-05,0.17,96.15,3.85,2.08
+4.A.1.a.1.I14.D03,Obtain personal or financial information about customers or applicants.,0,0.00,2026-05,,,,,2026-05,0.0,98.92,1.08,1.86
+4.A.1.a.1.I14.D04,Conduct opinion surveys or needs assessments.,1,0.01,2026-05,0.01,59.78,40.22,2.83,2026-05,0.03,98.73,1.27,2.05
+4.A.1.a.1.I14.D05,Collect data about customer needs.,5,0.06,2026-05,,,,,2026-05,0.01,95.06,4.94,2.11
+4.A.1.a.1.I15.D01,Observe individuals' activities to gather information or compile evidence.,0,0.00,2026-05,0.0,,,2.81,2026-05,0.0,95.89,4.11,2.24
+4.A.1.a.1.I15.D02,Investigate personal characteristics or activities of individuals.,5,0.06,2026-05,0.0,76.36,23.64,2.74,2026-05,0.01,98.86,1.14,2.42
+4.A.1.a.1.I16.D02,Research diseases or parasites.,0,0.00,2026-05,0.0,23.21,76.79,2.63,2026-05,,,,
+4.A.1.a.1.I16.D04,Research microbiological or chemical processes or structures.,0,0.00,2026-05,0.0,18.52,81.48,2.66,2026-05,0.0,94.89,5.11,2.3
+4.A.1.a.1.I16.D05,Classify organisms based on their characteristics or behavior.,0,0.00,2026-05,0.0,74.62,25.38,2.53,2026-05,0.01,100.0,0.0,1.98
+4.A.1.a.1.I16.D06,Examine characteristics or behavior of living organisms.,0,0.00,2026-05,0.02,42.45,57.55,2.62,2026-05,0.0,86.96,13.04,2.39
+4.A.1.a.1.I17.D03,Obtain written authorization to perform activities.,4,0.05,2026-05,,,,,2026-05,,,,
+4.A.1.a.1.I18.D02,Conduct historical research.,0,0.00,2026-05,0.05,21.74,78.26,2.84,2026-05,0.01,91.1,8.9,2.15
+4.A.1.a.1.I18.D03,Conduct research on social issues.,0,0.00,2026-05,0.02,17.52,82.48,2.99,2026-05,,,,
+4.A.1.a.1.I19.D01,Conduct research to increase knowledge about medical issues.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.1.a.1.I20.D04,Conduct research to gain information about products or processes.,4,0.05,2026-05,0.04,43.14,56.86,2.88,2026-05,0.02,85.96,14.04,2.83
+4.A.1.a.1.I20.D05,Research advanced engineering designs or applications.,0,0.00,2026-05,0.0,32.14,67.86,2.97,2026-05,,,,
+4.A.1.a.1.I20.D08,Research new technologies.,8,0.10,2026-05,0.03,41.21,58.79,2.85,2026-05,0.01,79.23,20.77,2.98
+4.A.1.a.1.I21.D01,Investigate accidents to determine causes.,1,0.01,2026-05,,,,,2026-05,0.0,94.44,5.56,2.46
+4.A.1.a.1.I22.D01,"Investigate system, equipment, or product failures.",30,0.38,2026-05,0.02,85.78,14.22,2.94,2026-05,0.15,95.37,4.63,2.85
+4.A.1.a.1.I22.D02,Investigate work related complaints to determine corrective actions.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.1.a.1.I23.D01,"Interview employees, customers, or others to collect information.",17,0.22,2026-05,0.0,70.0,30.0,2.56,2026-05,0.02,88.18,11.82,2.24
+4.A.1.a.1.I23.D02,Interview others for news or entertainment purposes.,0,0.00,2026-05,,,,,2026-05,0.0,95.24,4.76,2.22
+4.A.1.a.1.I23.D03,Interview clients to gather financial information.,0,0.00,2026-05,0.0,70.83,29.17,2.68,2026-05,0.0,98.61,1.39,1.98
+4.A.1.a.1.I23.D06,Interview patients to gather medical information.,0,0.00,2026-05,,,,,2026-05,0.0,95.65,4.35,2.0
+4.A.1.a.1.I23.D08,"Interview clients to gather information about their backgrounds, needs, or progress.",5,0.06,2026-05,0.04,55.99,44.01,2.76,2026-05,0.1,96.11,3.89,2.06
+4.A.1.a.1.I23.D09,"Interview witnesses, suspects, or claimants.",0,0.00,2026-05,,,,,2026-05,0.0,92.59,7.41,2.06
+4.A.1.a.2.I01.D05,Monitor equipment operation to ensure proper functioning.,6,0.08,2026-05,0.0,98.67,1.33,2.55,2026-05,0.01,98.83,1.17,2.18
+4.A.1.a.2.I01.D09,Assess equipment functioning.,0,0.00,2026-05,,,,,2026-05,0.0,100.0,0.0,2.11
+4.A.1.a.2.I01.D13,Monitor equipment gauges or displays to ensure proper operation.,0,0.00,2026-05,,,,,2026-05,0.0,97.96,2.04,1.98
+4.A.1.a.2.I02.D02,Monitor facilities or operational systems.,26,0.33,2026-05,0.0,100.0,0.0,2.79,2026-05,0.01,99.42,0.58,2.02
+4.A.1.a.2.I02.D03,Monitor operational quality or safety.,0,0.00,2026-05,0.0,98.72,1.28,3.09,2026-05,0.02,99.1,0.9,2.11
+4.A.1.a.2.I02.D05,Monitor organizational procedures to ensure proper functioning.,4,0.05,2026-05,0.01,99.65,0.35,2.57,2026-05,,,,
+4.A.1.a.2.I02.D07,Monitor vehicle movement or location.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.1.a.2.I02.D09,Inspect operational processes.,1,0.01,2026-05,,,,,2026-05,0.0,100.0,0.0,1.97
+4.A.1.a.2.I02.D10,Track goods or materials.,3,0.04,2026-05,0.0,93.62,6.38,3.0,2026-05,,,,
+4.A.1.a.2.I02.D15,Monitor the productivity or efficiency of industrial operations.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.1.a.2.I02.D16,Monitor operational procedures in technical environments to ensure conformance to standards.,6,0.08,2026-05,0.0,100.0,0.0,3.0,2026-05,0.01,97.97,2.03,2.32
+4.A.1.a.2.I02.D20,Monitor organizational processes.,29,0.37,2026-05,0.01,99.64,0.36,2.47,2026-05,0.18,99.67,0.33,1.79
+4.A.1.a.2.I03.D01,Monitor financial information.,17,0.22,2026-05,0.0,98.88,1.12,2.86,2026-05,0.01,98.94,1.06,2.27
+4.A.1.a.2.I03.D02,Monitor financial activities.,21,0.27,2026-05,0.01,98.6,1.4,2.92,2026-05,0.03,99.3,0.7,2.31
+4.A.1.a.2.I03.D03,Monitor sales activities.,1,0.01,2026-05,0.0,100.0,0.0,2.86,2026-05,0.0,99.19,0.81,2.55
+4.A.1.a.2.I03.D04,Monitor flow of cash or other resources.,6,0.08,2026-05,,,,,2026-05,,,,
+4.A.1.a.2.I03.D05,Monitor financial indicators.,16,0.20,2026-05,0.01,96.25,3.75,3.02,2026-05,0.02,99.23,0.77,2.19
+4.A.1.a.2.I03.D06,Monitor business indicators.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.1.a.2.I05.D01,Monitor patient progress or responses to treatments.,0,0.00,2026-05,0.0,92.81,7.19,2.45,2026-05,0.0,98.94,1.06,2.28
+4.A.1.a.2.I05.D02,Monitor clients to evaluate treatment progress.,0,0.00,2026-05,0.0,94.74,5.26,2.56,2026-05,0.0,100.0,0.0,2.26
+4.A.1.a.2.I05.D04,Monitor animal behavior or condition.,0,0.00,2026-05,0.0,71.43,28.57,2.75,2026-05,,,,
+4.A.1.a.2.I05.D05,Monitor health or behavior of people or animals.,0,0.00,2026-05,,,,,2026-05,0.0,96.77,3.23,2.07
+4.A.1.a.2.I05.D07,"Monitor patient conditions during treatments, procedures, or activities.",0,0.00,2026-05,,,,,2026-05,0.0,96.72,3.28,2.1
+4.A.1.a.2.I05.D08,Monitor nutrition related activities of individuals or groups.,0,0.00,2026-05,0.0,86.96,13.04,2.09,2026-05,,,,
+4.A.1.a.2.I06.D01,Monitor performance of organizational members or partners.,1,0.01,2026-05,0.0,95.83,4.17,3.02,2026-05,0.01,99.06,0.94,2.33
+4.A.1.a.2.I06.D02,Monitor patron activities to identify problems or potential problems.,2,0.03,2026-05,,,,,2026-05,0.0,97.52,2.48,2.1
+4.A.1.a.2.I06.D03,Monitor student performance.,1,0.01,2026-05,0.0,100.0,0.0,2.79,2026-05,,,,
+4.A.1.a.2.I06.D06,Monitor activities of individuals to ensure safety or compliance with rules.,0,0.00,2026-05,0.0,100.0,0.0,3.0,2026-05,0.01,99.55,0.45,2.11
+4.A.1.a.2.I07.D01,Monitor environment to ensure safety.,0,0.00,2026-05,,,,,2026-05,0.0,100.0,0.0,2.0
+4.A.1.a.2.I07.D02,Monitor access or flow of people to prevent problems.,1,0.01,2026-05,,,,,2026-05,0.0,,,1.85
+4.A.1.a.2.I07.D03,Monitor building premises to ensure occupant or visitor safety.,1,0.01,2026-05,,,,,2026-05,0.0,98.59,1.41,2.0
+4.A.1.a.2.I07.D06,Monitor work areas to provide security.,0,0.00,2026-05,,,,,2026-05,0.0,98.61,1.39,2.07
+4.A.1.a.2.I07.D07,Maintain surveillance of individuals or establishments.,0,0.00,2026-05,,,,,2026-05,0.01,99.11,0.89,2.0
+4.A.1.a.2.I07.D08,Monitor alarm systems.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.1.a.2.I07.D09,Monitor work areas or procedures to ensure compliance with safety procedures.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.1.a.2.I07.D11,Monitor surroundings to detect potential hazards.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.1.a.2.I08.D01,Monitor market conditions or trends.,28,0.36,2026-05,0.01,93.06,6.94,3.09,2026-05,0.04,98.34,1.66,2.49
+4.A.1.a.2.I08.D02,Monitor current trends.,27,0.34,2026-05,,,,,2026-05,0.01,98.64,1.36,2.6
+4.A.1.a.2.I08.D03,Monitor external affairs or events affecting business operations.,17,0.22,2026-05,0.0,97.26,2.74,2.92,2026-05,0.01,99.19,0.81,2.38
+4.A.1.a.2.I08.D04,Monitor external factors impacting operations.,4,0.05,2026-05,,,,,2026-05,0.0,98.85,1.15,2.19
+4.A.1.a.2.I10.D01,Monitor the security of digital information.,39,0.49,2026-05,0.0,96.36,3.64,2.8,2026-05,0.02,98.94,1.06,2.18
+4.A.1.a.2.I10.D02,Monitor the performance of computer networks.,5,0.06,2026-05,0.0,96.61,3.39,2.83,2026-05,0.01,99.4,0.6,2.16
+4.A.1.a.2.I10.D03,Monitor computer system performance to ensure proper operation.,65,0.82,2026-05,0.11,99.5,0.5,2.66,2026-05,0.99,99.63,0.37,1.87
+4.A.1.a.2.I11.D02,Inspect products or operations to ensure that standards are met.,7,0.09,2026-05,,,,,2026-05,0.01,98.05,1.95,2.0
+4.A.1.a.2.I11.D03,Monitor operations to ensure compliance with safety or security policies or regulations.,13,0.16,2026-05,,,,,2026-05,0.0,98.72,1.28,2.18
+4.A.1.a.2.I11.D04,Monitor organizational compliance with regulations.,12,0.15,2026-05,0.0,94.74,5.26,3.03,2026-05,0.01,98.7,1.3,2.34
+4.A.1.a.2.I11.D06,Monitor processes for compliance with standards.,18,0.23,2026-05,0.0,100.0,0.0,2.8,2026-05,0.0,95.68,4.32,2.03
+4.A.1.a.2.I11.D08,Monitor operational activities to ensure compliance with regulations or standard operating procedures.,3,0.04,2026-05,0.0,98.5,1.5,3.01,2026-05,0.02,98.48,1.52,2.19
+4.A.1.a.2.I11.D10,Determine operational compliance with regulations or standards.,2,0.03,2026-05,,,,,2026-05,0.01,96.57,3.43,1.92
+4.A.1.b.1.I01.D01,Apply identification labels or tags.,4,0.05,2026-05,,,,,2026-05,,,,
+4.A.1.b.1.I01.D03,Mark materials or objects for identification.,0,0.00,2026-05,0.0,91.67,8.33,3.44,2026-05,0.0,100.0,0.0,1.81
+4.A.1.b.1.I02.D02,Identify potential customers.,28,0.36,2026-05,0.02,73.25,26.75,3.21,2026-05,0.07,98.28,1.72,2.36
+4.A.1.b.1.I02.D03,Identify investment opportunities or strategies.,14,0.18,2026-05,,,,,2026-05,0.0,100.0,0.0,2.46
+4.A.1.b.1.I02.D04,Identify strategic business investment opportunities.,0,0.00,2026-05,0.01,39.66,60.34,3.09,2026-05,0.01,96.24,3.76,2.4
+4.A.1.b.1.I02.D05,Identify new applications for existing technologies.,2,0.03,2026-05,0.0,48.48,51.52,3.21,2026-05,0.0,100.0,0.0,1.84
+4.A.1.b.1.I02.D06,Identify opportunities to improve operational efficiency.,7,0.09,2026-05,0.01,54.55,45.45,3.12,2026-05,0.01,97.88,2.12,2.74
+4.A.1.b.1.I02.D08,Identify job or employment opportunities.,4,0.05,2026-05,,,,,2026-05,,,,
+4.A.1.b.2.I03.D02,Test products for functionality or quality.,0,0.00,2026-05,,,,,2026-05,0.0,97.67,2.33,2.6
+4.A.1.b.2.I03.D03,Analyze test results.,1,0.01,2026-05,0.0,72.0,28.0,2.96,2026-05,0.0,95.74,4.26,2.19
+4.A.1.b.2.I05.D01,Inspect work sites to determine condition or necessary repairs.,0,0.00,2026-05,0.0,,,2.53,2026-05,0.0,97.37,2.63,2.03
+4.A.1.b.2.I05.D02,Inspect work sites to identify potential environmental or safety hazards.,0,0.00,2026-05,,,,,2026-05,0.0,100.0,0.0,1.9
+4.A.1.b.2.I05.D04,Inspect cargo areas for cleanliness or condition.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.1.b.2.I05.D05,Inspect work environments to ensure safety.,0,0.00,2026-05,,,,,2026-05,0.0,100.0,0.0,2.04
+4.A.1.b.2.I05.D11,"Inspect facilities to ensure compliance with safety, quality, or service standards.",0,0.00,2026-05,,,,,2026-05,0.0,100.0,0.0,2.18
+4.A.1.b.2.I05.D12,Inspect facilities or sites to determine if they meet specifications or standards.,0,0.00,2026-05,,,,,2026-05,0.0,98.85,1.15,2.15
+4.A.1.b.2.I05.D15,Inspect condition or functioning of facilities or equipment.,1,0.01,2026-05,0.0,67.86,32.14,2.62,2026-05,0.0,100.0,0.0,2.04
+4.A.1.b.2.I05.D16,Inspect buildings or grounds to determine condition.,0,0.00,2026-05,0.0,68.42,31.58,2.86,2026-05,0.0,99.44,0.56,2.06
+4.A.1.b.2.I06.D03,Inspect finishes of workpieces or finished products.,0,0.00,2026-05,,,,,2026-05,0.0,90.48,9.52,2.05
+4.A.1.b.2.I06.D06,Inspect work to ensure standards are met.,48,0.61,2026-05,0.0,81.82,18.18,3.06,2026-05,0.03,93.49,6.51,2.27
+4.A.1.b.2.I06.D08,Inspect finished products to locate flaws.,0,0.00,2026-05,,,,,2026-05,0.0,91.53,8.47,2.0
+4.A.1.b.2.I06.D09,Evaluate projects to determine compliance with technical specifications.,7,0.09,2026-05,0.0,47.62,52.38,2.71,2026-05,0.01,89.3,10.7,2.23
+4.A.1.b.2.I06.D11,Inspect items for damage or defects.,0,0.00,2026-05,0.0,75.0,25.0,2.59,2026-05,0.02,98.0,2.0,1.97
+4.A.1.b.2.I06.D15,Inspect completed work to ensure proper functioning.,10,0.13,2026-05,0.0,87.5,12.5,3.13,2026-05,0.0,95.77,4.23,2.17
+4.A.1.b.2.I06.D16,Inspected printed materials or other images to verify quality.,5,0.06,2026-05,,,,,2026-05,0.0,88.04,11.96,1.86
+4.A.1.b.2.I07.D03,Inspect systems to determine if they are operating properly.,1,0.01,2026-05,0.0,89.58,10.42,3.02,2026-05,0.01,97.64,2.36,2.8
+4.A.1.b.2.I07.D04,Inspect equipment or facilities to determine condition or maintenance needs.,0,0.00,2026-05,,,,,2026-05,0.0,100.0,0.0,2.19
+4.A.1.b.2.I07.D08,Inspect electrical or electronic systems for defects.,0,0.00,2026-05,0.0,60.0,40.0,2.56,2026-05,,,,
+4.A.1.b.2.I07.D14,Inspect equipment to ensure safety or proper functioning.,0,0.00,2026-05,0.0,70.0,30.0,2.6,2026-05,0.0,100.0,0.0,2.05
+4.A.1.b.2.I07.D18,Inspect equipment to ensure proper functioning.,0,0.00,2026-05,0.0,52.94,47.06,2.56,2026-05,0.0,100.0,0.0,2.04
+4.A.1.b.2.I08.D01,Test computer hardware performance.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.1.b.2.I08.D02,Test computer system operations to ensure proper functioning.,120,1.52,2026-05,0.01,94.4,5.6,2.92,2026-05,0.08,97.17,2.83,2.63
+4.A.1.b.2.I08.D03,Test software performance.,111,1.41,2026-05,0.04,86.93,13.07,3.22,2026-05,0.38,95.97,4.03,2.72
+4.A.1.b.2.I09.D01,Check physical condition of people or animals.,0,0.00,2026-05,0.0,60.87,39.13,2.27,2026-05,0.0,100.0,0.0,1.78
+4.A.1.b.2.I09.D02,"Examine animals to detect illness, injury or other problems.",0,0.00,2026-05,0.0,63.16,36.84,2.5,2026-05,,,,
+4.A.1.b.2.I09.D03,Examine patients to assess general physical condition.,0,0.00,2026-05,,,,,2026-05,0.0,100.0,0.0,2.18
+4.A.1.b.2.I09.D05,Measure the physical or physiological attributes of patients.,0,0.00,2026-05,0.0,64.71,35.29,2.41,2026-05,,,,
+4.A.1.b.2.I10.D01,Compare physical characteristics of materials or products to specifications or standards.,0,0.00,2026-05,0.0,56.6,43.4,2.42,2026-05,0.03,96.85,3.15,1.85
+4.A.1.b.2.I10.D03,Inspect shipments to ensure correct order fulfillment.,0,0.00,2026-05,,,,,2026-05,0.0,100.0,0.0,2.04
+4.A.1.b.2.I10.D06,Evaluate characteristics of archival or historical objects.,0,0.00,2026-05,0.0,62.32,37.68,2.78,2026-05,0.01,99.47,0.53,1.9
+4.A.1.b.2.I10.D07,Examine condition of property or products.,0,0.00,2026-05,0.0,62.79,37.21,2.58,2026-05,0.04,99.64,0.36,1.87
+4.A.1.b.2.I10.D08,Inspect materials or equipment to determine need for repair or replacement.,0,0.00,2026-05,0.0,70.83,29.17,2.29,2026-05,,,,
+4.A.1.b.2.I12.D01,Test communications equipment to ensure proper functioning.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.1.b.2.I12.D02,"Test performance of electrical, electronic, mechanical, or integrated systems or equipment.",0,0.00,2026-05,0.0,68.97,31.03,2.57,2026-05,0.0,97.5,2.5,2.75
+4.A.1.b.3.I01.D02,"Calculate dimensions of workpieces, products, or equipment.",0,0.00,2026-05,0.02,60.49,39.51,2.34,2026-05,0.0,93.9,6.1,2.27
+4.A.1.b.3.I01.D04,Measure product or material dimensions.,0,0.00,2026-05,0.0,63.79,36.21,2.37,2026-05,0.0,100.0,0.0,2.18
+4.A.1.b.3.I01.D06,Measure distances or dimensions.,1,0.01,2026-05,0.0,68.18,31.82,2.27,2026-05,0.0,100.0,0.0,2.33
+4.A.1.b.3.I01.D08,"Calculate weights, volumes or other characteristics of materials.",1,0.01,2026-05,0.02,67.57,32.43,2.23,2026-05,0.01,98.97,1.03,2.1
+4.A.1.b.3.I01.D09,Measure ingredients.,0,0.00,2026-05,0.0,72.22,27.78,2.13,2026-05,,,,
+4.A.1.b.3.I01.D10,Measure ingredients or substances to be used in production processes.,0,0.00,2026-05,0.0,50.72,49.28,2.23,2026-05,,,,
+4.A.1.b.3.I02.D01,Estimate time or monetary resources needed to complete projects.,2,0.03,2026-05,0.02,44.33,55.67,2.7,2026-05,0.01,95.8,4.2,2.26
+4.A.1.b.3.I02.D03,Estimate maintenance service requirements or costs.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.1.b.3.I02.D04,Estimate operational costs.,2,0.03,2026-05,0.01,45.09,54.91,2.8,2026-05,0.0,95.61,4.39,2.22
+4.A.1.b.3.I02.D06,Estimate costs for projects or productions.,1,0.01,2026-05,0.05,38.47,61.53,2.95,2026-05,0.01,86.57,13.43,2.55
+4.A.1.b.3.I02.D07,Estimate costs for labor or materials.,0,0.00,2026-05,0.02,45.7,54.3,2.91,2026-05,0.01,90.93,9.07,2.54
+4.A.1.b.3.I03.D01,Calculate financial data.,17,0.22,2026-05,0.5,52.43,47.57,2.36,2026-05,0.11,91.26,8.74,2.0
+4.A.1.b.3.I03.D03,Calculate tax information.,4,0.05,2026-05,,,,,2026-05,0.0,100.0,0.0,2.04
+4.A.1.b.3.I03.D04,Compute debt repayment schedules.,0,0.00,2026-05,0.0,66.67,33.33,2.55,2026-05,,,,
+4.A.1.b.3.I04.D02,Measure work site dimensions.,0,0.00,2026-05,0.0,68.75,31.25,2.75,2026-05,,,,
+4.A.1.b.3.I04.D03,Calculate geographic positions from survey data.,0,0.00,2026-05,0.0,73.33,26.67,2.53,2026-05,,,,
+4.A.1.b.3.I05.D01,Measure clients to ensure proper product fit.,0,0.00,2026-05,0.0,73.33,26.67,2.27,2026-05,,,,
+4.A.2.a.1.I01.D03,Evaluate characteristics of individuals to determine needs or eligibility.,5,0.06,2026-05,0.02,47.84,52.16,2.8,2026-05,0.21,99.55,0.45,1.97
+4.A.2.a.1.I01.D04,Assess individual or community needs for educational or social services.,0,0.00,2026-05,,,,,2026-05,0.0,94.74,5.26,2.21
+4.A.2.a.1.I02.D01,Evaluate program effectiveness.,7,0.09,2026-05,0.05,29.7,70.3,2.73,2026-05,0.34,92.25,7.75,2.02
+4.A.2.a.1.I02.D02,Evaluate the effectiveness of counseling or educational programs.,0,0.00,2026-05,,,,,2026-05,0.0,89.29,10.71,2.04
+4.A.2.a.1.I02.D03,Measure effectiveness of business strategies or practices.,8,0.10,2026-05,0.01,47.68,52.32,2.84,2026-05,0.04,94.23,5.77,2.08
+4.A.2.a.1.I02.D04,Evaluate effectiveness of personnel policies or practices.,0,0.00,2026-05,0.0,37.93,62.07,2.6,2026-05,0.01,97.4,2.6,2.02
+4.A.2.a.1.I02.D05,Evaluate effectiveness of educational programs.,0,0.00,2026-05,0.02,27.9,72.1,2.81,2026-05,0.01,80.94,19.06,2.13
+4.A.2.a.1.I02.D06,"Evaluate training programs, instructors, or materials.",0,0.00,2026-05,0.01,20.7,79.3,2.64,2026-05,0.02,75.8,24.2,2.03
+4.A.2.a.1.I02.D07,Evaluate civic projects or public policies.,0,0.00,2026-05,,,,,2026-05,0.0,96.99,3.01,2.04
+4.A.2.a.1.I03.D01,Assess educational needs of students.,1,0.01,2026-05,0.0,52.27,47.73,2.76,2026-05,,,,
+4.A.2.a.1.I03.D02,Administer tests to assess educational needs or progress.,1,0.01,2026-05,0.01,58.37,41.63,2.95,2026-05,,,,
+4.A.2.a.1.I03.D03,Prepare tests.,3,0.04,2026-05,0.05,61.83,38.17,3.08,2026-05,0.01,95.13,4.87,2.32
+4.A.2.a.1.I03.D04,Evaluate student work.,0,0.00,2026-05,0.22,30.76,69.24,2.63,2026-05,0.21,86.89,13.11,2.02
+4.A.2.a.1.I04.D01,Evaluate performance of educational staff.,0,0.00,2026-05,0.0,35.29,64.71,2.71,2026-05,,,,
+4.A.2.a.1.I04.D03,Evaluate skills of athletes or performers.,0,0.00,2026-05,0.01,47.25,52.75,2.77,2026-05,0.01,99.52,0.48,2.1
+4.A.2.a.1.I04.D04,Evaluate employee performance.,3,0.04,2026-05,0.01,40.77,59.23,2.71,2026-05,0.02,97.93,2.07,2.15
+4.A.2.a.1.I04.D05,Evaluate capabilities or training needs.,2,0.03,2026-05,0.01,48.59,51.41,2.84,2026-05,0.01,95.82,4.18,2.07
+4.A.2.a.1.I04.D06,"Evaluate performance of applicants, trainees, or employees.",6,0.08,2026-05,0.06,51.81,48.19,2.8,2026-05,0.4,99.0,1.0,2.05
+4.A.2.a.1.I05.D02,Evaluate quality of plants or crops.,0,0.00,2026-05,0.0,75.0,25.0,2.59,2026-05,,,,
+4.A.2.a.1.I05.D03,Evaluate quality of materials or products.,0,0.00,2026-05,0.02,44.07,55.93,2.74,2026-05,0.28,90.47,9.53,1.97
+4.A.2.a.1.I05.D04,Evaluate quality of food ingredients or prepared foods.,0,0.00,2026-05,0.0,64.36,35.64,2.35,2026-05,0.01,97.89,2.11,1.98
+4.A.2.a.1.I06.D01,Assess physical conditions of patients to aid in diagnosis or treatment.,0,0.00,2026-05,0.01,55.29,44.71,2.63,2026-05,0.0,97.73,2.27,1.99
+4.A.2.a.1.I06.D02,"Evaluate patient functioning, capabilities, or health.",0,0.00,2026-05,0.01,52.15,47.85,2.71,2026-05,0.01,99.17,0.83,2.09
+4.A.2.a.1.I06.D03,Evaluate patient outcomes to determine effectiveness of treatments.,0,0.00,2026-05,0.0,73.33,26.67,2.63,2026-05,0.0,96.3,3.7,2.07
+4.A.2.a.1.I06.D04,Evaluate treatment options to guide medical decisions.,2,0.03,2026-05,0.01,41.41,58.59,2.63,2026-05,0.02,88.12,11.88,2.19
+4.A.2.a.1.I06.D05,Assess skin or hair conditions.,0,0.00,2026-05,0.02,48.5,51.5,2.7,2026-05,0.0,93.33,6.67,2.13
+4.A.2.a.1.I07.D01,"Assess the cost effectiveness of products, projects, or services.",0,0.00,2026-05,0.01,49.01,50.99,2.66,2026-05,0.04,97.41,2.59,2.14
+4.A.2.a.1.I07.D02,Evaluate new technologies or methods.,5,0.06,2026-05,0.01,39.14,60.86,2.87,2026-05,0.04,93.21,6.79,2.22
+4.A.2.a.1.I07.D03,"Evaluate potential of products, technologies, or resources.",3,0.04,2026-05,0.03,48.53,51.47,2.87,2026-05,0.1,98.92,1.08,2.12
+4.A.2.a.1.I07.D05,Assess product or process usefulness.,2,0.03,2026-05,0.05,42.41,57.59,2.82,2026-05,0.72,96.6,3.4,1.98
+4.A.2.a.1.I07.D06,Assess database performance.,0,0.00,2026-05,,,,,2026-05,0.0,96.83,3.17,2.25
+4.A.2.a.1.I07.D07,Evaluate characteristics of equipment or systems.,4,0.05,2026-05,,,,,2026-05,0.02,98.36,1.64,2.0
+4.A.2.a.1.I07.D08,Evaluate utility of software or hardware technologies.,7,0.09,2026-05,0.06,40.96,59.04,2.82,2026-05,0.15,92.47,7.53,2.22
+4.A.2.a.1.I07.D09,Evaluate characteristics of products.,3,0.04,2026-05,0.04,36.61,63.39,2.73,2026-05,0.37,96.55,3.45,1.94
+4.A.2.a.1.I08.D01,Evaluate scholarly materials.,14,0.18,2026-05,0.14,22.71,77.29,2.82,2026-05,0.06,83.43,16.57,2.11
+4.A.2.a.1.I09.D01,Evaluate condition of properties.,0,0.00,2026-05,0.0,53.85,46.15,2.73,2026-05,0.01,100.0,0.0,2.01
+4.A.2.a.1.I09.D02,Assess financial status of clients.,0,0.00,2026-05,0.0,51.78,48.22,2.79,2026-05,0.01,98.78,1.22,2.21
+4.A.2.a.1.I09.D03,Appraise property values.,0,0.00,2026-05,0.01,56.22,43.78,2.8,2026-05,0.01,96.23,3.77,2.28
+4.A.2.a.1.I10.D01,Evaluate project designs to determine adequacy or feasibility.,3,0.04,2026-05,0.01,35.51,64.49,2.8,2026-05,0.02,89.56,10.44,2.08
+4.A.2.a.1.I10.D02,Analyze data to determine project feasibility.,4,0.05,2026-05,0.02,48.33,51.67,2.94,2026-05,0.12,98.87,1.13,2.05
+4.A.2.a.2.I01.D01,Verify accuracy of records.,10,0.13,2026-05,0.01,53.41,46.59,2.68,2026-05,0.07,94.81,5.19,1.91
+4.A.2.a.2.I01.D02,Verify information or specifications.,81,1.03,2026-05,0.01,57.14,42.86,2.45,2026-05,0.71,95.7,4.3,1.71
+4.A.2.a.2.I01.D03,Verify customer credit information.,2,0.03,2026-05,,,,,2026-05,,,,
+4.A.2.a.2.I01.D04,Review accuracy of sales or other transactions.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.2.a.2.I01.D05,Verify accuracy of financial information.,9,0.11,2026-05,0.01,46.21,53.79,2.91,2026-05,0.04,96.99,3.01,2.01
+4.A.2.a.2.I01.D06,Evaluate data quality.,27,0.34,2026-05,0.09,59.46,40.54,2.86,2026-05,4.14,97.64,2.36,1.9
+4.A.2.a.2.I01.D07,Verify accuracy of data.,56,0.71,2026-05,0.16,46.66,53.34,2.79,2026-05,1.19,91.57,8.43,1.83
+4.A.2.a.2.I01.D08,Check data for recording errors.,4,0.05,2026-05,0.01,61.05,38.95,2.75,2026-05,0.04,93.19,6.81,1.84
+4.A.2.a.2.I01.D09,Verify accuracy of financial or transactional data.,8,0.10,2026-05,0.04,54.74,45.26,2.94,2026-05,0.1,97.26,2.74,2.08
+4.A.2.a.2.I01.D10,Verify mathematical calculations.,6,0.08,2026-05,0.04,64.99,35.01,1.97,2026-05,0.05,86.14,13.86,1.62
+4.A.2.a.2.I02.D01,Sort mail.,2,0.03,2026-05,0.0,100.0,0.0,3.1,2026-05,0.0,100.0,0.0,2.35
+4.A.2.a.2.I02.D02,Sort materials or objects for processing or transport.,0,0.00,2026-05,0.0,93.51,6.49,3.24,2026-05,,,,
+4.A.2.a.2.I02.D05,"Sort materials or products for processing, storing, shipping, or grading.",0,0.00,2026-05,0.01,83.97,16.03,2.98,2026-05,0.03,99.69,0.31,1.94
+4.A.2.a.2.I02.D06,Sort materials or products.,0,0.00,2026-05,0.01,82.91,17.09,3.03,2026-05,0.03,99.4,0.6,1.97
+4.A.2.a.2.I03.D01,Compile operational data.,14,0.18,2026-05,0.14,75.6,24.4,2.87,2026-05,0.49,99.13,0.87,2.08
+4.A.2.a.2.I03.D02,Compile technical information or documentation.,44,0.56,2026-05,0.22,67.07,32.93,2.81,2026-05,1.03,99.28,0.72,2.02
+4.A.2.a.2.I03.D03,Compile data or documentation.,118,1.50,2026-05,0.28,68.28,31.72,2.86,2026-05,1.79,99.2,0.8,1.98
+4.A.2.a.2.I03.D04,Compile specialized bibliographies or lists of materials.,14,0.18,2026-05,,,,,2026-05,,,,
+4.A.2.a.2.I03.D05,Compile environmental or climatological data.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.2.a.2.I03.D06,Compile geographic or related data.,0,0.00,2026-05,0.0,70.0,30.0,2.9,2026-05,0.01,100.0,0.0,1.95
+4.A.2.a.2.I04.D01,Reconcile records of sales or other financial transactions.,11,0.14,2026-05,,,,,2026-05,0.01,95.26,4.74,2.47
+4.A.2.a.2.I05.D01,Examine personal documentation to ensure that it is valid.,4,0.05,2026-05,,,,,2026-05,0.01,84.15,15.85,1.76
+4.A.2.a.2.I05.D02,Verify employee information.,1,0.01,2026-05,,,,,2026-05,0.01,99.53,0.47,1.84
+4.A.2.a.2.I05.D03,Verify application data to determine program eligibility.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.2.a.2.I05.D04,Verify accuracy of patient information.,1,0.01,2026-05,,,,,2026-05,0.01,99.09,0.91,1.71
+4.A.2.a.2.I05.D05,Verify patron or staff credentials.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.2.a.3.I01.D01,Examine marketing materials to ensure compliance with policies or regulations.,4,0.05,2026-05,,,,,2026-05,0.0,83.15,16.85,1.94
+4.A.2.a.3.I01.D02,Examine documents to verify adherence to requirements.,59,0.75,2026-05,0.15,41.07,58.93,2.7,2026-05,1.47,86.07,13.93,1.9
+4.A.2.a.3.I01.D03,Examine product information to ensure compliance with regulations.,0,0.00,2026-05,,,,,2026-05,0.04,94.36,5.64,1.91
+4.A.2.a.3.I01.D04,Review documents or materials for compliance with policies or regulations.,25,0.32,2026-05,0.06,45.42,54.58,2.82,2026-05,0.98,91.98,8.02,1.85
+4.A.2.a.3.I01.D06,Verify shipping documentation.,3,0.04,2026-05,,,,,2026-05,,,,
+4.A.2.a.3.I01.D08,"Proofread documents, records, or other files to ensure accuracy.",9,0.11,2026-05,0.3,27.69,72.31,2.51,2026-05,0.28,77.47,22.53,1.94
+4.A.2.a.3.I03.D01,Conduct financial or regulatory audits.,2,0.03,2026-05,,,,,2026-05,,,,
+4.A.2.a.3.I03.D02,Examine financial records.,2,0.03,2026-05,0.01,56.81,43.19,3.0,2026-05,0.02,97.5,2.5,2.29
+4.A.2.a.3.I03.D03,Examine financial records or processes.,1,0.01,2026-05,0.01,61.49,38.51,3.01,2026-05,0.02,96.83,3.17,2.36
+4.A.2.a.3.I03.D04,Review customer insurance information.,2,0.03,2026-05,,,,,2026-05,,,,
+4.A.2.a.3.I03.D05,Examine financial records to ensure compliance with policies or regulations.,0,0.00,2026-05,0.0,60.0,40.0,2.88,2026-05,0.02,97.81,2.19,2.25
+4.A.2.a.4.I01.D04,Analyze environmental data.,0,0.00,2026-05,0.01,42.18,57.82,2.77,2026-05,0.01,98.78,1.22,2.31
+4.A.2.a.4.I01.D05,Analyze geological or geographical data.,0,0.00,2026-05,0.0,55.36,44.64,2.96,2026-05,0.0,98.15,1.85,2.44
+4.A.2.a.4.I01.D07,"Analyze physical, survey, or geographic data.",1,0.01,2026-05,0.0,71.7,28.3,2.77,2026-05,0.01,98.35,1.65,2.33
+4.A.2.a.4.I02.D01,Estimate demand for products or services.,3,0.04,2026-05,0.0,24.66,75.34,2.7,2026-05,0.01,99.04,0.96,2.16
+4.A.2.a.4.I02.D02,Analyze industry trends.,7,0.09,2026-05,0.1,38.38,61.62,2.89,2026-05,0.16,98.02,1.98,2.17
+4.A.2.a.4.I02.D03,"Forecast economic, political, or social trends.",3,0.04,2026-05,0.03,23.56,76.44,2.95,2026-05,0.12,99.39,0.61,2.3
+4.A.2.a.4.I02.D04,Analyze market conditions or trends.,43,0.55,2026-05,0.42,52.08,47.92,2.84,2026-05,0.71,98.46,1.54,2.18
+4.A.2.a.4.I02.D05,Analyze website or related online data to track trends or usage.,7,0.09,2026-05,0.02,67.06,32.94,2.95,2026-05,0.05,96.91,3.09,2.31
+4.A.2.a.4.I02.D06,Analyze market or customer related data.,14,0.18,2026-05,0.13,51.74,48.26,2.94,2026-05,0.33,97.96,2.04,2.22
+4.A.2.a.4.I02.D07,Analyze consumer trends.,2,0.03,2026-05,0.02,40.26,59.74,2.91,2026-05,0.04,96.74,3.26,2.16
+4.A.2.a.4.I02.D08,Analyze market research data.,6,0.08,2026-05,0.09,52.34,47.66,2.99,2026-05,0.19,98.09,1.91,2.14
+4.A.2.a.4.I03.D01,Assess risks to business operations.,38,0.48,2026-05,0.13,49.29,50.71,2.85,2026-05,0.52,98.17,1.83,2.17
+4.A.2.a.4.I03.D03,Analyze risks to minimize losses or damages.,32,0.41,2026-05,,,,,2026-05,,,,
+4.A.2.a.4.I04.D01,Apply mathematical principles or statistical approaches to solve problems in scientific or applied fields.,24,0.30,2026-05,0.97,52.3,47.7,2.42,2026-05,0.45,95.45,4.55,1.97
+4.A.2.a.4.I04.D02,Analyze data to identify trends or relationships among variables.,43,0.55,2026-05,0.2,44.23,55.77,2.83,2026-05,0.57,98.46,1.54,2.09
+4.A.2.a.4.I05.D01,Evaluate technical data to determine effect on designs or plans.,4,0.05,2026-05,0.02,33.98,66.02,2.72,2026-05,0.06,90.05,9.95,2.03
+4.A.2.a.4.I05.D02,Analyze design requirements for computer or electronics systems.,4,0.05,2026-05,0.02,42.96,57.04,2.67,2026-05,,,,
+4.A.2.a.4.I05.D03,Evaluate designs or specifications to ensure quality.,36,0.46,2026-05,0.27,34.74,65.26,2.78,2026-05,1.13,89.63,10.37,2.14
+4.A.2.a.4.I05.D05,Analyze project data to determine specifications or requirements.,5,0.06,2026-05,0.23,40.7,59.3,2.83,2026-05,0.55,96.42,3.58,2.1
+4.A.2.a.4.I05.D06,Analyze design or requirements information for mechanical equipment or systems.,2,0.03,2026-05,0.03,33.39,66.61,2.74,2026-05,0.01,91.41,8.59,2.25
+4.A.2.a.4.I05.D07,Evaluate environmental or sustainability projects.,0,0.00,2026-05,0.0,36.0,64.0,3.04,2026-05,,,,
+4.A.2.a.4.I05.D08,Analyze costs and benefits of proposed designs or projects.,1,0.01,2026-05,0.04,34.15,65.85,2.85,2026-05,0.02,89.58,10.42,2.34
+4.A.2.a.4.I06.D01,Analyze health-related data.,7,0.09,2026-05,0.02,49.94,50.06,2.72,2026-05,0.03,97.73,2.27,2.08
+4.A.2.a.4.I06.D02,Analyze patient data to determine patient needs or treatment goals.,3,0.04,2026-05,0.13,49.9,50.1,2.68,2026-05,0.08,97.61,2.39,2.09
+4.A.2.a.4.I06.D03,Analyze test data or images to inform diagnosis or treatment.,6,0.08,2026-05,0.08,51.56,48.44,2.61,2026-05,0.06,97.22,2.78,2.03
+4.A.2.a.4.I06.D05,Calculate numerical data for medical activities.,0,0.00,2026-05,0.02,78.97,21.03,1.92,2026-05,0.01,95.45,4.55,1.88
+4.A.2.a.4.I06.D06,Analyze quantitative data to determine effectiveness of treatments or therapies.,0,0.00,2026-05,,,,,2026-05,0.0,91.3,8.7,2.2
+4.A.2.a.4.I07.D01,Calculate data to inform organizational operations.,1,0.01,2026-05,0.02,45.67,54.33,2.44,2026-05,0.01,94.75,5.25,1.87
+4.A.2.a.4.I07.D02,Analyze operational or research data.,22,0.28,2026-05,0.76,54.31,45.69,2.88,2026-05,2.0,97.12,2.88,2.25
+4.A.2.a.4.I07.D03,"Analyze operational data to evaluate operations, processes or products.",18,0.23,2026-05,0.12,59.63,40.37,2.97,2026-05,0.3,96.19,3.81,2.37
+4.A.2.a.4.I07.D05,Interpret research or operational data.,3,0.04,2026-05,0.46,40.77,59.23,2.67,2026-05,1.09,97.37,2.63,2.03
+4.A.2.a.4.I07.D06,Model operational processes.,4,0.05,2026-05,,,,,2026-05,0.0,100.0,0.0,2.0
+4.A.2.a.4.I07.D07,Analyze logistics processes.,0,0.00,2026-05,0.0,51.61,48.39,2.82,2026-05,0.0,98.59,1.41,2.19
+4.A.2.a.4.I07.D08,Analyze forecasting data to improve business decisions.,1,0.01,2026-05,0.0,55.47,44.53,2.81,2026-05,0.02,98.21,1.79,2.18
+4.A.2.a.4.I07.D09,Analyze data to assess operational or project effectiveness.,14,0.18,2026-05,0.31,55.14,44.86,2.89,2026-05,1.12,97.42,2.58,2.19
+4.A.2.a.4.I07.D10,"Analyze jobs using observation, survey, or interview techniques.",1,0.01,2026-05,,,,,2026-05,,,,
+4.A.2.a.4.I07.D11,Analyze data to inform personnel decisions.,0,0.00,2026-05,0.0,36.36,63.64,2.88,2026-05,0.01,97.89,2.11,2.1
+4.A.2.a.4.I07.D12,Analyze data to inform operational decisions or activities.,24,0.30,2026-05,0.11,52.89,47.11,2.83,2026-05,0.85,99.04,0.96,2.08
+4.A.2.a.4.I07.D14,Analyze data to identify or resolve operational problems.,25,0.32,2026-05,0.26,72.86,27.14,2.86,2026-05,1.32,97.32,2.68,2.37
+4.A.2.a.4.I07.D16,Analyze traffic data.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.2.a.4.I07.D17,Analyze energy usage data.,1,0.01,2026-05,0.0,52.78,47.22,2.76,2026-05,0.0,95.45,4.55,2.42
+4.A.2.a.4.I08.D01,Identify implications for cases from legal precedents or other legal information.,1,0.01,2026-05,0.12,40.18,59.82,2.67,2026-05,0.14,88.05,11.95,2.0
+4.A.2.a.4.I09.D03,Analyze impact of legal or regulatory changes.,3,0.04,2026-05,0.01,32.12,67.88,2.81,2026-05,,,,
+4.A.2.a.4.I09.D04,Evaluate applicable laws and regulations to determine impact on organizational activities.,1,0.01,2026-05,0.04,39.51,60.49,2.72,2026-05,0.14,95.1,4.9,2.0
+4.A.2.a.4.I10.D04,Analyze laboratory findings.,1,0.01,2026-05,0.0,55.56,44.44,2.66,2026-05,0.0,99.34,0.66,1.95
+4.A.2.a.4.I10.D05,Analyze biological samples.,2,0.03,2026-05,0.0,70.73,29.27,2.81,2026-05,0.01,99.18,0.82,2.36
+4.A.2.a.4.I10.D06,Analyze chemical compounds or substances.,2,0.03,2026-05,0.0,47.8,52.2,2.6,2026-05,0.02,99.0,1.0,2.19
+4.A.2.a.4.I11.D01,Analyze budgetary or accounting data.,0,0.00,2026-05,0.0,49.67,50.33,2.75,2026-05,0.0,100.0,0.0,2.15
+4.A.2.a.4.I11.D02,Analyze financial information.,49,0.62,2026-05,0.07,40.68,59.32,2.73,2026-05,0.12,97.72,2.28,2.04
+4.A.2.a.4.I11.D03,Apply mathematical models of financial or business conditions.,33,0.42,2026-05,0.01,41.01,58.99,2.85,2026-05,0.0,98.21,1.79,2.14
+4.A.2.a.4.I11.D04,Analyze business or financial data.,51,0.65,2026-05,0.13,34.04,65.96,2.84,2026-05,0.07,95.84,4.16,2.27
+4.A.2.a.4.I11.D05,Analyze financial records to improve budgeting or planning.,0,0.00,2026-05,0.16,36.92,63.08,2.94,2026-05,0.04,91.99,8.01,2.54
+4.A.2.a.4.I11.D06,Analyze financial records or reports to determine state of operations.,4,0.05,2026-05,0.08,56.64,43.36,2.9,2026-05,0.17,97.77,2.23,2.2
+4.A.2.a.4.I11.D07,Analyze financial records to improve efficiency.,2,0.03,2026-05,0.04,48.37,51.63,2.96,2026-05,0.03,93.79,6.21,2.51
+4.A.2.a.4.I12.D01,Conduct quantitative failure analyses of operational data.,5,0.06,2026-05,,,,,2026-05,0.0,94.64,5.36,2.58
+4.A.2.a.4.I12.D02,"Analyze security of systems, network, or data.",22,0.28,2026-05,0.06,65.57,34.43,2.91,2026-05,0.75,96.77,3.23,2.48
+4.A.2.a.4.I12.D03,Interpret design or operational test results.,0,0.00,2026-05,,,,,2026-05,0.01,93.0,7.0,2.14
+4.A.2.a.4.I12.D04,Analyze test or validation data.,11,0.14,2026-05,0.02,61.43,38.57,2.84,2026-05,0.17,95.16,4.84,2.26
+4.A.2.a.4.I12.D05,Analyze test or performance data to assess equipment operation.,2,0.03,2026-05,0.12,70.77,29.23,2.73,2026-05,0.28,96.56,3.44,2.49
+4.A.2.b.1.I01.D01,"Estimate costs of products, services, or materials.",0,0.00,2026-05,0.02,44.82,55.18,2.71,2026-05,0.01,94.4,5.6,2.33
+4.A.2.b.1.I01.D02,Determine the value of goods or services.,1,0.01,2026-05,0.01,63.18,36.82,2.56,2026-05,0.01,98.55,1.45,2.24
+4.A.2.b.1.I01.D03,Estimate costs or terms of sales.,4,0.05,2026-05,0.02,47.13,52.87,2.66,2026-05,0.01,97.36,2.64,2.26
+4.A.2.b.1.I01.D05,Calculate shipping costs.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.2.b.1.I01.D06,Estimate costs of goods or services.,1,0.01,2026-05,0.01,51.9,48.1,2.73,2026-05,0.01,96.11,3.89,2.13
+4.A.2.b.1.I01.D07,Calculate costs of goods or services.,1,0.01,2026-05,0.03,45.78,54.22,2.54,2026-05,0.01,89.94,10.06,2.27
+4.A.2.b.1.I02.D01,Determine causes of operational problems or failures.,102,1.29,2026-05,0.05,66.56,33.44,2.68,2026-05,,,,
+4.A.2.b.1.I02.D02,Troubleshoot equipment or systems operation problems.,39,0.49,2026-05,0.95,84.94,15.06,2.65,2026-05,0.61,95.73,4.27,3.03
+4.A.2.b.1.I02.D03,Diagnose equipment malfunctions.,2,0.03,2026-05,0.0,80.0,20.0,2.5,2026-05,,,,
+4.A.2.b.1.I03.D02,Authorize financial actions.,7,0.09,2026-05,,,,,2026-05,0.0,98.72,1.28,2.7
+4.A.2.b.1.I03.D04,Approve expenditures.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.2.b.1.I04.D02,Determine appropriate locations for operations or installations.,0,0.00,2026-05,0.0,61.9,38.1,2.43,2026-05,0.0,100.0,0.0,2.03
+4.A.2.b.1.I04.D03,Determine operational methods.,17,0.22,2026-05,0.01,63.25,36.75,2.58,2026-05,0.02,97.76,2.24,2.13
+4.A.2.b.1.I04.D04,Determine operational procedures.,7,0.09,2026-05,0.01,64.43,35.57,2.71,2026-05,0.33,98.67,1.33,2.02
+4.A.2.b.1.I04.D06,Determine food production methods.,0,0.00,2026-05,0.0,55.86,44.14,2.39,2026-05,,,,
+4.A.2.b.1.I04.D08,Determine construction project layouts.,0,0.00,2026-05,0.0,47.83,52.17,2.48,2026-05,,,,
+4.A.2.b.1.I04.D09,Determine production equipment settings.,1,0.01,2026-05,0.0,50.0,50.0,2.8,2026-05,,,,
+4.A.2.b.1.I04.D10,Determine appropriate methods for data analysis.,5,0.06,2026-05,0.03,43.06,56.94,2.62,2026-05,0.23,98.49,1.51,2.0
+4.A.2.b.1.I04.D11,Determine protocols for medical procedures.,0,0.00,2026-05,0.0,70.59,29.41,2.47,2026-05,0.0,98.31,1.69,1.65
+4.A.2.b.1.I04.D12,Choose optimal transportation routes or speeds.,0,0.00,2026-05,0.0,51.52,48.48,2.8,2026-05,,,,
+4.A.2.b.1.I04.D13,Determine technical requirements of productions or projects.,1,0.01,2026-05,0.05,45.23,54.77,2.82,2026-05,0.08,89.43,10.57,2.29
+4.A.2.b.1.I06.D02,Diagnose medical conditions.,2,0.03,2026-05,0.01,69.04,30.96,2.7,2026-05,0.01,96.88,3.13,2.15
+4.A.2.b.1.I06.D03,Diagnose neural or psychological disorders.,0,0.00,2026-05,,,,,2026-05,0.0,95.0,5.0,1.91
+4.A.2.b.1.I07.D01,Edit written materials.,55,0.70,2026-05,5.14,25.95,74.05,2.51,2026-05,4.13,95.23,4.77,1.99
+4.A.2.b.1.I07.D02,Edit documents.,101,1.28,2026-05,0.15,54.15,45.85,2.82,2026-05,0.07,87.92,12.08,2.11
+4.A.2.b.1.I08.D01,Estimate technical or resource requirements for development or production projects.,1,0.01,2026-05,0.01,41.04,58.96,2.85,2026-05,0.0,94.51,5.49,2.26
+4.A.2.b.1.I08.D02,Identify information technology project resource requirements.,0,0.00,2026-05,,,,,2026-05,0.0,95.45,4.55,2.18
+4.A.2.b.1.I08.D03,Estimate labor requirements.,0,0.00,2026-05,0.0,36.11,63.89,2.72,2026-05,,,,
+4.A.2.b.1.I08.D04,"Calculate specific material, equipment, or labor requirements for production.",0,0.00,2026-05,0.0,42.29,57.71,2.61,2026-05,0.0,95.4,4.6,2.24
+4.A.2.b.1.I08.D05,Determine resource needs.,2,0.03,2026-05,0.0,60.0,40.0,2.75,2026-05,0.0,98.15,1.85,2.46
+4.A.2.b.1.I08.D07,"Estimate supplies, ingredients, or staff requirements for food preparation activities.",0,0.00,2026-05,0.0,51.43,48.57,2.55,2026-05,0.0,80.0,20.0,2.25
+4.A.2.b.1.I08.D08,Estimate cost or material requirements.,0,0.00,2026-05,0.0,60.0,40.0,2.79,2026-05,0.0,88.1,11.9,2.07
+4.A.2.b.1.I08.D09,Estimate material requirements for production.,0,0.00,2026-05,0.0,44.92,55.08,2.63,2026-05,0.0,98.15,1.85,2.75
+4.A.2.b.1.I08.D10,Estimate time requirements for development or production projects.,3,0.04,2026-05,0.0,53.33,46.67,2.6,2026-05,0.0,98.59,1.41,2.17
+4.A.2.b.1.I08.D11,"Determine types of equipment, tools, or materials needed for jobs.",0,0.00,2026-05,0.0,55.0,45.0,2.55,2026-05,,,,
+4.A.2.b.1.I08.D12,Estimate materials requirements for projects.,0,0.00,2026-05,0.02,44.02,55.98,2.74,2026-05,0.01,92.37,7.63,2.84
+4.A.2.b.1.I08.D13,Calculate requirements for equipment installation or repair projects.,0,0.00,2026-05,0.0,60.71,39.29,2.43,2026-05,,,,
+4.A.2.b.1.I09.D01,Implement organizational process or policy changes.,1,0.01,2026-05,0.01,87.88,12.12,3.21,2026-05,0.04,96.01,3.99,2.72
+4.A.2.b.1.I09.D03,Apply new technologies to improve work processes.,14,0.18,2026-05,0.0,59.21,40.79,3.16,2026-05,0.01,88.55,11.45,3.09
+4.A.2.b.1.I09.D04,Implement advertising or marketing initiatives.,4,0.05,2026-05,,,,,2026-05,0.0,93.18,6.82,2.83
+4.A.2.b.1.I09.D05,Implement financial decisions.,2,0.03,2026-05,,,,,2026-05,0.0,100.0,0.0,2.86
+4.A.2.b.1.I09.D06,Implement design or process improvements.,12,0.15,2026-05,0.04,59.67,40.33,3.17,2026-05,0.11,80.37,19.63,3.02
+4.A.2.b.1.I10.D01,"Select tools, equipment, or technologies for use in operations or projects.",17,0.22,2026-05,0.0,43.66,56.34,2.61,2026-05,0.0,98.22,1.78,2.12
+4.A.2.b.1.I10.D02,Select project materials.,2,0.03,2026-05,0.0,40.0,60.0,2.47,2026-05,,,,
+4.A.2.b.1.I10.D03,Select materials or props.,0,0.00,2026-05,,,,,2026-05,0.0,98.92,1.08,2.14
+4.A.2.b.1.I10.D05,Select production input materials.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.2.b.1.I10.D11,Select resources needed to accomplish tasks.,7,0.09,2026-05,0.0,77.78,22.22,2.78,2026-05,0.02,99.59,0.41,2.13
+4.A.2.b.1.I11.D01,Edit audio or video recordings.,28,0.36,2026-05,0.01,66.0,34.0,3.12,2026-05,,,,
+4.A.2.b.1.I11.D02,Mix sound inputs.,3,0.04,2026-05,0.0,66.67,33.33,3.05,2026-05,,,,
+4.A.2.b.2.I01.D01,Develop treatment plans for patients or clients.,0,0.00,2026-05,0.04,41.84,58.16,3.0,2026-05,0.01,90.35,9.65,2.49
+4.A.2.b.2.I01.D02,Develop medical treatment plans.,2,0.03,2026-05,0.0,61.22,38.78,2.92,2026-05,0.0,92.59,7.41,2.44
+4.A.2.b.2.I01.D03,Develop exercise or conditioning programs.,0,0.00,2026-05,0.12,40.33,59.67,2.98,2026-05,0.01,91.02,8.98,2.49
+4.A.2.b.2.I01.D05,Modify treatment plans to accommodate client needs.,1,0.01,2026-05,0.0,38.89,61.11,3.02,2026-05,0.0,84.09,15.91,2.47
+4.A.2.b.2.I01.D06,Develop treatment plans that use non-medical therapies.,0,0.00,2026-05,0.0,42.34,57.66,3.05,2026-05,,,,
+4.A.2.b.2.I02.D01,Develop software or computer applications.,119,1.51,2026-05,0.11,60.06,39.94,3.07,2026-05,0.1,92.17,7.83,2.53
+4.A.2.b.2.I02.D02,Develop computer or information systems.,28,0.36,2026-05,0.05,56.39,43.61,3.06,2026-05,0.03,85.99,14.01,3.02
+4.A.2.b.2.I02.D03,Design computer modeling or simulation programs.,1,0.01,2026-05,0.0,51.28,48.72,3.06,2026-05,,,,
+4.A.2.b.2.I02.D04,Develop computer or online applications.,28,0.36,2026-05,0.64,51.87,48.13,3.32,2026-05,0.34,84.04,15.96,3.22
+4.A.2.b.2.I02.D05,Design integrated computer systems.,6,0.08,2026-05,0.09,38.1,61.9,2.98,2026-05,0.02,76.56,23.44,2.86
+4.A.2.b.2.I02.D06,Develop software or applications for scientific or technical use.,5,0.06,2026-05,0.29,62.47,37.53,3.03,2026-05,0.11,88.07,11.93,3.2
+4.A.2.b.2.I02.D07,Modify software programs to improve performance.,37,0.47,2026-05,0.71,69.64,30.36,2.94,2026-05,1.11,82.41,17.59,2.85
+4.A.2.b.2.I02.D08,Design websites or web applications.,21,0.27,2026-05,0.45,50.46,49.54,3.23,2026-05,0.18,84.7,15.3,3.0
+4.A.2.b.2.I02.D09,Design video game features or details.,3,0.04,2026-05,0.02,42.23,57.77,3.11,2026-05,0.01,82.38,17.62,3.15
+4.A.2.b.2.I02.D10,Design software applications.,21,0.27,2026-05,0.15,52.13,47.87,3.17,2026-05,0.09,84.54,15.46,3.14
+4.A.2.b.2.I02.D11,Design healthcare-related software applications.,0,0.00,2026-05,0.0,38.46,61.54,3.1,2026-05,,,,
+4.A.2.b.2.I02.D12,Apply information technology to solve business or other applied problems.,11,0.14,2026-05,0.05,49.78,50.22,3.01,2026-05,0.02,86.82,13.18,2.87
+4.A.2.b.2.I03.D01,Develop business or market strategies.,4,0.05,2026-05,0.02,35.49,64.51,2.95,2026-05,0.0,82.88,17.12,2.74
+4.A.2.b.2.I03.D03,Develop marketing plans or strategies.,11,0.14,2026-05,0.7,38.02,61.98,2.98,2026-05,0.09,86.56,13.44,2.7
+4.A.2.b.2.I03.D05,Develop promotional strategies or plans.,4,0.05,2026-05,0.1,36.86,63.14,2.89,2026-05,0.02,87.79,12.21,2.52
+4.A.2.b.2.I04.D01,Create new recipes or food presentations.,0,0.00,2026-05,0.13,49.72,50.28,2.86,2026-05,0.01,95.26,4.74,2.47
+4.A.2.b.2.I04.D02,Plan menu options.,2,0.03,2026-05,0.07,40.64,59.36,2.94,2026-05,0.02,84.35,15.65,2.51
+4.A.2.b.2.I05.D01,Develop healthcare quality and safety procedures.,0,0.00,2026-05,0.0,52.38,47.62,3.29,2026-05,,,,
+4.A.2.b.2.I05.D02,"Develop safety standards, policies, or procedures.",0,0.00,2026-05,0.01,54.95,45.05,3.24,2026-05,0.0,88.52,11.48,2.73
+4.A.2.b.2.I06.D01,Develop database parameters or specifications.,5,0.06,2026-05,0.02,32.58,67.42,2.87,2026-05,0.01,90.1,9.9,2.24
+4.A.2.b.2.I06.D04,Create databases to store electronic data.,7,0.09,2026-05,0.05,56.23,43.77,3.24,2026-05,0.02,89.97,10.03,3.04
+4.A.2.b.2.I07.D01,Determine design criteria or specifications.,3,0.04,2026-05,0.01,32.44,67.56,2.81,2026-05,0.0,86.99,13.01,2.34
+4.A.2.b.2.I07.D02,Develop specifications for new products or processes.,5,0.06,2026-05,0.19,34.69,65.31,2.99,2026-05,0.05,81.28,18.72,2.86
+4.A.2.b.2.I07.D03,Develop specifications or procedures for website development or maintenance.,1,0.01,2026-05,0.18,45.7,54.3,2.95,2026-05,0.05,85.68,14.32,2.7
+4.A.2.b.2.I07.D04,Develop technical specifications for systems or equipment.,13,0.16,2026-05,0.1,49.31,50.69,3.04,2026-05,0.02,81.41,18.59,2.72
+4.A.2.b.2.I07.D05,Develop specifications for computer network operation.,0,0.00,2026-05,0.0,54.17,45.83,2.93,2026-05,0.0,84.21,15.79,2.46
+4.A.2.b.2.I07.D06,Determine operational criteria or specifications.,1,0.01,2026-05,0.04,37.04,62.96,2.9,2026-05,0.02,87.52,12.48,2.47
+4.A.2.b.2.I07.D07,Develop performance metrics or standards related to information technology.,1,0.01,2026-05,0.01,30.57,69.43,2.95,2026-05,0.0,88.19,11.81,2.45
+4.A.2.b.2.I08.D03,Develop environmental sustainability plans or projects.,0,0.00,2026-05,0.0,50.91,49.09,3.13,2026-05,,,,
+4.A.2.b.2.I08.D04,Develop plans to manage natural or renewable resources.,0,0.00,2026-05,0.0,35.0,65.0,2.98,2026-05,,,,
+4.A.2.b.2.I09.D01,Develop financial plans for clients.,1,0.01,2026-05,0.04,35.78,64.22,2.94,2026-05,0.0,75.42,24.58,2.54
+4.A.2.b.2.I09.D02,Develop financial or business plans.,7,0.09,2026-05,0.22,39.44,60.56,3.16,2026-05,0.03,86.23,13.77,2.91
+4.A.2.b.2.I11.D01,Plan facility layouts or designs.,1,0.01,2026-05,0.04,40.84,59.16,3.03,2026-05,0.01,84.62,15.38,2.63
+4.A.2.b.2.I11.D03,Design civil structures or systems.,0,0.00,2026-05,0.0,50.0,50.0,3.3,2026-05,,,,
+4.A.2.b.2.I11.D04,Design structures or facilities.,1,0.01,2026-05,0.01,32.27,67.73,3.14,2026-05,0.0,78.69,21.31,3.06
+4.A.2.b.2.I12.D01,Develop promotional materials.,11,0.14,2026-05,0.82,30.29,69.71,2.91,2026-05,0.16,86.76,13.24,2.45
+4.A.2.b.2.I12.D02,Create marketing materials.,31,0.39,2026-05,0.6,39.7,60.3,2.88,2026-05,0.71,96.07,3.93,2.13
+4.A.2.b.2.I12.D03,Develop content for sales presentations or other materials.,3,0.04,2026-05,0.79,31.49,68.51,2.77,2026-05,0.39,94.2,5.8,2.17
+4.A.2.b.2.I13.D01,Design templates or patterns.,0,0.00,2026-05,0.0,46.67,53.33,3.0,2026-05,,,,
+4.A.2.b.2.I13.D03,"Design micro- or nano-scale materials, devices, or systems.",1,0.01,2026-05,,,,,2026-05,,,,
+4.A.2.b.2.I13.D04,Design medical devices or appliances.,0,0.00,2026-05,0.0,56.25,43.75,2.69,2026-05,,,,
+4.A.2.b.2.I14.D01,Design industrial processing systems.,0,0.00,2026-05,0.0,32.88,67.12,2.97,2026-05,,,,
+4.A.2.b.2.I14.D02,Develop equipment or component configurations.,1,0.01,2026-05,0.0,36.0,64.0,2.84,2026-05,,,,
+4.A.2.b.2.I14.D03,Design industrial equipment.,0,0.00,2026-05,0.0,35.57,64.43,3.13,2026-05,,,,
+4.A.2.b.2.I14.D06,Design control systems for mechanical or other equipment.,0,0.00,2026-05,0.0,46.88,53.13,2.85,2026-05,,,,
+4.A.2.b.2.I15.D02,Design psychological or educational treatment procedures or programs.,0,0.00,2026-05,0.0,5.26,94.74,2.84,2026-05,,,,
+4.A.2.b.2.I15.D03,Develop instructional objectives.,0,0.00,2026-05,0.03,31.97,68.03,2.61,2026-05,0.01,87.73,12.27,2.39
+4.A.2.b.2.I15.D04,Plan experiential learning activities.,0,0.00,2026-05,0.0,51.11,48.89,3.14,2026-05,0.0,78.95,21.05,2.62
+4.A.2.b.2.I15.D06,Plan educational activities.,4,0.05,2026-05,0.08,38.47,61.53,2.95,2026-05,0.01,81.01,18.99,2.49
+4.A.2.b.2.I15.D07,Develop strategies or programs for students with special needs.,0,0.00,2026-05,0.0,66.67,33.33,2.9,2026-05,,,,
+4.A.2.b.2.I15.D08,Develop educational programs.,1,0.01,2026-05,0.03,32.65,67.35,3.01,2026-05,0.0,81.55,18.45,2.67
+4.A.2.b.2.I15.D09,Develop educational or training programs.,1,0.01,2026-05,0.18,42.24,57.76,3.1,2026-05,0.02,85.88,14.12,2.64
+4.A.2.b.2.I15.D10,"Develop educational goals, standards, policies, or procedures.",0,0.00,2026-05,0.0,30.0,70.0,2.84,2026-05,,,,
+4.A.2.b.2.I16.D06,Design alternative energy systems.,0,0.00,2026-05,0.0,60.0,40.0,2.75,2026-05,,,,
+4.A.2.b.2.I17.D02,Plan programs to address community health issues.,0,0.00,2026-05,0.0,44.07,55.93,3.1,2026-05,,,,
+4.A.2.b.2.I18.D01,Prepare drawings or diagrams of products or services.,2,0.03,2026-05,0.02,37.96,62.04,3.19,2026-05,0.0,64.0,36.0,2.7
+4.A.2.b.2.I18.D02,Prepare production storyboards.,12,0.15,2026-05,0.01,47.92,52.08,2.86,2026-05,0.03,92.18,7.82,2.3
+4.A.2.b.2.I18.D03,Create graphical representations of civil structures.,0,0.00,2026-05,0.0,42.86,57.14,3.49,2026-05,,,,
+4.A.2.b.2.I18.D04,"Create images of data, locations, or products.",5,0.06,2026-05,0.01,38.83,61.17,3.03,2026-05,,,,
+4.A.2.b.2.I18.D05,Create electrical schematics.,0,0.00,2026-05,0.0,40.51,59.49,3.35,2026-05,,,,
+4.A.2.b.2.I18.D07,Create construction or installation diagrams.,0,0.00,2026-05,0.0,42.52,57.48,3.27,2026-05,,,,
+4.A.2.b.2.I18.D09,"Design layout of art or product exhibits, displays, or promotional materials.",3,0.04,2026-05,0.05,53.65,46.35,3.15,2026-05,0.03,92.26,7.74,2.42
+4.A.2.b.2.I18.D10,Create diagrams or blueprints for workpieces or products.,1,0.01,2026-05,0.01,39.73,60.27,3.11,2026-05,0.0,87.5,12.5,2.66
+4.A.2.b.2.I18.D11,Prepare maps.,0,0.00,2026-05,0.0,64.41,35.59,3.02,2026-05,,,,
+4.A.2.b.2.I18.D12,Design layouts for print publications.,3,0.04,2026-05,0.03,51.39,48.61,3.04,2026-05,0.01,84.97,15.03,2.38
+4.A.2.b.2.I18.D13,Develop diagrams or flow charts of system operation.,9,0.11,2026-05,0.15,42.97,57.03,3.09,2026-05,0.02,85.65,14.35,2.5
+4.A.2.b.2.I18.D14,Prepare graphics or other visual representations of information.,68,0.86,2026-05,1.16,37.75,62.25,3.25,2026-05,0.19,84.66,15.34,2.68
+4.A.2.b.2.I18.D15,Draw detailed or technical illustrations.,0,0.00,2026-05,0.0,60.8,39.2,3.27,2026-05,0.0,92.31,7.69,2.64
+4.A.2.b.2.I18.D16,Create graphical representations of structures or landscapes.,0,0.00,2026-05,0.02,43.47,56.53,3.32,2026-05,0.0,91.67,8.33,2.66
+4.A.2.b.2.I18.D17,Create computer-generated graphics or animation.,47,0.60,2026-05,0.05,56.63,43.37,3.47,2026-05,,,,
+4.A.2.b.2.I18.D18,Create graphical representations of mechanical equipment.,0,0.00,2026-05,0.0,54.9,45.1,3.29,2026-05,,,,
+4.A.2.b.2.I18.D19,Create maps.,0,0.00,2026-05,0.0,54.84,45.16,3.12,2026-05,0.0,94.59,5.41,2.19
+4.A.2.b.2.I18.D20,Create images or other visual displays.,75,0.95,2026-05,0.51,42.49,57.51,3.25,2026-05,0.47,82.21,17.79,2.46
+4.A.2.b.2.I18.D21,Create graphical representations of industrial production systems.,0,0.00,2026-05,0.0,31.03,68.97,3.27,2026-05,,,,
+4.A.2.b.2.I19.D03,Develop contingency plans to deal with organizational emergencies.,0,0.00,2026-05,0.0,58.54,41.46,2.91,2026-05,0.0,95.65,4.35,2.26
+4.A.2.b.2.I19.D04,Develop emergency response plans or procedures.,0,0.00,2026-05,0.01,44.3,55.7,3.11,2026-05,0.0,96.1,3.9,2.67
+4.A.2.b.2.I20.D02,Develop sustainable business strategies or practices.,0,0.00,2026-05,0.0,68.0,32.0,3.04,2026-05,,,,
+4.A.2.b.2.I21.D01,Create models of engineering designs or methods.,7,0.09,2026-05,0.02,40.04,59.96,3.08,2026-05,0.01,93.92,6.08,2.76
+4.A.2.b.2.I21.D02,Develop models of information or communications systems.,24,0.30,2026-05,0.01,40.69,59.31,3.07,2026-05,0.01,89.47,10.53,2.64
+4.A.2.b.2.I21.D03,Create physical models or prototypes.,0,0.00,2026-05,0.0,47.68,52.32,3.17,2026-05,0.0,85.05,14.95,3.26
+4.A.2.b.2.I22.D01,Analyze information obtained from news sources.,5,0.06,2026-05,0.01,38.12,61.88,2.96,2026-05,0.02,99.5,0.5,2.04
+4.A.2.b.2.I22.D02,Determine presentation subjects or content.,7,0.09,2026-05,1.79,34.17,65.83,2.8,2026-05,1.6,94.48,5.52,2.31
+4.A.2.b.2.I23.D01,Devise research or testing protocols.,23,0.29,2026-05,0.05,34.91,65.09,2.87,2026-05,0.05,96.29,3.71,2.65
+4.A.2.b.2.I23.D03,Develop methods of social or economic research.,0,0.00,2026-05,0.0,36.51,63.49,2.88,2026-05,,,,
+4.A.2.b.2.I23.D04,Design research studies to obtain scientific information.,15,0.19,2026-05,0.1,29.19,70.81,2.92,2026-05,0.01,87.94,12.06,3.07
+4.A.2.b.2.I23.D05,Plan biological research.,1,0.01,2026-05,0.0,43.75,56.25,2.94,2026-05,,,,
+4.A.2.b.2.I23.D08,Plan social sciences research.,1,0.01,2026-05,0.03,25.98,74.02,2.8,2026-05,0.0,81.63,18.37,2.29
+4.A.2.b.2.I24.D03,Design electronic or computer equipment or instrumentation.,2,0.03,2026-05,0.01,42.86,57.14,2.76,2026-05,,,,
+4.A.2.b.2.I25.D01,"Create musical compositions, arrangements or scores.",3,0.04,2026-05,0.02,43.23,56.77,3.03,2026-05,0.03,95.95,4.05,2.14
+4.A.2.b.2.I25.D05,"Develop artistic or design concepts for decoration, exhibition, or commercial purposes.",3,0.04,2026-05,0.33,34.38,65.62,3.07,2026-05,0.3,86.36,13.64,2.49
+4.A.2.b.2.I26.D01,Develop theories or models of physical phenomena.,1,0.01,2026-05,,,,,2026-05,0.0,86.49,13.51,2.63
+4.A.2.b.2.I26.D02,Develop mathematical models of environmental conditions.,0,0.00,2026-05,,,,,2026-05,0.0,88.24,11.76,2.29
+4.A.2.b.2.I26.D03,Develop scientific or mathematical models.,5,0.06,2026-05,0.08,38.54,61.46,2.96,2026-05,0.06,95.28,4.72,2.49
+4.A.2.b.2.I26.D04,Develop theories or models of social phenomena.,0,0.00,2026-05,0.01,12.56,87.44,3.05,2026-05,0.01,87.85,12.15,2.46
+4.A.2.b.2.I27.D01,Develop program goals or plans.,2,0.03,2026-05,0.01,31.38,68.62,2.87,2026-05,0.0,88.1,11.9,2.45
+4.A.2.b.2.I27.D02,Develop organizational goals or objectives.,2,0.03,2026-05,0.02,29.29,70.71,2.98,2026-05,0.0,72.07,27.93,2.75
+4.A.2.b.2.I27.D03,Develop plans for programs or services.,0,0.00,2026-05,0.07,33.08,66.92,2.96,2026-05,0.01,86.85,13.15,2.74
+4.A.2.b.3.I01.D03,Stay informed about current developments in field of specialization.,0,0.00,2026-05,0.0,24.14,75.86,2.9,2026-05,0.0,93.62,6.38,2.64
+4.A.2.b.3.I01.D05,Maintain current knowledge related to work activities.,0,0.00,2026-05,0.0,55.0,45.0,2.54,2026-05,0.0,84.09,15.91,2.49
+4.A.2.b.3.I01.D07,Update knowledge about emerging industry or technology trends.,0,0.00,2026-05,0.0,48.41,51.59,3.18,2026-05,0.0,97.64,2.36,2.96
+4.A.2.b.3.I01.D08,Maintain knowledge of current developments in area of expertise.,0,0.00,2026-05,0.0,28.21,71.79,2.73,2026-05,0.0,94.44,5.56,2.63
+4.A.2.b.3.I01.D10,Research topics in area of expertise.,1,0.01,2026-05,0.02,16.77,83.23,2.8,2026-05,0.01,88.59,11.41,2.34
+4.A.2.b.3.I01.D12,Maintain medical or professional knowledge.,0,0.00,2026-05,0.0,41.61,58.39,2.48,2026-05,0.0,82.93,17.07,2.05
+4.A.2.b.3.I01.D13,"Conduct research to inform art, designs, or other work.",0,0.00,2026-05,0.0,23.2,76.8,2.9,2026-05,0.0,90.0,10.0,2.52
+4.A.2.b.3.I01.D20,Update technical knowledge.,1,0.01,2026-05,0.0,45.0,55.0,2.81,2026-05,0.0,92.11,7.89,2.76
+4.A.2.b.4.I01.D01,Develop organizational policies or programs.,0,0.00,2026-05,0.02,40.8,59.2,3.1,2026-05,,,,
+4.A.2.b.4.I01.D02,"Develop operating strategies, plans, or procedures.",1,0.01,2026-05,0.1,44.14,55.86,2.99,2026-05,,,,
+4.A.2.b.4.I01.D03,Establish organizational guidelines or policies.,6,0.08,2026-05,0.0,46.15,53.85,2.89,2026-05,,,,
+4.A.2.b.4.I01.D04,Develop organizational methods or procedures.,2,0.03,2026-05,0.02,33.6,66.4,2.96,2026-05,,,,
+4.A.2.b.4.I03.D01,Develop procedures for data management.,1,0.01,2026-05,,,,,2026-05,0.01,78.19,21.81,3.06
+4.A.2.b.4.I03.D03,Develop information communication procedures.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.2.b.4.I03.D08,Develop guidelines for system implementation.,0,0.00,2026-05,,,,,2026-05,0.0,91.07,8.93,2.93
+4.A.2.b.4.I03.D09,Develop computer or information security policies or procedures.,2,0.03,2026-05,,,,,2026-05,0.01,91.06,8.94,2.68
+4.A.2.b.4.I03.D10,Develop data analysis or data management procedures.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.2.b.4.I03.D12,Develop new or advanced products or production methods.,0,0.00,2026-05,,,,,2026-05,0.0,90.91,9.09,3.11
+4.A.2.b.4.I03.D13,Develop procedures to evaluate organizational activities.,0,0.00,2026-05,,,,,2026-05,0.0,83.56,16.44,2.74
+4.A.2.b.4.I03.D14,Develop technical methods or processes.,7,0.09,2026-05,,,,,2026-05,0.01,78.62,21.38,3.01
+4.A.2.b.4.I03.D15,Develop testing routines or procedures.,9,0.11,2026-05,,,,,2026-05,0.01,94.58,5.42,2.71
+4.A.2.b.4.I03.D17,"Establish standards for products, processes, or procedures.",2,0.03,2026-05,,,,,2026-05,0.0,70.97,29.03,2.69
+4.A.2.b.5.I01.D04,Schedule activities or facility use.,0,0.00,2026-05,0.01,60.49,39.51,2.76,2026-05,,,,
+4.A.2.b.5.I02.D02,Arrange maintenance activities.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.2.b.5.I02.D03,Schedule instructional activities.,1,0.01,2026-05,0.0,56.76,43.24,2.92,2026-05,,,,
+4.A.2.b.5.I02.D07,Schedule operational activities.,91,1.15,2026-05,0.02,72.35,27.65,2.84,2026-05,,,,
+4.A.2.b.5.I03.D01,Schedule appointments.,37,0.47,2026-05,0.08,80.76,19.24,2.78,2026-05,0.26,96.07,3.93,2.19
+4.A.2.b.5.I03.D02,Schedule patient procedures or appointments.,3,0.04,2026-05,0.0,76.92,23.08,2.74,2026-05,0.07,98.04,1.96,2.1
+4.A.2.b.5.I03.D03,Schedule appointments with prospective customers.,10,0.13,2026-05,0.0,56.52,43.48,2.63,2026-05,0.02,99.04,0.96,1.95
+4.A.2.b.6.I01.D01,Plan special events.,2,0.03,2026-05,0.01,41.39,58.61,2.75,2026-05,0.0,89.39,10.61,2.45
+4.A.2.b.6.I01.D02,"Plan conferences, programs, or special events.",0,0.00,2026-05,0.06,37.13,62.87,2.96,2026-05,0.01,89.53,10.47,2.45
+4.A.2.b.6.I01.D05,Plan community programs or activities for the general public.,0,0.00,2026-05,0.0,53.24,46.76,3.16,2026-05,0.0,97.14,2.86,2.54
+4.A.2.b.6.I02.D02,Plan work procedures.,94,1.19,2026-05,0.03,72.35,27.65,2.78,2026-05,0.04,98.13,1.87,2.19
+4.A.2.b.6.I02.D03,Plan work operations.,28,0.36,2026-05,0.0,63.69,36.31,2.73,2026-05,0.02,98.63,1.37,2.17
+4.A.2.b.6.I02.D05,Adjust routes or speeds as necessary.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.2.b.6.I02.D07,Prepare detailed work plans.,118,1.50,2026-05,0.03,66.37,33.63,2.78,2026-05,0.02,95.52,4.48,2.28
+4.A.2.b.6.I02.D08,Develop detailed project plans.,77,0.98,2026-05,0.24,51.2,48.8,2.94,2026-05,0.11,91.68,8.32,2.59
+4.A.2.b.6.I02.D09,Plan production or operational procedures or sequences.,46,0.58,2026-05,0.01,47.87,52.13,2.86,2026-05,0.03,97.39,2.61,2.49
+4.A.3.a.1.I10.D11,"Move products, materials, or equipment between work areas.",0,0.00,2026-05,,,,,2026-05,0.0,100.0,0.0,2.77
+4.A.3.a.1.I11.D07,Maintain security.,3,0.04,2026-05,,,,,2026-05,,,,
+4.A.3.a.1.I11.D10,Enforce rules or regulations.,3,0.04,2026-05,,,,,2026-05,,,,
+4.A.3.a.1.I17.D03,"Cultivate lawns, turf, or gardens.",0,0.00,2026-05,0.0,71.43,28.57,2.43,2026-05,,,,
+4.A.3.a.2.I03.D02,Prepare foods for cooking or serving.,0,0.00,2026-05,0.0,75.22,24.78,2.48,2026-05,,,,
+4.A.3.a.2.I03.D06,Prepare hot or cold beverages.,0,0.00,2026-05,0.0,82.14,17.86,2.79,2026-05,,,,
+4.A.3.a.2.I03.D07,Cook foods.,0,0.00,2026-05,0.01,74.83,25.17,2.56,2026-05,,,,
+4.A.3.a.2.I03.D11,Prepare foods or meals.,0,0.00,2026-05,0.0,77.22,22.78,2.6,2026-05,0.0,86.67,13.33,2.24
+4.A.3.a.2.I08.D01,"Arrange artwork, products, or props.",3,0.04,2026-05,,,,,2026-05,,,,
+4.A.3.a.2.I08.D04,Decorate indoor or outdoor spaces.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.3.a.2.I08.D05,Arrange items for use or display.,5,0.06,2026-05,,,,,2026-05,,,,
+4.A.3.a.2.I09.D06,Calibrate equipment to specifications.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.3.a.2.I09.D15,Adjust vehicle components according to specifications.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.3.a.2.I10.D01,Train animals.,0,0.00,2026-05,0.0,80.95,19.05,2.86,2026-05,,,,
+4.A.3.a.2.I37.D03,Store records or related materials.,0,0.00,2026-05,0.0,100.0,0.0,3.0,2026-05,,,,
+4.A.3.a.2.I37.D06,Stock supplies or merchandise.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.3.a.3.I05.D02,Operate surveillance equipment to detect suspicious or illegal activities.,0,0.00,2026-05,,,,,2026-05,0.0,100.0,0.0,1.85
+4.A.3.a.3.I05.D03,Operate audiovisual equipment.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.3.a.3.I05.D06,Operate audio recording equipment.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.3.a.3.I06.D13,Operate industrial equipment.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.3.a.3.I10.D01,Operate communications equipment or systems.,15,0.19,2026-05,,,,,2026-05,,,,
+4.A.3.a.3.I10.D02,"Operate communications, transmissions, or broadcasting equipment.",1,0.01,2026-05,,,,,2026-05,,,,
+4.A.3.b.1.I01.D01,"Enter commands, instructions, or specifications into equipment.",13,0.16,2026-05,0.01,91.63,8.37,2.45,2026-05,0.03,97.43,2.57,1.96
+4.A.3.b.1.I01.D03,Write computer programming code.,262,3.32,2026-05,3.06,62.95,37.05,3.08,2026-05,2.78,90.33,9.67,2.88
+4.A.3.b.1.I01.D04,Program robotic equipment.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.3.b.1.I02.D01,Implement security measures for computer or information systems.,50,0.63,2026-05,0.03,77.28,22.72,2.74,2026-05,0.08,95.57,4.43,2.77
+4.A.3.b.1.I02.D02,Create electronic data backup to prevent loss of information.,6,0.08,2026-05,0.01,96.17,3.83,2.78,2026-05,0.01,99.02,0.98,1.94
+4.A.3.b.1.I03.D01,Install computer software.,56,0.71,2026-05,0.04,93.93,6.07,2.71,2026-05,0.05,96.82,3.18,3.21
+4.A.3.b.1.I03.D03,Install programs onto computer or computer-controlled equipment.,10,0.13,2026-05,,,,,2026-05,,,,
+4.A.3.b.1.I03.D04,Configure computer networks.,5,0.06,2026-05,0.03,84.89,15.11,2.62,2026-05,0.03,96.03,3.97,3.15
+4.A.3.b.1.I04.D01,Resolve computer network problems.,0,0.00,2026-05,0.0,92.68,7.32,2.59,2026-05,0.0,100.0,0.0,3.34
+4.A.3.b.1.I04.D02,Troubleshoot issues with computer applications or systems.,61,0.77,2026-05,2.89,85.73,14.27,2.77,2026-05,3.09,95.98,4.02,2.89
+4.A.3.b.1.I04.D03,Resolve computer software problems.,91,1.15,2026-05,0.45,76.88,23.12,2.82,2026-05,0.51,95.06,4.94,2.9
+4.A.3.b.1.I05.D01,Operate computers or computerized equipment.,154,1.95,2026-05,0.04,92.47,7.53,3.12,2026-05,0.16,97.6,2.4,2.23
+4.A.3.b.1.I05.D02,Operate computer systems.,279,3.54,2026-05,0.19,97.55,2.45,2.62,2026-05,1.0,99.0,1.0,1.89
+4.A.3.b.1.I06.D01,Load digital images onto computers or websites.,3,0.04,2026-05,0.0,88.42,11.58,3.19,2026-05,0.01,90.54,9.46,2.73
+4.A.3.b.1.I06.D02,Operate digital imaging equipment.,0,0.00,2026-05,0.0,88.57,11.43,2.54,2026-05,0.01,97.54,2.46,1.71
+4.A.3.b.1.I06.D03,Enter patient or treatment data into computers.,2,0.03,2026-05,0.0,85.0,15.0,3.1,2026-05,0.0,100.0,0.0,1.85
+4.A.3.b.1.I06.D04,Update website content.,0,0.00,2026-05,0.16,73.28,26.72,3.1,2026-05,0.29,82.86,17.14,2.63
+4.A.3.b.1.I06.D05,Update computer database information.,26,0.33,2026-05,0.18,86.63,13.37,3.06,2026-05,0.32,95.07,4.93,2.45
+4.A.3.b.1.I06.D06,Enter information into databases or software programs.,42,0.53,2026-05,0.52,77.48,22.52,3.11,2026-05,1.25,97.92,2.08,2.2
+4.A.3.b.1.I06.D07,Prepare data for analysis.,33,0.42,2026-05,0.27,62.29,37.71,3.1,2026-05,0.41,98.1,1.9,2.06
+4.A.3.b.1.I06.D08,Code data or other information.,15,0.19,2026-05,0.0,72.46,27.54,2.47,2026-05,0.7,99.69,0.31,1.8
+4.A.3.b.1.I06.D09,Download data.,13,0.16,2026-05,0.0,98.15,1.85,3.0,2026-05,0.0,100.0,0.0,2.43
+4.A.3.b.1.I06.D10,Enter codes or other information into computers.,0,0.00,2026-05,0.0,75.76,24.24,2.11,2026-05,0.01,98.58,1.42,1.56
+4.A.3.b.1.I06.D11,Convert data among multiple digital or analog formats.,34,0.43,2026-05,0.04,86.12,13.88,2.82,2026-05,0.02,95.11,4.89,1.93
+4.A.3.b.1.I06.D12,"Format digital documents, data, or images.",29,0.37,2026-05,1.47,55.24,44.76,3.04,2026-05,0.65,92.22,7.78,2.04
+4.A.3.b.4.I02.D03,Maintain equipment or systems to ensure proper functioning.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.3.b.4.I04.D01,Maintain computer hardware.,0,0.00,2026-05,0.0,100.0,0.0,2.83,2026-05,0.0,100.0,0.0,2.76
+4.A.3.b.4.I04.D02,Maintain computer networks to enhance performance and user access.,1,0.01,2026-05,,,,,2026-05,0.0,97.37,2.63,3.28
+4.A.3.b.4.I04.D06,Maintain computer equipment or software.,15,0.19,2026-05,0.0,93.75,6.25,2.63,2026-05,0.0,100.0,0.0,2.27
+4.A.3.b.4.I06.D05,"Repair worn, damaged, or defective mechanical parts.",0,0.00,2026-05,0.0,89.36,10.64,2.49,2026-05,,,,
+4.A.3.b.4.I07.D04,Repair non-engine automotive or vehicle components.,0,0.00,2026-05,0.0,80.0,20.0,2.35,2026-05,,,,
+4.A.3.b.6.I01.D01,Prepare financial documents.,3,0.04,2026-05,0.02,50.56,49.44,2.99,2026-05,0.01,89.54,10.46,2.52
+4.A.3.b.6.I01.D02,"Prepare financial documents, reports, or budgets.",16,0.20,2026-05,0.13,45.45,54.55,3.23,2026-05,0.02,88.53,11.47,2.97
+4.A.3.b.6.I02.D01,Prepare written decisions for legal proceedings.,0,0.00,2026-05,0.0,55.71,44.29,2.81,2026-05,,,,
+4.A.3.b.6.I02.D03,Record information about legal matters.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.3.b.6.I02.D06,Prepare investigation or incident reports.,0,0.00,2026-05,0.0,44.32,55.68,2.65,2026-05,0.0,94.44,5.56,2.22
+4.A.3.b.6.I02.D07,Document information related to legal proceedings.,0,0.00,2026-05,0.0,54.29,45.71,2.8,2026-05,0.01,100.0,0.0,1.97
+4.A.3.b.6.I03.D01,Present research results to others.,4,0.05,2026-05,0.01,46.93,53.07,2.74,2026-05,0.0,95.0,5.0,2.14
+4.A.3.b.6.I03.D02,Prepare research or technical reports.,13,0.16,2026-05,0.67,51.09,48.91,3.14,2026-05,0.2,94.75,5.25,2.56
+4.A.3.b.6.I03.D03,Prepare research reports.,23,0.29,2026-05,0.07,61.3,38.7,3.23,2026-05,0.02,95.62,4.38,2.55
+4.A.3.b.6.I03.D04,Prepare scientific or technical reports or presentations.,6,0.08,2026-05,0.11,42.85,57.15,3.15,2026-05,0.02,92.41,7.59,2.49
+4.A.3.b.6.I03.D05,Prepare analytical reports.,17,0.22,2026-05,0.36,56.91,43.09,3.24,2026-05,0.54,97.42,2.58,2.25
+4.A.3.b.6.I03.D06,Write reports or evaluations.,8,0.10,2026-05,0.14,46.05,53.95,2.74,2026-05,0.15,96.94,3.06,2.16
+4.A.3.b.6.I03.D07,Prepare research or technical reports on environmental issues.,0,0.00,2026-05,0.0,57.69,42.31,3.01,2026-05,,,,
+4.A.3.b.6.I03.D08,Prepare technical or operational reports.,2,0.03,2026-05,0.12,48.7,51.3,3.13,2026-05,0.07,96.36,3.64,2.28
+4.A.3.b.6.I03.D09,Prepare technical reports for internal use.,0,0.00,2026-05,0.01,60.06,39.94,3.06,2026-05,0.02,96.34,3.66,2.38
+4.A.3.b.6.I05.D01,Record images needed to address work issues.,8,0.10,2026-05,,,,,2026-05,,,,
+4.A.3.b.6.I05.D03,"Document events or evidence, using photographic or audiovisual equipment.",4,0.05,2026-05,,,,,2026-05,,,,
+4.A.3.b.6.I06.D02,Document client health or progress.,0,0.00,2026-05,0.02,51.74,48.26,2.65,2026-05,,,,
+4.A.3.b.6.I06.D03,Prepare medical reports or documents.,3,0.04,2026-05,,,,,2026-05,0.02,95.09,4.91,2.08
+4.A.3.b.6.I06.D04,Prepare reports summarizing patient diagnostic or care activities.,1,0.01,2026-05,0.05,48.68,51.32,2.76,2026-05,0.04,97.73,2.27,2.11
+4.A.3.b.6.I07.D01,Develop proposals for current or prospective customers.,5,0.06,2026-05,0.05,35.06,64.94,3.02,2026-05,0.01,82.95,17.05,2.6
+4.A.3.b.6.I07.D02,Write grant proposals.,1,0.01,2026-05,0.01,25.51,74.49,2.89,2026-05,,,,
+4.A.3.b.6.I07.D03,Prepare proposal documents.,4,0.05,2026-05,0.05,37.08,62.92,2.94,2026-05,0.0,78.23,21.77,2.62
+4.A.3.b.6.I07.D04,Prepare proposals or grant applications to obtain project funding.,1,0.01,2026-05,0.0,18.84,81.16,2.97,2026-05,,,,
+4.A.3.b.6.I07.D05,Prepare proposal documents or grant applications.,1,0.01,2026-05,0.02,32.44,67.56,2.99,2026-05,0.0,87.5,12.5,2.76
+4.A.3.b.6.I08.D01,Record details of deliveries or shipments.,0,0.00,2026-05,,,,,2026-05,0.0,100.0,0.0,1.96
+4.A.3.b.6.I08.D02,Document operational procedures.,5,0.06,2026-05,0.03,66.64,33.36,3.01,2026-05,0.02,85.32,14.68,2.76
+4.A.3.b.6.I08.D03,Record operational or production data.,4,0.05,2026-05,0.07,88.97,11.03,3.01,2026-05,0.07,97.98,2.02,2.3
+4.A.3.b.6.I08.D05,Maintain operational records.,19,0.24,2026-05,0.04,94.32,5.68,2.95,2026-05,0.06,98.94,1.06,2.44
+4.A.3.b.6.I08.D06,Maintain client information or service records.,5,0.06,2026-05,0.05,75.87,24.13,2.91,2026-05,0.16,96.52,3.48,2.3
+4.A.3.b.6.I08.D07,Maintain inventory records.,0,0.00,2026-05,0.0,62.61,37.39,2.9,2026-05,0.0,80.65,19.35,2.39
+4.A.3.b.6.I08.D09,"Maintain records, documents, or other files.",104,1.32,2026-05,0.07,82.34,17.66,2.95,2026-05,0.06,95.5,4.5,2.67
+4.A.3.b.6.I08.D10,Maintain personnel records.,2,0.03,2026-05,0.0,53.57,46.43,2.9,2026-05,,,,
+4.A.3.b.6.I08.D11,Document operational activities.,23,0.29,2026-05,0.27,88.54,11.46,3.29,2026-05,0.29,97.5,2.5,2.6
+4.A.3.b.6.I08.D12,Maintain student records.,0,0.00,2026-05,0.0,67.5,32.5,3.07,2026-05,,,,
+4.A.3.b.6.I08.D13,"Record information about parts, materials or repair procedures.",0,0.00,2026-05,,,,,2026-05,0.0,94.44,5.56,2.16
+4.A.3.b.6.I08.D14,Maintain data in information systems or databases.,55,0.70,2026-05,0.09,84.32,15.68,3.17,2026-05,0.14,96.76,3.24,2.59
+4.A.3.b.6.I08.D15,Maintain records of customer accounts.,2,0.03,2026-05,0.0,84.55,15.45,2.96,2026-05,0.01,97.45,2.55,2.56
+4.A.3.b.6.I08.D16,Transcribe spoken or written information.,7,0.09,2026-05,0.02,90.11,9.89,2.22,2026-05,0.03,99.37,0.63,1.43
+4.A.3.b.6.I08.D17,Document work hours or activities.,2,0.03,2026-05,0.01,69.4,30.6,2.78,2026-05,0.01,94.57,5.43,2.34
+4.A.3.b.6.I08.D18,Record research or operational data.,12,0.15,2026-05,0.03,91.93,8.07,3.4,2026-05,0.04,98.41,1.59,2.75
+4.A.3.b.6.I08.D20,Record shipping information.,0,0.00,2026-05,,,,,2026-05,0.0,100.0,0.0,2.04
+4.A.3.b.6.I08.D21,Maintain operational records or records systems.,3,0.04,2026-05,0.01,90.41,9.59,2.99,2026-05,0.01,98.48,1.52,2.54
+4.A.3.b.6.I08.D22,Record service or repair activities.,1,0.01,2026-05,,,,,2026-05,0.0,97.44,2.56,2.1
+4.A.3.b.6.I08.D25,Maintain call records.,2,0.03,2026-05,,,,,2026-05,0.0,100.0,0.0,1.83
+4.A.3.b.6.I08.D26,Record personnel information.,0,0.00,2026-05,0.0,81.25,18.75,2.56,2026-05,0.0,98.0,2.0,2.12
+4.A.3.b.6.I08.D27,Record operational or environmental data.,0,0.00,2026-05,0.02,96.66,3.34,3.06,2026-05,0.03,99.8,0.2,2.35
+4.A.3.b.6.I08.D28,Maintain logs of production activities.,2,0.03,2026-05,,,,,2026-05,,,,
+4.A.3.b.6.I08.D29,Record information from meetings or other formal proceedings.,4,0.05,2026-05,0.01,69.23,30.77,2.85,2026-05,0.02,99.06,0.94,2.08
+4.A.3.b.6.I08.D30,Document organizational or operational procedures.,1,0.01,2026-05,0.01,56.22,43.78,3.02,2026-05,0.0,88.16,11.84,2.83
+4.A.3.b.6.I08.D31,Record production information.,0,0.00,2026-05,0.0,73.33,26.67,2.74,2026-05,0.0,92.31,7.69,2.11
+4.A.3.b.6.I09.D01,Prepare procedural documents.,14,0.18,2026-05,0.09,54.03,45.97,3.07,2026-05,0.02,89.38,10.62,2.55
+4.A.3.b.6.I09.D02,Document technical design details.,14,0.18,2026-05,0.08,46.23,53.77,3.12,2026-05,0.04,91.17,8.83,2.41
+4.A.3.b.6.I09.D03,Document network-related activities or tasks.,0,0.00,2026-05,,,,,2026-05,0.0,100.0,0.0,2.65
+4.A.3.b.6.I09.D04,Document technical specifications or requirements.,16,0.20,2026-05,0.08,49.4,50.6,3.02,2026-05,0.07,95.9,4.1,2.32
+4.A.3.b.6.I09.D05,Document design or development procedures.,7,0.09,2026-05,0.1,61.92,38.08,3.07,2026-05,0.07,89.34,10.66,2.72
+4.A.3.b.6.I09.D06,Document test results.,6,0.08,2026-05,0.01,66.0,34.0,3.12,2026-05,0.03,98.5,1.5,2.39
+4.A.3.b.6.I09.D07,Document design or operational test results.,0,0.00,2026-05,,,,,2026-05,0.01,98.58,1.42,2.34
+4.A.3.b.6.I10.D01,Record sales or transactions data.,5,0.06,2026-05,0.0,68.15,31.85,2.97,2026-05,0.01,98.19,1.81,2.23
+4.A.3.b.6.I10.D02,Maintain records of sales or other business transactions.,5,0.06,2026-05,0.0,66.9,33.1,3.07,2026-05,0.0,95.35,4.65,2.65
+4.A.3.b.6.I10.D03,Maintain financial or account records.,10,0.13,2026-05,0.02,67.46,32.54,3.14,2026-05,0.01,96.79,3.21,2.63
+4.A.3.b.6.I11.D01,Maintain client records.,0,0.00,2026-05,0.01,66.06,33.94,2.86,2026-05,0.01,95.05,4.95,2.2
+4.A.3.b.6.I11.D03,Record vital statistics or other health information.,2,0.03,2026-05,0.0,92.98,7.02,2.44,2026-05,0.0,97.64,2.36,2.25
+4.A.3.b.6.I11.D04,Record patient medical histories.,0,0.00,2026-05,0.0,62.26,37.74,2.62,2026-05,0.01,99.04,0.96,1.98
+4.A.3.b.6.I11.D05,Maintain medical records.,0,0.00,2026-05,0.0,71.11,28.89,3.13,2026-05,0.01,98.64,1.36,1.97
+4.A.3.b.6.I12.D01,Document lesson plans.,0,0.00,2026-05,0.01,61.61,38.39,3.03,2026-05,,,,
+4.A.3.b.6.I12.D02,Organize informational materials.,10,0.13,2026-05,0.01,67.87,32.13,2.91,2026-05,0.01,98.47,1.53,2.18
+4.A.3.b.6.I12.D03,Create technology-based learning materials.,1,0.01,2026-05,0.06,62.12,37.88,3.41,2026-05,0.02,93.7,6.3,2.39
+4.A.3.b.6.I12.D04,Modify teaching methods or materials to accommodate student needs.,1,0.01,2026-05,,,,,2026-05,0.0,91.13,8.87,2.14
+4.A.3.b.6.I12.D05,Write informational material.,24,0.30,2026-05,1.46,42.65,57.35,2.83,2026-05,0.68,95.77,4.23,2.17
+4.A.3.b.6.I12.D07,Prepare informational or reference materials.,30,0.38,2026-05,0.17,47.75,52.25,3.06,2026-05,0.04,92.86,7.14,2.36
+4.A.3.b.6.I12.D08,Prepare instruction manuals.,0,0.00,2026-05,0.03,63.16,36.84,3.13,2026-05,0.0,91.28,8.72,2.64
+4.A.3.b.6.I12.D09,Develop instructional materials.,3,0.04,2026-05,2.16,52.77,47.23,3.14,2026-05,0.43,93.47,6.53,2.35
+4.A.3.b.6.I12.D10,Develop training materials.,1,0.01,2026-05,0.2,50.12,49.88,3.18,2026-05,0.04,94.0,6.0,2.29
+4.A.3.b.6.I13.D01,Prepare sales or other contracts.,0,0.00,2026-05,0.01,40.74,59.26,3.02,2026-05,0.0,86.0,14.0,2.4
+4.A.3.b.6.I13.D02,Prepare contracts or other transaction documents.,6,0.08,2026-05,0.06,37.6,62.4,2.94,2026-05,0.01,80.0,20.0,2.4
+4.A.3.b.6.I13.D03,Prepare documentation for permits or licenses.,0,0.00,2026-05,0.0,53.85,46.15,3.04,2026-05,0.0,82.76,17.24,2.45
+4.A.3.b.6.I13.D04,Prepare forms or applications.,11,0.14,2026-05,0.01,59.86,40.14,2.88,2026-05,0.0,95.35,4.65,2.67
+4.A.3.b.6.I13.D05,"Prepare documentation for contracts, transactions, or regulatory compliance.",2,0.03,2026-05,0.02,44.87,55.13,2.94,2026-05,0.01,93.1,6.9,2.35
+4.A.3.b.6.I13.D06,"Prepare contracts, disclosures, or applications.",0,0.00,2026-05,0.01,51.92,48.08,3.03,2026-05,0.0,88.57,11.43,2.36
+4.A.3.b.6.I14.D01,Prepare legal or investigatory documentation.,2,0.03,2026-05,0.02,39.8,60.2,2.83,2026-05,0.0,76.7,23.3,2.05
+4.A.3.b.6.I14.D02,Prepare reports related to compliance matters.,2,0.03,2026-05,0.0,56.82,43.18,3.07,2026-05,0.0,97.56,2.44,2.46
+4.A.3.b.6.I14.D04,Maintain regulatory or compliance documentation.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.3.b.6.I14.D05,Prepare regulatory or compliance documentation.,6,0.08,2026-05,0.01,50.98,49.02,3.01,2026-05,0.0,85.31,14.69,2.17
+4.A.3.b.6.I14.D06,Prepare information or documentation related to legal or regulatory matters.,3,0.04,2026-05,0.01,43.19,56.81,2.84,2026-05,0.0,86.15,13.85,2.11
+4.A.3.b.6.I14.D07,Complete documentation required by programs or regulations.,0,0.00,2026-05,0.0,61.11,38.89,2.94,2026-05,,,,
+4.A.3.b.6.I14.D08,Document legal or regulatory information.,1,0.01,2026-05,0.0,41.38,58.62,2.76,2026-05,0.0,96.67,3.33,1.87
+4.A.3.b.6.I14.D09,Prepare legal documents.,4,0.05,2026-05,0.38,38.46,61.54,2.94,2026-05,0.05,72.76,27.24,2.11
+4.A.3.b.6.I15.D01,Prepare operational reports or records.,28,0.36,2026-05,0.05,58.72,41.28,3.02,2026-05,0.05,97.55,2.45,2.15
+4.A.3.b.6.I15.D02,Prepare reports detailing student activities or performance.,0,0.00,2026-05,0.01,40.97,59.03,2.66,2026-05,0.0,86.75,13.25,2.18
+4.A.3.b.6.I15.D03,Prepare accident or incident reports.,6,0.08,2026-05,0.0,52.83,47.17,2.77,2026-05,0.0,96.23,3.77,2.35
+4.A.3.b.6.I15.D04,Prepare operational reports.,36,0.46,2026-05,0.19,74.05,25.95,3.19,2026-05,0.12,97.55,2.45,2.27
+4.A.3.b.6.I15.D05,Write operational reports.,2,0.03,2026-05,0.01,53.37,46.63,2.65,2026-05,0.01,97.3,2.7,2.02
+4.A.3.b.6.I15.D06,Prepare operational progress or status reports.,45,0.57,2026-05,0.19,85.51,14.49,3.2,2026-05,0.22,98.11,1.89,2.34
+4.A.3.b.6.I16.D01,"Write articles, books or other original materials in area of expertise.",20,0.25,2026-05,0.74,44.08,55.92,2.89,2026-05,0.2,94.76,5.24,2.36
+4.A.3.b.6.I16.D02,Write material for artistic or entertainment purposes.,22,0.28,2026-05,1.54,37.07,62.93,2.83,2026-05,1.08,93.83,6.17,2.31
+4.A.3.b.6.I16.D03,Write advertising or promotional material.,13,0.16,2026-05,1.2,35.52,64.48,2.67,2026-05,0.91,96.43,3.57,2.13
+4.A.4.a.1.I01.D01,Present work to clients for approval.,0,0.00,2026-05,0.03,36.42,63.58,2.78,2026-05,,,,
+4.A.4.a.1.I01.D02,Explain use of products or services.,8,0.10,2026-05,0.11,24.51,75.49,2.48,2026-05,0.02,70.54,29.46,2.17
+4.A.4.a.1.I01.D03,Discuss goods or services information with customers or patrons.,1,0.01,2026-05,0.16,36.66,63.34,2.56,2026-05,0.07,94.59,5.41,2.06
+4.A.4.a.1.I01.D04,"Explain engineering drawings, specifications, or other technical information.",8,0.10,2026-05,0.21,22.01,77.99,2.54,2026-05,0.1,94.07,5.93,2.06
+4.A.4.a.1.I01.D05,Explain technical product or service information to customers.,0,0.00,2026-05,0.78,20.12,79.88,2.46,2026-05,0.17,75.88,24.12,2.16
+4.A.4.a.1.I01.D06,Provide information about landscaping services or costs.,0,0.00,2026-05,0.0,51.61,48.39,2.58,2026-05,,,,
+4.A.4.a.1.I02.D01,Inform others about laws or regulations.,0,0.00,2026-05,0.05,28.29,71.71,2.42,2026-05,0.01,88.75,11.25,2.1
+4.A.4.a.1.I02.D02,"Inform the public about policies, services or procedures.",0,0.00,2026-05,0.01,46.73,53.27,2.46,2026-05,0.0,89.51,10.49,2.12
+4.A.4.a.1.I02.D03,Communicate organizational policies and procedures.,1,0.01,2026-05,0.01,46.38,53.62,2.53,2026-05,0.01,77.94,22.06,2.21
+4.A.4.a.1.I02.D04,"Explain regulations, policies, or procedures.",5,0.06,2026-05,0.55,31.49,68.51,2.35,2026-05,0.14,78.5,21.5,2.09
+4.A.4.a.1.I02.D05,Communicate organizational information to customers or other stakeholders.,1,0.01,2026-05,0.02,48.9,51.1,2.49,2026-05,0.04,97.32,2.68,1.81
+4.A.4.a.1.I02.D06,"Communicate with clients about products, procedures, and policies.",0,0.00,2026-05,0.01,42.01,57.99,2.38,2026-05,0.01,87.28,12.72,2.06
+4.A.4.a.1.I03.D01,Translate information for others.,13,0.16,2026-05,0.94,63.78,36.22,2.25,2026-05,1.1,98.87,1.13,1.78
+4.A.4.a.1.I03.D02,Interpret cultural or religious information for others.,0,0.00,2026-05,0.05,25.0,75.0,2.88,2026-05,0.01,83.55,16.45,2.2
+4.A.4.a.1.I04.D01,Educate clients on financial planning topics.,0,0.00,2026-05,0.02,9.64,90.36,2.72,2026-05,0.0,57.75,42.25,2.26
+4.A.4.a.1.I04.D02,Interpret financial information for others.,2,0.03,2026-05,0.14,32.93,67.07,2.48,2026-05,0.08,95.21,4.79,2.04
+4.A.4.a.1.I04.D03,Explain financial information to customers.,0,0.00,2026-05,0.05,20.25,79.75,2.35,2026-05,0.01,76.4,23.6,2.12
+4.A.4.a.1.I05.D01,Communicate detailed medical information to patients or family members.,0,0.00,2026-05,0.03,37.65,62.35,2.62,2026-05,0.0,92.78,7.22,2.15
+4.A.4.a.1.I05.D03,Confer with clients to discuss treatment plans or progress.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.4.a.1.I05.D04,Explain technical medical information to patients.,0,0.00,2026-05,0.16,24.76,75.24,2.5,2026-05,0.01,66.05,33.95,2.14
+4.A.4.a.1.I05.D05,Explain medical procedures or test results to patients or family members.,0,0.00,2026-05,0.07,34.87,65.13,2.47,2026-05,0.0,82.84,17.16,2.1
+4.A.4.a.2.I02.D01,Collaborate on research activities with scientists or technical specialists.,0,0.00,2026-05,0.0,12.5,87.5,2.33,2026-05,,,,
+4.A.4.a.2.I03.D01,Communicate with other workers to coordinate activities.,12,0.15,2026-05,0.0,38.89,61.11,2.25,2026-05,,,,
+4.A.4.a.2.I03.D02,Provide information to coworkers.,14,0.18,2026-05,0.02,56.9,43.1,2.3,2026-05,0.04,94.54,5.46,2.22
+4.A.4.a.2.I03.D04,Meet with coworkers to communicate work orders or plans.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.4.a.2.I03.D05,Discuss problems or issues with supervisors.,1,0.01,2026-05,,,,,2026-05,0.0,97.14,2.86,2.1
+4.A.4.a.2.I03.D09,Liaise between departments or other groups to improve function or communication.,5,0.06,2026-05,,,,,2026-05,,,,
+4.A.4.a.2.I03.D10,Report information to managers or other personnel.,13,0.16,2026-05,0.02,79.09,20.91,2.88,2026-05,0.08,98.36,1.64,2.53
+4.A.4.a.2.I03.D11,Relay information between personnel.,8,0.10,2026-05,0.01,93.47,6.53,2.41,2026-05,0.04,98.61,1.39,2.23
+4.A.4.a.2.I03.D13,Confer with managers to make operational decisions.,0,0.00,2026-05,,,,,2026-05,0.0,93.75,6.25,2.35
+4.A.4.a.2.I03.D14,Confer with organizational members to accomplish work activities.,0,0.00,2026-05,0.0,60.0,40.0,2.53,2026-05,0.01,96.73,3.27,2.5
+4.A.4.a.2.I03.D15,Confer with coworkers to coordinate work activities.,10,0.13,2026-05,0.0,60.0,40.0,2.45,2026-05,0.03,98.49,1.51,2.24
+4.A.4.a.2.I03.D18,Confer with others to conduct or arrange operational activities.,0,0.00,2026-05,,,,,2026-05,0.0,100.0,0.0,2.19
+4.A.4.a.2.I03.D19,Receive information or instructions for performing work assignments.,4,0.05,2026-05,0.0,77.27,22.73,1.63,2026-05,0.0,93.55,6.45,1.99
+4.A.4.a.2.I03.D20,Exchange information with colleagues.,18,0.23,2026-05,0.0,70.23,29.77,2.28,2026-05,0.05,98.62,1.38,2.56
+4.A.4.a.2.I04.D01,Confer with others to resolve production problems or equipment malfunctions.,0,0.00,2026-05,,,,,2026-05,0.0,100.0,0.0,2.08
+4.A.4.a.2.I04.D02,Confer with other personnel to resolve design or operational problems.,1,0.01,2026-05,0.0,86.49,13.51,2.47,2026-05,0.0,96.08,3.92,2.33
+4.A.4.a.2.I04.D03,Collaborate with others to resolve information technology issues.,6,0.08,2026-05,0.0,89.81,10.19,2.58,2026-05,0.01,96.97,3.03,2.74
+4.A.4.a.2.I04.D04,Communicate with management or other staff to resolve problems.,3,0.04,2026-05,0.0,65.38,34.62,2.62,2026-05,0.0,97.87,2.13,2.41
+4.A.4.a.2.I04.D05,Collaborate with technical specialists to resolve design or development problems.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.4.a.2.I06.D05,"Discuss business strategies, practices, or policies with managers.",0,0.00,2026-05,,,,,2026-05,0.0,100.0,0.0,2.24
+4.A.4.a.2.I08.D01,Communicate situation details to appropriate personnel.,15,0.19,2026-05,,,,,2026-05,0.01,99.49,0.51,2.4
+4.A.4.a.2.I08.D02,Notify others of equipment repair or maintenance needs.,0,0.00,2026-05,0.0,,,2.31,2026-05,0.0,100.0,0.0,2.13
+4.A.4.a.2.I08.D04,Notify others of equipment problems.,1,0.01,2026-05,0.0,91.67,8.33,2.67,2026-05,0.01,100.0,0.0,2.23
+4.A.4.a.2.I08.D06,Relay information about incidents or emergencies to personnel using phones or two-way radios.,0,0.00,2026-05,,,,,2026-05,0.0,100.0,0.0,1.85
+4.A.4.a.2.I08.D07,"Notify others of emergencies, problems, or hazards.",12,0.15,2026-05,0.0,100.0,0.0,2.69,2026-05,0.03,99.91,0.09,2.24
+4.A.4.a.2.I08.D08,Report maintenance or equipment problems to appropriate personnel.,0,0.00,2026-05,,,,,2026-05,0.0,100.0,0.0,2.25
+4.A.4.a.2.I08.D09,Warn individuals about rule violations or safety concerns.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.4.a.2.I09.D01,Collaborate with others to determine production details.,0,0.00,2026-05,0.0,21.74,78.26,2.52,2026-05,0.0,77.27,22.73,2.25
+4.A.4.a.2.I09.D02,Discuss production content and progress with others.,0,0.00,2026-05,0.0,25.0,75.0,2.52,2026-05,0.01,95.77,4.23,2.21
+4.A.4.a.2.I09.D05,Collaborate with others to determine technical details of productions.,0,0.00,2026-05,0.0,45.1,54.9,2.42,2026-05,0.0,73.33,26.67,2.28
+4.A.4.a.2.I09.D06,Discuss design or technical features of products or services with technical personnel.,1,0.01,2026-05,0.0,31.78,68.22,2.5,2026-05,0.0,93.96,6.04,2.08
+4.A.4.a.2.I09.D07,Collaborate with others to determine design specifications or details.,1,0.01,2026-05,0.01,47.53,52.47,2.56,2026-05,0.0,78.43,21.57,2.5
+4.A.4.a.2.I09.D09,Communicate project information to others.,5,0.06,2026-05,0.07,48.27,51.73,2.53,2026-05,0.04,88.56,11.44,2.36
+4.A.4.a.2.I11.D04,Coordinate with external parties to exchange information.,7,0.09,2026-05,,,,,2026-05,0.0,98.36,1.64,2.13
+4.A.4.a.2.I11.D06,Coordinate operational activities with external stakeholders.,1,0.01,2026-05,,,,,2026-05,0.0,98.0,2.0,2.17
+4.A.4.a.2.I11.D07,"Coordinate activities with suppliers, contractors, clients, or other departments.",7,0.09,2026-05,0.0,,,2.19,2026-05,0.01,97.54,2.46,2.39
+4.A.4.a.2.I13.D01,Discuss service options or needs with clients.,0,0.00,2026-05,0.01,53.08,46.92,2.56,2026-05,0.0,87.14,12.86,2.08
+4.A.4.a.2.I13.D02,Confer with clients to exchange information.,2,0.03,2026-05,0.04,34.14,65.86,2.34,2026-05,0.02,88.82,11.18,2.11
+4.A.4.a.2.I13.D03,Confer with clients to determine needs.,10,0.13,2026-05,0.11,53.74,46.26,2.6,2026-05,0.08,88.4,11.6,2.13
+4.A.4.a.2.I13.D04,Confer with customers or users to assess problems.,0,0.00,2026-05,0.01,75.29,24.71,2.43,2026-05,0.02,94.35,5.65,2.01
+4.A.4.a.2.I13.D05,Confer with customers or designers to determine order specifications.,0,0.00,2026-05,0.0,54.17,45.83,2.42,2026-05,0.0,89.66,10.34,1.97
+4.A.4.a.2.I13.D06,Discuss designs or plans with clients.,0,0.00,2026-05,0.02,29.79,70.21,2.58,2026-05,0.01,69.59,30.41,2.25
+4.A.4.a.3.I02.D01,Communicate health and wellness information to the public.,0,0.00,2026-05,,,,,2026-05,0.0,78.05,21.95,2.2
+4.A.4.a.3.I02.D03,Present information to the public.,1,0.01,2026-05,,,,,2026-05,0.01,94.92,5.08,2.36
+4.A.4.a.3.I02.D04,Provide educational information to the public.,0,0.00,2026-05,,,,,2026-05,0.0,56.52,43.48,2.47
+4.A.4.a.3.I02.D05,Provide technical information or assistance to public.,2,0.03,2026-05,,,,,2026-05,0.06,69.13,30.87,2.27
+4.A.4.a.3.I02.D08,Provide information to the general public.,3,0.04,2026-05,,,,,2026-05,0.05,74.68,25.32,2.34
+4.A.4.a.3.I02.D10,"Inform viewers, listeners, or audiences.",1,0.01,2026-05,,,,,2026-05,0.02,99.54,0.46,2.1
+4.A.4.a.3.I03.D01,Present food or beverage information or menus to customers.,0,0.00,2026-05,,,,,2026-05,0.0,90.91,9.09,2.0
+4.A.4.a.3.I03.D02,Present business-related information to audiences.,1,0.01,2026-05,0.04,45.72,54.28,2.77,2026-05,0.06,97.52,2.48,2.26
+4.A.4.a.3.I03.D03,Provide attraction or event information to patrons.,2,0.03,2026-05,0.01,72.47,27.53,2.89,2026-05,0.0,95.71,4.29,2.16
+4.A.4.a.3.I03.D04,Discuss account status or activity with customers or patrons.,7,0.09,2026-05,,,,,2026-05,0.01,97.92,2.08,1.93
+4.A.4.a.3.I03.D05,Provide customer service to clients or users.,30,0.38,2026-05,0.16,55.9,44.1,2.49,2026-05,0.53,95.96,4.04,2.17
+4.A.4.a.3.I03.D06,Inform individuals or organizations of status or findings.,13,0.16,2026-05,0.04,69.84,30.16,2.8,2026-05,0.1,98.65,1.35,2.36
+4.A.4.a.3.I03.D07,Provide notifications to customers or patrons.,9,0.11,2026-05,0.02,90.35,9.65,2.1,2026-05,0.08,98.78,1.22,2.06
+4.A.4.a.3.I03.D08,Provide customers with general information or assistance.,12,0.15,2026-05,0.58,47.93,52.07,2.56,2026-05,0.29,87.57,12.43,2.22
+4.A.4.a.3.I03.D09,"Provide basic information to guests, visitors, or clients.",2,0.03,2026-05,0.35,42.25,57.75,2.45,2026-05,0.29,92.93,7.07,2.02
+4.A.4.a.3.I03.D10,Provide patrons with directions to locales or attractions.,0,0.00,2026-05,0.01,78.02,21.98,2.78,2026-05,0.0,92.86,7.14,2.27
+4.A.4.a.3.I03.D11,Answer telephones to direct calls or provide information.,9,0.11,2026-05,0.0,82.35,17.65,2.32,2026-05,0.05,99.61,0.39,1.81
+4.A.4.a.3.I03.D12,Provide transportation information to passengers or customers.,2,0.03,2026-05,0.05,71.97,28.03,2.41,2026-05,0.01,92.0,8.0,2.13
+4.A.4.a.4.I01.D02,Develop business relationships.,0,0.00,2026-05,,,,,2026-05,0.0,98.68,1.32,2.19
+4.A.4.a.4.I01.D03,Develop working relationships with others to facilitate program activities.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.4.a.4.I01.D04,Establish interpersonal business relationships to facilitate work activities.,0,0.00,2026-05,0.01,57.69,42.31,2.63,2026-05,0.04,95.18,4.82,2.21
+4.A.4.a.4.I01.D05,Develop professional relationships or networks.,2,0.03,2026-05,0.0,55.56,44.44,2.94,2026-05,0.0,100.0,0.0,2.52
+4.A.4.a.5.I01.D01,Refer customers to appropriate personnel.,2,0.03,2026-05,0.0,94.61,5.39,2.34,2026-05,0.07,98.47,1.53,1.97
+4.A.4.a.5.I01.D02,Refer patients to other healthcare practitioners or health resources.,0,0.00,2026-05,0.03,63.29,36.71,2.75,2026-05,0.01,89.14,10.86,2.42
+4.A.4.a.5.I01.D03,Help clients get needed services or resources.,1,0.01,2026-05,0.0,76.65,23.35,2.56,2026-05,0.0,85.34,14.66,2.27
+4.A.4.a.5.I01.D05,Refer individuals to educational or work programs.,0,0.00,2026-05,0.0,76.92,23.08,2.91,2026-05,,,,
+4.A.4.a.5.I01.D06,Refer clients to community or social service programs.,0,0.00,2026-05,0.01,66.77,33.23,2.94,2026-05,0.01,89.27,10.73,2.43
+4.A.4.a.5.I02.D01,Treat patients using psychological therapies.,0,0.00,2026-05,,,,,2026-05,0.0,90.2,9.8,2.51
+4.A.4.a.5.I03.D05,Provide basic health care services.,0,0.00,2026-05,0.0,91.06,8.94,2.56,2026-05,0.0,100.0,0.0,2.24
+4.A.4.a.5.I04.D02,Care for animals.,0,0.00,2026-05,0.0,66.04,33.96,2.45,2026-05,,,,
+4.A.4.a.5.I04.D04,Provide care for animals.,0,0.00,2026-05,0.01,62.4,37.6,2.54,2026-05,,,,
+4.A.4.a.5.I07.D01,Provide first aid or rescue assistance in emergencies.,0,0.00,2026-05,0.0,94.44,5.56,2.66,2026-05,,,,
+4.A.4.a.5.I08.D01,Assist individuals with paperwork.,1,0.01,2026-05,0.01,73.36,26.64,2.39,2026-05,0.01,98.95,1.05,2.4
+4.A.4.a.5.I09.D09,Assist patients with daily activities.,0,0.00,2026-05,,,,,2026-05,0.0,95.83,4.17,2.17
+4.A.4.a.5.I10.D02,"Greet customers, patrons, or visitors.",0,0.00,2026-05,0.04,100.0,0.0,2.19,2026-05,0.1,98.04,1.96,1.98
+4.A.4.a.5.I10.D03,Assist customers to ensure comfort or safety.,0,0.00,2026-05,,,,,2026-05,0.0,95.65,4.35,2.29
+4.A.4.a.5.I10.D05,"Make travel, accommodations, or entertainment arrangements for others.",1,0.01,2026-05,0.0,57.79,42.21,2.9,2026-05,0.01,98.58,1.42,2.45
+4.A.4.a.5.I10.D09,Arrange services or reservations for patrons.,1,0.01,2026-05,0.0,80.0,20.0,2.75,2026-05,0.01,94.95,5.05,2.47
+4.A.4.a.5.I10.D10,Assist customers with product selection.,0,0.00,2026-05,,,,,2026-05,0.0,100.0,0.0,2.46
+4.A.4.a.6.I02.D05,Sell products or services.,12,0.15,2026-05,,,,,2026-05,,,,
+4.A.4.a.6.I03.D01,Perform marketing activities.,4,0.05,2026-05,0.0,77.5,22.5,3.35,2026-05,0.0,98.86,1.14,2.55
+4.A.4.a.6.I03.D02,Demonstrate products to consumers.,1,0.01,2026-05,,,,,2026-05,0.0,97.37,2.63,1.96
+4.A.4.a.6.I03.D04,"Market products, services, or events.",2,0.03,2026-05,0.0,86.16,13.84,3.09,2026-05,0.01,98.41,1.59,2.64
+4.A.4.a.6.I03.D05,Contact current or potential customers to promote products or services.,17,0.22,2026-05,0.03,69.22,30.78,2.94,2026-05,0.34,98.85,1.15,2.11
+4.A.4.a.6.I03.D07,Deliver promotional presentations to current or prospective customers.,2,0.03,2026-05,0.01,53.72,46.28,2.66,2026-05,0.1,98.21,1.79,2.02
+4.A.4.a.6.I03.D10,"Promote products, activities, or organizations.",0,0.00,2026-05,0.0,74.24,25.76,3.12,2026-05,0.02,98.32,1.68,2.25
+4.A.4.a.6.I03.D12,"Promote products, services, or programs.",4,0.05,2026-05,0.01,69.15,30.85,2.95,2026-05,0.04,96.76,3.24,2.13
+4.A.4.a.7.I02.D01,Negotiate sales or lease agreements for products or services.,0,0.00,2026-05,0.0,,,2.4,2026-05,,,,
+4.A.4.a.7.I02.D05,Negotiate purchases or contracts.,0,0.00,2026-05,,,,,2026-05,0.0,100.0,0.0,3.04
+4.A.4.a.7.I02.D06,Negotiate financial arrangements.,0,0.00,2026-05,,,,,2026-05,0.0,96.59,3.41,2.2
+4.A.4.a.7.I02.D07,Negotiate prices or other sales terms.,1,0.01,2026-05,0.01,46.08,53.92,2.41,2026-05,0.02,98.82,1.18,2.71
+4.A.4.a.7.I02.D09,Negotiate agreements to resolve disputes.,0,0.00,2026-05,0.0,53.57,46.43,2.68,2026-05,0.0,100.0,0.0,2.44
+4.A.4.a.7.I02.D10,Negotiate contracts with clients or service providers.,2,0.03,2026-05,0.01,31.39,68.61,2.45,2026-05,0.0,97.33,2.67,2.05
+4.A.4.a.7.I02.D11,Negotiate project specifications.,0,0.00,2026-05,0.0,47.06,52.94,2.65,2026-05,0.0,95.12,4.88,2.28
+4.A.4.a.7.I02.D12,Negotiate for services.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.4.a.7.I03.D01,Resolve employee or contractor problems.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.4.a.7.I03.D02,Resolve operational performance problems.,0,0.00,2026-05,0.0,68.42,31.58,2.61,2026-05,,,,
+4.A.4.a.7.I03.D03,Resolve personnel problems.,0,0.00,2026-05,0.0,62.04,37.96,2.64,2026-05,,,,
+4.A.4.a.8.I01.D03,Perform music for the public.,0,0.00,2026-05,,,,,2026-05,0.0,93.33,6.67,2.27
+4.A.4.a.8.I01.D04,Collaborate with others to prepare or perform artistic productions.,0,0.00,2026-05,0.0,74.4,25.6,2.9,2026-05,0.0,94.48,5.52,2.32
+4.A.4.a.8.I01.D05,Entertain public with comedic or dramatic performances.,0,0.00,2026-05,0.03,78.95,21.05,2.92,2026-05,0.09,95.93,4.07,2.26
+4.A.4.a.8.I02.D01,Operate gaming equipment.,0,0.00,2026-05,,,,,2026-05,0.0,100.0,0.0,2.33
+4.A.4.a.8.I02.D02,Conduct amusement or gaming activities.,0,0.00,2026-05,,,,,2026-05,0.03,99.49,0.51,2.34
+4.A.4.a.8.I03.D01,Respond to customer problems or complaints.,9,0.11,2026-05,0.05,76.05,23.95,2.52,2026-05,0.22,97.76,2.24,2.07
+4.A.4.a.8.I03.D02,Respond to customer inquiries.,56,0.71,2026-05,0.59,63.42,36.58,2.48,2026-05,1.38,94.81,5.19,2.03
+4.A.4.a.8.I03.D03,Answer customer questions about goods or services.,18,0.23,2026-05,1.25,46.6,53.4,2.39,2026-05,0.75,84.52,15.48,2.1
+4.A.4.a.8.I03.D04,Communicate with customers to resolve complaints or ensure satisfaction.,1,0.01,2026-05,0.01,51.59,48.41,2.41,2026-05,0.03,97.06,2.94,2.08
+4.A.4.a.8.I03.D05,Resolve customer complaints or problems.,21,0.27,2026-05,0.06,76.68,23.32,2.46,2026-05,0.25,97.4,2.6,2.18
+4.A.4.a.8.I03.D06,Correspond with customers to answer questions or resolve complaints.,10,0.13,2026-05,0.02,47.58,52.42,2.4,2026-05,0.01,95.68,4.32,2.34
+4.A.4.b.3.I01.D02,Teach life skills or strategies to clients or their families.,0,0.00,2026-05,0.02,36.74,63.26,2.83,2026-05,0.0,69.34,30.66,2.24
+4.A.4.b.3.I01.D03,Teach daily living skills or behaviors.,0,0.00,2026-05,0.0,42.0,58.0,2.8,2026-05,,,,
+4.A.4.b.3.I02.D01,Teach vocational courses.,0,0.00,2026-05,0.01,31.65,68.35,2.75,2026-05,0.0,67.31,32.69,2.25
+4.A.4.b.3.I02.D02,Teach classes in area of specialization.,0,0.00,2026-05,1.46,22.4,77.6,2.57,2026-05,0.12,56.18,43.82,2.18
+4.A.4.b.3.I02.D03,Teach social science courses at the college level.,0,0.00,2026-05,0.0,52.94,47.06,2.59,2026-05,,,,
+4.A.4.b.3.I02.D04,Lead classes or community events.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.4.b.3.I02.D05,Guide class discussions.,1,0.01,2026-05,0.27,19.7,80.3,2.42,2026-05,0.07,43.07,56.93,2.22
+4.A.4.b.3.I02.D06,Apply multiple teaching methods.,1,0.01,2026-05,0.05,25.62,74.38,2.8,2026-05,0.02,58.57,41.43,2.12
+4.A.4.b.3.I02.D07,Teach online courses.,1,0.01,2026-05,,,,,2026-05,0.0,,,2.09
+4.A.4.b.3.I02.D09,Instruct college students in physical or life sciences.,0,0.00,2026-05,0.0,41.18,58.82,2.59,2026-05,,,,
+4.A.4.b.3.I02.D10,Tutor students who need extra assistance.,2,0.03,2026-05,1.14,27.83,72.17,2.46,2026-05,0.15,44.83,55.17,2.24
+4.A.4.b.3.I02.D12,Teach physical science or mathematics courses at the college level.,0,0.00,2026-05,0.01,20.0,80.0,2.45,2026-05,0.0,80.0,20.0,1.98
+4.A.4.b.3.I03.D03,Provide safety training.,0,0.00,2026-05,0.0,68.97,31.03,2.14,2026-05,,,,
+4.A.4.b.3.I04.D01,Train personnel to enhance job skills.,0,0.00,2026-05,0.01,41.81,58.19,2.76,2026-05,0.0,78.57,21.43,2.19
+4.A.4.b.3.I04.D02,Train personnel on proper operational procedures.,0,0.00,2026-05,0.0,25.0,75.0,2.5,2026-05,0.0,89.29,10.71,2.17
+4.A.4.b.3.I04.D05,Train sales personnel.,0,0.00,2026-05,0.0,43.4,56.6,2.72,2026-05,,,,
+4.A.4.b.3.I04.D06,Instruct staff in work policies or procedures.,0,0.00,2026-05,0.0,63.33,36.67,2.53,2026-05,,,,
+4.A.4.b.3.I04.D07,Train others on performance techniques.,0,0.00,2026-05,0.01,46.0,54.0,2.65,2026-05,0.0,82.93,17.07,2.17
+4.A.4.b.3.I04.D12,Train personnel in organizational or compliance procedures.,0,0.00,2026-05,0.0,84.21,15.79,2.65,2026-05,,,,
+4.A.4.b.3.I04.D15,Train personnel in technical or scientific procedures.,0,0.00,2026-05,0.0,42.45,57.55,2.67,2026-05,0.0,,,2.05
+4.A.4.b.3.I04.D16,Conduct employee training programs.,0,0.00,2026-05,0.0,53.57,46.43,2.9,2026-05,0.0,96.15,3.85,2.16
+4.A.4.b.3.I04.D17,Train personnel on managerial topics.,0,0.00,2026-05,0.0,44.44,55.56,2.75,2026-05,,,,
+4.A.4.b.3.I04.D18,Train others on work processes.,0,0.00,2026-05,0.01,39.86,60.14,2.68,2026-05,0.0,91.53,8.47,2.13
+4.A.4.b.3.I05.D01,Instruct workers to use equipment or perform technical procedures.,0,0.00,2026-05,0.0,60.53,39.47,2.63,2026-05,,,,
+4.A.4.b.3.I05.D04,Train others in computer interface or software use.,1,0.01,2026-05,0.15,49.98,50.02,2.63,2026-05,0.01,79.37,20.63,2.21
+4.A.4.b.3.I05.D05,Teach others to use technology or equipment.,0,0.00,2026-05,0.01,50.51,49.49,2.63,2026-05,0.0,84.38,15.63,2.24
+4.A.4.b.3.I05.D06,Demonstrate activity techniques or equipment use.,0,0.00,2026-05,0.01,39.23,60.77,2.66,2026-05,0.0,83.18,16.82,2.14
+4.A.4.b.3.I05.D07,Train customers in the use of products.,1,0.01,2026-05,,,,,2026-05,0.0,98.25,1.75,2.02
+4.A.4.b.3.I06.D01,Teach exercise or fitness techniques.,0,0.00,2026-05,0.02,48.53,51.47,2.75,2026-05,0.0,67.8,32.2,2.22
+4.A.4.b.3.I06.D04,Teach medical procedures or medical equipment use to patients.,0,0.00,2026-05,0.0,29.17,70.83,2.17,2026-05,,,,
+4.A.4.b.3.I06.D05,"Train patients, family members, or caregivers in techniques for managing disabilities or illnesses.",0,0.00,2026-05,0.0,51.72,48.28,2.74,2026-05,,,,
+4.A.4.b.3.I06.D06,Conduct health or safety training programs.,0,0.00,2026-05,0.0,72.88,27.12,2.43,2026-05,0.0,84.21,15.79,2.21
+4.A.4.b.3.I06.D07,Teach health or hygiene practices.,0,0.00,2026-05,0.0,37.14,62.86,2.4,2026-05,,,,
+4.A.4.b.3.I06.D08,Train medical providers.,0,0.00,2026-05,0.0,53.13,46.88,2.59,2026-05,,,,
+4.A.4.b.3.I06.D09,Teach health management classes.,0,0.00,2026-05,0.0,30.77,69.23,2.66,2026-05,,,,
+4.A.4.b.3.I06.D10,Teach medical procedures to healthcare personnel.,0,0.00,2026-05,0.0,28.57,71.43,2.44,2026-05,,,,
+4.A.4.b.4.I01.D06,Direct activities of subordinates.,6,0.08,2026-05,,,,,2026-05,,,,
+4.A.4.b.4.I01.D13,Supervise employees.,0,0.00,2026-05,0.0,42.11,57.89,2.55,2026-05,0.0,100.0,0.0,2.29
+4.A.4.b.4.I06.D02,Direct technical activities or operations.,2,0.03,2026-05,,,,,2026-05,,,,
+4.A.4.b.4.I06.D04,Coordinate software or hardware installation.,0,0.00,2026-05,,,,,2026-05,0.0,96.88,3.13,3.16
+4.A.4.b.4.I06.D05,Direct scientific activities.,4,0.05,2026-05,,,,,2026-05,,,,
+4.A.4.b.4.I06.D07,Manage information technology projects or system activities.,1,0.01,2026-05,0.0,98.55,1.45,3.63,2026-05,0.01,97.57,2.43,3.47
+4.A.4.b.4.I06.D11,Coordinate cross-disciplinary research programs.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.4.b.4.I09.D02,Direct financial operations.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.4.b.4.I09.D06,Manage financial activities of the organization.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.4.b.4.I09.D07,Manage budgets for appropriate resource allocation.,2,0.03,2026-05,,,,,2026-05,,,,
+4.A.4.b.4.I11.D01,Organize recreational activities or events.,0,0.00,2026-05,0.0,52.63,47.37,2.95,2026-05,,,,
+4.A.4.b.4.I12.D01,Direct operational or production activities.,2,0.03,2026-05,,,,,2026-05,0.0,100.0,0.0,2.56
+4.A.4.b.4.I12.D08,Oversee business processes.,6,0.08,2026-05,,,,,2026-05,,,,
+4.A.4.b.4.I12.D12,"Manage operations, research, or logistics projects.",4,0.05,2026-05,,,,,2026-05,,,,
+4.A.4.b.4.I12.D19,Coordinate activities of production personnel.,0,0.00,2026-05,,,,,2026-05,0.0,98.15,1.85,2.95
+4.A.4.b.4.I12.D21,Direct maintenance or repair activities.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.4.b.4.I12.D30,Direct passenger or freight transport activities.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.4.b.4.I12.D32,Coordinate project activities with other personnel or departments.,17,0.22,2026-05,0.0,87.5,12.5,3.17,2026-05,0.01,98.08,1.92,3.04
+4.A.4.b.4.I12.D37,Coordinate operational activities.,9,0.11,2026-05,0.0,91.18,8.82,3.09,2026-05,0.01,98.24,1.76,2.72
+4.A.4.b.4.I12.D39,"Direct organizational operations, projects, or services.",3,0.04,2026-05,,,,,2026-05,,,,
+4.A.4.b.4.I13.D01,Plan employee work schedules.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.4.b.4.I13.D02,Prepare staff schedules or work assignments.,6,0.08,2026-05,0.0,29.41,70.59,3.03,2026-05,,,,
+4.A.4.b.4.I13.D03,Prepare activity or work schedules.,14,0.18,2026-05,0.0,49.14,50.86,2.97,2026-05,0.0,97.56,2.44,2.38
+4.A.4.b.4.I13.D04,Prepare employee work schedules.,0,0.00,2026-05,0.0,17.65,82.35,2.76,2026-05,,,,
+4.A.4.b.4.I13.D05,Assign class work to students.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.4.b.4.I13.D06,Assign duties or work schedules to employees.,41,0.52,2026-05,0.0,50.0,50.0,2.95,2026-05,0.01,96.07,3.93,2.5
+4.A.4.b.4.I14.D02,Coordinate safety or regulatory compliance activities.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.4.b.4.I14.D03,Manage documentation to ensure organization or accuracy.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.4.b.4.I15.D01,Direct emergency management activities.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.4.b.4.I15.D05,Direct security operations.,3,0.04,2026-05,,,,,2026-05,,,,
+4.A.4.b.5.I01.D01,Coach others.,10,0.13,2026-05,0.09,41.41,58.59,2.59,2026-05,0.04,80.49,19.51,2.21
+4.A.4.b.5.I02.D01,Encourage patients during therapeutic activities.,0,0.00,2026-05,0.0,82.69,17.31,2.65,2026-05,0.0,94.44,5.56,2.25
+4.A.4.b.5.I02.D03,Encourage students.,1,0.01,2026-05,0.03,29.94,70.06,2.59,2026-05,0.04,60.62,39.38,2.22
+4.A.4.b.5.I02.D04,Interact with patients to build rapport or provide emotional support.,0,0.00,2026-05,0.04,44.11,55.89,2.93,2026-05,0.04,92.53,7.47,2.22
+4.A.4.b.5.I02.D05,Support the professional development of others.,0,0.00,2026-05,0.02,39.34,60.66,2.69,2026-05,0.01,85.71,14.29,2.25
+4.A.4.b.5.I02.D06,Encourage patients or clients to develop life skills.,0,0.00,2026-05,0.01,74.81,25.19,2.64,2026-05,0.01,95.15,4.85,2.2
+4.A.4.b.6.I01.D01,"Provide health and wellness advice to patients, program participants, or caregivers.",1,0.01,2026-05,1.74,42.18,57.82,2.58,2026-05,0.11,77.41,22.59,2.32
+4.A.4.b.6.I01.D02,Advise patients on preventive care techniques.,1,0.01,2026-05,0.0,44.17,55.83,2.53,2026-05,0.0,85.0,15.0,2.35
+4.A.4.b.6.I01.D03,Provide medical or cosmetic advice for clients.,0,0.00,2026-05,0.03,40.98,59.02,2.67,2026-05,0.0,90.2,9.8,2.51
+4.A.4.b.6.I01.D04,Advise patients on effects of health conditions or treatments.,0,0.00,2026-05,0.57,33.97,66.03,2.57,2026-05,0.05,69.56,30.44,2.34
+4.A.4.b.6.I01.D05,Advise patients on healthcare system processes.,0,0.00,2026-05,0.02,55.97,44.03,2.42,2026-05,0.0,83.66,16.34,2.47
+4.A.4.b.6.I02.D01,Recommend types of assistive devices.,0,0.00,2026-05,0.0,44.44,55.56,2.5,2026-05,,,,
+4.A.4.b.6.I02.D02,Advise customers on technical or procedural issues.,1,0.01,2026-05,0.39,55.31,44.69,2.41,2026-05,,,,
+4.A.4.b.6.I02.D03,Advise customers on the use of products or services.,1,0.01,2026-05,2.37,45.42,54.58,2.46,2026-05,0.28,77.1,22.9,2.31
+4.A.4.b.6.I02.D04,Recommend products or services to customers.,10,0.13,2026-05,3.24,44.71,55.29,2.66,2026-05,0.8,91.59,8.41,2.51
+4.A.4.b.6.I03.D01,Advise others about environmental management or conservation.,0,0.00,2026-05,0.0,38.31,61.69,2.7,2026-05,,,,
+4.A.4.b.6.I03.D02,Advise others regarding green practices or environmental concerns.,0,0.00,2026-05,0.0,41.27,58.73,2.76,2026-05,0.0,76.7,23.3,2.59
+4.A.4.b.6.I04.D01,Provide technical guidance to other personnel.,6,0.08,2026-05,1.5,39.58,60.42,2.6,2026-05,0.14,65.98,34.02,2.44
+4.A.4.b.6.I04.D02,Provide technical support for software maintenance or use.,1,0.01,2026-05,3.38,71.38,28.62,2.42,2026-05,0.44,80.73,19.27,2.37
+4.A.4.b.6.I04.D03,Provide recommendations to others about computer hardware.,0,0.00,2026-05,0.01,36.82,63.18,2.62,2026-05,,,,
+4.A.4.b.6.I04.D04,Advise others on the development or use of new technologies.,2,0.03,2026-05,0.59,27.02,72.98,2.83,2026-05,0.07,67.61,32.39,2.81
+4.A.4.b.6.I04.D05,Provide technical support for computer network issues.,0,0.00,2026-05,0.04,82.92,17.08,2.41,2026-05,,,,
+4.A.4.b.6.I04.D06,Recommend changes to improve computer or information systems.,7,0.09,2026-05,0.63,47.02,52.98,2.78,2026-05,0.17,80.92,19.08,2.63
+4.A.4.b.6.I05.D01,"Advise others on farming or forestry operations, regulations, or equipment.",0,0.00,2026-05,0.02,49.66,50.34,2.55,2026-05,0.0,84.13,15.87,2.31
+4.A.4.b.6.I05.D02,Advise others on logistics topics.,0,0.00,2026-05,0.02,37.4,62.6,2.62,2026-05,0.0,89.71,10.29,2.43
+4.A.4.b.6.I05.D03,Recommend personnel decisions or human resources activities.,0,0.00,2026-05,0.01,55.46,44.54,2.76,2026-05,0.01,97.85,2.15,2.16
+4.A.4.b.6.I05.D04,Recommend packing or shipping methods.,0,0.00,2026-05,0.0,49.23,50.77,2.58,2026-05,,,,
+4.A.4.b.6.I05.D05,Advise others on analytical techniques.,1,0.01,2026-05,0.14,21.68,78.32,2.55,2026-05,0.02,84.55,15.45,2.26
+4.A.4.b.6.I05.D06,"Advise others on issues related to repairs, installation, or equipment design.",0,0.00,2026-05,0.06,54.77,45.23,2.4,2026-05,,,,
+4.A.4.b.6.I05.D07,Recommend organizational process or policy changes.,0,0.00,2026-05,0.25,34.91,65.09,2.85,2026-05,0.04,77.29,22.71,2.76
+4.A.4.b.6.I05.D08,Advise others on human resources topics.,0,0.00,2026-05,0.02,36.59,63.41,2.6,2026-05,0.0,75.56,24.44,2.47
+4.A.4.b.6.I05.D09,"Recommend technical design or process changes to improve efficiency, quality, or performance.",2,0.03,2026-05,0.32,41.83,58.17,2.77,2026-05,0.05,71.13,28.87,2.67
+4.A.4.b.6.I05.D10,Advise others on business or operational matters.,6,0.08,2026-05,0.76,36.11,63.89,2.78,2026-05,0.12,85.01,14.99,2.4
+4.A.4.b.6.I05.D11,Advise others on ways to improve processes or products.,1,0.01,2026-05,0.35,35.9,64.1,2.76,2026-05,0.06,77.2,22.8,2.49
+4.A.4.b.6.I05.D12,Recommend changes or corrective procedures.,3,0.04,2026-05,0.14,41.78,58.22,2.68,2026-05,0.1,88.47,11.53,2.25
+4.A.4.b.6.I06.D01,Advise medical personnel regarding healthcare issues.,0,0.00,2026-05,0.03,34.37,65.63,2.52,2026-05,0.01,81.88,18.12,2.32
+4.A.4.b.6.I06.D02,Advise communities or institutions regarding health or safety issues.,0,0.00,2026-05,0.01,44.49,55.51,2.48,2026-05,0.0,86.27,13.73,2.55
+4.A.4.b.6.I06.D03,Advise clients or community groups on health issues.,0,0.00,2026-05,0.43,35.23,64.77,2.64,2026-05,0.04,77.26,22.74,2.35
+4.A.4.b.6.I06.D04,"Advise athletes, coaches, or trainers on exercise regimens, nutrition, or equipment use.",0,0.00,2026-05,0.19,45.27,54.73,2.65,2026-05,0.01,83.96,16.04,2.29
+4.A.4.b.6.I06.D05,Advise others on healthcare matters.,1,0.01,2026-05,0.03,34.69,65.31,2.6,2026-05,0.0,73.29,26.71,2.45
+4.A.4.b.6.I07.D01,Advise others on social or educational issues.,0,0.00,2026-05,0.03,31.71,68.29,2.74,2026-05,0.0,69.48,30.52,2.39
+4.A.4.b.6.I07.D02,Advise students on academic or career matters.,1,0.01,2026-05,0.43,26.26,73.74,2.58,2026-05,0.03,62.96,37.04,2.36
+4.A.4.b.6.I07.D03,Discuss child development and behavior with parents or guardians.,0,0.00,2026-05,0.01,48.06,51.94,2.81,2026-05,,,,
+4.A.4.b.6.I07.D04,Counsel clients regarding educational or vocational issues.,1,0.01,2026-05,0.13,32.52,67.48,2.7,2026-05,0.01,74.93,25.07,2.37
+4.A.4.b.6.I07.D05,"Advise educators on curricula, instructional methods, or policies.",0,0.00,2026-05,0.04,22.59,77.41,2.77,2026-05,0.01,67.05,32.95,2.33
+4.A.4.b.6.I07.D06,Advise others on career or personal development.,1,0.01,2026-05,0.67,32.02,67.98,2.71,2026-05,0.05,77.35,22.65,2.28
+4.A.4.b.6.I07.D07,Advise others on educational matters.,0,0.00,2026-05,0.18,27.35,72.65,2.54,2026-05,0.02,59.93,40.07,2.42
+4.A.4.b.6.I07.D08,Discuss student progress with parents or guardians.,0,0.00,2026-05,0.0,60.0,40.0,2.65,2026-05,,,,
+4.A.4.b.6.I08.D01,Provide legal advice to clients.,0,0.00,2026-05,0.5,29.72,70.28,2.58,2026-05,0.07,73.36,26.64,2.19
+4.A.4.b.6.I08.D02,Advise others on matters of public policy.,0,0.00,2026-05,0.01,26.73,73.27,2.76,2026-05,0.0,81.25,18.75,2.52
+4.A.4.b.6.I08.D03,Recommend legal actions.,0,0.00,2026-05,0.0,51.79,48.21,2.73,2026-05,0.0,83.33,16.67,2.39
+4.A.4.b.6.I08.D04,Advise others on legal or regulatory compliance matters.,2,0.03,2026-05,0.46,33.06,66.94,2.55,2026-05,0.08,77.89,22.11,2.26
+4.A.4.b.6.I09.D01,Advise others on management of emergencies or hazardous situations or materials.,0,0.00,2026-05,0.0,49.46,50.54,2.64,2026-05,0.0,87.18,12.82,2.7
+4.A.4.b.6.I09.D02,Recommend improvements to increase safety or reduce risks.,0,0.00,2026-05,0.02,47.38,52.62,2.7,2026-05,0.01,85.66,14.34,2.48
+4.A.4.b.6.I09.D03,Advise others on health and safety issues.,0,0.00,2026-05,0.02,44.9,55.1,2.53,2026-05,0.0,78.52,21.48,2.4
+4.A.4.b.6.I10.D01,Intervene in crisis situations to assist clients.,0,0.00,2026-05,0.02,54.62,45.38,3.31,2026-05,0.0,89.19,10.81,2.78
+4.A.4.b.6.I10.D02,Counsel clients or patients with substance abuse issues.,0,0.00,2026-05,0.0,77.78,22.22,3.14,2026-05,,,,
+4.A.4.b.6.I10.D03,"Provide counsel, comfort, or encouragement to individuals or families.",0,0.00,2026-05,0.13,44.05,55.95,2.88,2026-05,0.06,88.88,11.12,2.31
+4.A.4.b.6.I10.D04,Counsel clients regarding interpersonal issues.,0,0.00,2026-05,0.78,42.35,57.65,2.78,2026-05,0.17,77.53,22.47,2.29
+4.A.4.b.6.I10.D05,Counsel family members of clients or patients.,0,0.00,2026-05,0.0,62.5,37.5,2.94,2026-05,,,,
+4.A.4.b.6.I10.D06,Counsel clients on mental health or personal achievement.,0,0.00,2026-05,0.63,34.65,65.35,3.05,2026-05,0.14,71.94,28.06,2.38
+4.A.4.b.6.I10.D07,Counsel clients or patients regarding personal issues.,0,0.00,2026-05,0.87,39.66,60.34,2.94,2026-05,0.22,80.71,19.29,2.33
+4.A.4.b.6.I11.D01,Advise real estate clients.,0,0.00,2026-05,0.04,45.93,54.07,2.6,2026-05,0.01,89.47,10.53,2.28
+4.A.4.b.6.I11.D02,Recommend investments to clients.,5,0.06,2026-05,0.14,52.05,47.95,2.82,2026-05,0.09,96.74,3.26,2.27
+4.A.4.b.6.I11.D03,Advise others on financial matters.,2,0.03,2026-05,1.5,35.49,64.51,2.57,2026-05,0.29,84.33,15.67,2.29
+4.A.4.c.1.I01.D01,Classify materials according to standard systems.,0,0.00,2026-05,0.02,90.31,9.69,2.89,2026-05,1.17,99.76,0.24,1.9
+4.A.4.c.1.I01.D02,File documents or records.,8,0.10,2026-05,0.04,96.17,3.83,3.19,2026-05,0.03,97.38,2.62,2.99
+4.A.4.c.1.I01.D03,Process healthcare paperwork.,0,0.00,2026-05,0.0,86.3,13.7,3.01,2026-05,0.02,99.25,0.75,2.11
+4.A.4.c.1.I01.D04,Prepare business correspondence.,7,0.09,2026-05,0.93,47.23,52.77,2.46,2026-05,0.16,92.38,7.62,2.37
+4.A.4.c.1.I01.D06,Perform clerical work in medical settings.,0,0.00,2026-05,0.0,87.5,12.5,3.04,2026-05,0.0,98.6,1.4,2.07
+4.A.4.c.1.I01.D07,Type documents.,0,0.00,2026-05,0.01,80.36,19.64,2.32,2026-05,0.01,99.44,0.56,1.27
+4.A.4.c.1.I01.D09,Prepare administrative documents.,1,0.01,2026-05,0.0,66.67,33.33,2.79,2026-05,0.0,97.52,2.48,1.95
+4.A.4.c.1.I01.D10,Perform administrative or clerical tasks.,12,0.15,2026-05,0.04,90.08,9.92,2.56,2026-05,0.15,98.77,1.23,2.1
+4.A.4.c.1.I03.D02,Submit financial applications.,2,0.03,2026-05,,,,,2026-05,,,,
+4.A.4.c.1.I03.D03,Process medical billing information.,1,0.01,2026-05,,,,,2026-05,0.0,99.16,0.84,2.15
+4.A.4.c.1.I03.D04,Execute sales or other financial transactions.,33,0.42,2026-05,,,,,2026-05,0.01,100.0,0.0,2.66
+4.A.4.c.1.I03.D05,"Issue money, credit, or vouchers.",2,0.03,2026-05,,,,,2026-05,,,,
+4.A.4.c.1.I03.D06,Process customer bills or payments.,3,0.04,2026-05,,,,,2026-05,0.02,99.38,0.62,2.06
+4.A.4.c.1.I03.D09,Take customer orders.,3,0.04,2026-05,,,,,2026-05,,,,
+4.A.4.c.1.I03.D10,Take product orders from customers.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.4.c.1.I03.D11,Process sales or other transactions.,2,0.03,2026-05,,,,,2026-05,0.04,98.2,1.8,2.63
+4.A.4.c.1.I05.D03,"Send information, materials or documentation.",3,0.04,2026-05,0.01,97.2,2.8,2.69,2026-05,0.02,97.49,2.51,2.17
+4.A.4.c.1.I05.D04,Route mail to correct destinations.,0,0.00,2026-05,0.0,100.0,0.0,2.98,2026-05,0.0,100.0,0.0,2.2
+4.A.4.c.1.I06.D01,Process forensic or legal evidence in accordance with procedures.,2,0.03,2026-05,,,,,2026-05,,,,
+4.A.4.c.2.I01.D01,Audition or interview potential performers or staff members.,0,0.00,2026-05,,,,,2026-05,0.0,100.0,0.0,2.04
+4.A.4.c.2.I01.D02,Conduct eligibility or selection interviews.,0,0.00,2026-05,,,,,2026-05,0.03,98.97,1.03,1.91
+4.A.4.c.2.I01.D03,Hire personnel.,1,0.01,2026-05,,,,,2026-05,0.0,96.77,3.23,2.19
+4.A.4.c.2.I01.D04,Participate in staffing decisions.,0,0.00,2026-05,,,,,2026-05,0.0,100.0,0.0,2.02
+4.A.4.c.2.I01.D05,Recruit personnel.,1,0.01,2026-05,,,,,2026-05,0.01,97.07,2.93,2.12
+4.A.4.c.2.I01.D06,"Select staff, team members, or performers.",0,0.00,2026-05,,,,,2026-05,0.0,98.51,1.49,2.15
+4.A.4.c.2.I01.D08,Administer personnel recruitment or hiring activities.,0,0.00,2026-05,,,,,2026-05,0.0,98.1,1.9,2.39
+4.A.4.c.2.I02.D01,Perform human resources activities.,2,0.03,2026-05,,,,,2026-05,0.0,98.29,1.71,1.78
+4.A.4.c.3.I01.D05,"Maintain inventories of materials, equipment, or products.",0,0.00,2026-05,0.0,91.89,8.11,2.89,2026-05,0.0,94.29,5.71,2.71
+4.A.4.c.3.I03.D02,Allocate physical resources within organizations.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.4.c.3.I03.D03,Distribute materials to employees or customers.,2,0.03,2026-05,,,,,2026-05,,,,
+4.A.4.c.3.I03.D07,Distribute incoming mail.,1,0.01,2026-05,,,,,2026-05,,,,
+4.A.4.c.3.I04.D01,"Collect deposits, payments or fees.",1,0.01,2026-05,,,,,2026-05,,,,
+4.A.4.c.3.I05.D01,"Order materials, supplies, or equipment.",1,0.01,2026-05,0.0,78.95,21.05,2.95,2026-05,0.0,96.08,3.92,2.9
+4.A.4.c.3.I05.D03,"Purchase materials, equipment, or other resources.",0,0.00,2026-05,,,,,2026-05,0.0,100.0,0.0,3.78
+4.A.4.c.3.I05.D06,Purchase products or services.,14,0.18,2026-05,,,,,2026-05,0.0,97.8,2.2,3.54
+4.A.4.c.3.I06.D03,Prescribe medications.,0,0.00,2026-05,,,,,2026-05,0.0,100.0,0.0,2.1
+4.A.4.c.3.I07.D01,Monitor availability of equipment or supplies.,2,0.03,2026-05,,,,,2026-05,0.0,100.0,0.0,2.03
+4.A.4.c.3.I07.D02,Inventory materials or equipment.,0,0.00,2026-05,0.0,58.82,41.18,2.79,2026-05,0.0,96.3,3.7,2.18
+4.A.4.c.3.I07.D04,Monitor inventories of products or materials.,3,0.04,2026-05,0.0,71.69,28.31,2.91,2026-05,0.02,96.54,3.46,3.26
+4.A.4.c.3.I07.D05,Monitor resources.,4,0.05,2026-05,,,,,2026-05,0.0,100.0,0.0,2.05

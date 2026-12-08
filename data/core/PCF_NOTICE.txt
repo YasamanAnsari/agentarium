@@ -1,0 +1,9 @@
+processes.csv holds the 13 categories and 74 process groups of APQC's Cross-Industry Process
+Classification Framework, version 8.0, with their PCF IDs, hierarchy IDs, names and descriptions,
+and the names of each process group's processes, copied from APQC's workbook generated on
+2/25/2026. agent_processes.csv, agent_process_labels.csv and process_coverage.csv refer to those
+elements. For more information about the PCF, visit www.apqc.org/pcf.
+
+The notice below is APQC's, copied from that workbook.
+
+©2026 APQC. ALL RIGHTS RESERVED. This Process Classification Framework® (“PCF”) is the copyrighted intellectual property of APQC. APQC encourages the wide distribution, discussion, and use of the PCF for classifying and defining organizational processes. Accordingly, APQC hereby grants you a perpetual, worldwide, royalty-free license to use, copy, publish, modify, and create derivative works of the PCF, provided that all copies of the PCF and any derivative works contain a copy of this notice.

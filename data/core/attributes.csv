@@ -7,6 +7,26 @@ autonomy,collaborator,"The user and the agent plan and act together, and either 
 autonomy,consultant,"The agent plans and acts, and asks the user for preferences or expertise along the way."
 autonomy,observer,The agent acts on its own; the user can only watch it or stop it.
 autonomy,operator,The user directs the work step by step; the agent acts when asked.
+industry,accommodation_food,"NAICS 2022 sector 72, Accommodation and Food Services: hotels, restaurants and caterers."
+industry,administrative_support,"NAICS 2022 sector 56, Administrative and Support and Waste Management and Remediation Services: staffing agencies, call centers, security, cleaning and waste services."
+industry,agriculture,"NAICS 2022 sector 11, Agriculture, Forestry, Fishing and Hunting: farms, ranches, forestry and fisheries."
+industry,arts_entertainment,"NAICS 2022 sector 71, Arts, Entertainment, and Recreation: performers, museums, sports, gaming venues and recreation."
+industry,construction,"NAICS 2022 sector 23, Construction: builders of buildings and infrastructure, and specialty trade contractors."
+industry,education,"NAICS 2022 sector 61, Educational Services: schools, colleges, universities and training providers."
+industry,finance_insurance,"NAICS 2022 sector 52, Finance and Insurance: banks, lenders, investment firms, brokers and insurers."
+industry,health_care,"NAICS 2022 sector 62, Health Care and Social Assistance: hospitals, clinics, care homes and social services."
+industry,information,"NAICS 2022 sector 51, Information: publishers, software publishers, media, telecommunications and data processing."
+industry,management_of_companies,"NAICS 2022 sector 55, Management of Companies and Enterprises: holding companies and corporate head offices."
+industry,manufacturing,"NAICS 2022 sector 31-33, Manufacturing: factories that make goods."
+industry,mining,"NAICS 2022 sector 21, Mining, Quarrying, and Oil and Gas Extraction: mines, quarries and oil and gas producers."
+industry,other_services,"NAICS 2022 sector 81, Other Services (except Public Administration): repair shops, personal services and membership organizations."
+industry,professional_services,"NAICS 2022 sector 54, Professional, Scientific, and Technical Services: law firms, accountants, consultancies, design, engineering, research and advertising agencies."
+industry,public_administration,"NAICS 2022 sector 92, Public Administration: government agencies."
+industry,real_estate,"NAICS 2022 sector 53, Real Estate and Rental and Leasing: real estate agents, property managers and rental firms."
+industry,retail_trade,"NAICS 2022 sector 44-45, Retail Trade: stores and online shops that sell goods to consumers."
+industry,transportation,"NAICS 2022 sector 48-49, Transportation and Warehousing: carriers, logistics firms and warehouses."
+industry,utilities,"NAICS 2022 sector 22, Utilities: electric power, natural gas, water and sewage providers."
+industry,wholesale_trade,"NAICS 2022 sector 42, Wholesale Trade: distributors that sell goods to businesses."
 tool_class,browser,Opens and operates web pages.
 tool_class,business_systems,"Reads or changes records in business software such as CRM, ERP or ticketing systems."
 tool_class,code_execution,Runs code it writes or is given.
