@@ -49,6 +49,7 @@ const PUBLISHER_BASES = {
   web_page_only:'a product website only',no_evidence:'no passage on its own pages',
   seller_profile_text:'its AWS Marketplace seller profile',github_profile_text:'its GitHub profile',license_copyright:'the copyright line of its LICENSE'
 };
+let USAGE = [];
 const $ = s=>document.querySelector(s);
 const $$ = s=>Array.from(document.querySelectorAll(s));
 const esc = value=>String(value).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
@@ -87,7 +88,7 @@ async function fetchOk(path){
   return response;
 }
 async function loadCatalog(){
-  const names=['agents','listings','github_repos','aws_listings','publishers','processes','attributes','agent_tasks','agent_processes','agent_attributes','agent_activities','agent_occupations','agent_packages','agent_metrics','agent_results','occupation_coverage','agent_occupation_labels','process_coverage','task_usage'];
+  const names=['agents','listings','github_repos','aws_listings','publishers','processes','attributes','agent_tasks','agent_processes','agent_attributes','agent_activities','agent_occupations','agent_packages','agent_metrics','agent_results','occupation_coverage','agent_occupation_labels','process_coverage','task_usage','activity_usage'];
   const [tables,dwaText,release]=await Promise.all([
     Promise.all(names.map(t=>fetchTable(`data/${t}.csv`))),
     fetchOk('data/onet_dwa_reference.txt').then(r=>r.text()),
@@ -99,6 +100,7 @@ async function loadCatalog(){
   STATEMENTS=t.agent_tasks.length;
   LABELS=t.agent_processes.length;
   OCCUPATIONS=t.occupation_coverage;
+  USAGE=t.activity_usage;
   $('#release-date').textContent=`RELEASE ${release.date}`;
   // O*NET's tab-separated file: Element ID, IWA ID, DWA ID, DWA Title.
   ACTIVITY_TITLES=new Map(dwaText.split(/\r?\n/).slice(1).filter(Boolean).map(line=>line.split('\t')).map(f=>[f[2],f[3]]));
@@ -474,7 +476,7 @@ function renderCatalog(){
   $('#overview-tasks').textContent=pad(STATEMENTS);
   $('#overview-claims').textContent=pad(LABELS);
   presentCategories().forEach(id=>{const option=document.createElement('option');option.value=id;option.textContent=id===NONE?categoryName(id):`${id} ${categoryName(id)}`;$('#catalog-function').append(option);});
-  renderHabitat();renderFigures();renderProcessGroups();renderObservationField();renderOccupations();renderGroups();renderProfiles();renderTable();
+  renderHabitat();renderFigures();renderProcessGroups();renderObservationField();renderOccupations();renderGroups();renderProfiles();renderUsage();renderTable();
 }
 function showLoadError(error){
   $('#creatures').innerHTML='<p class="habitat-empty mono">THE CATALOG COULD NOT BE LOADED. PLEASE RELOAD THE PAGE.</p>';
@@ -634,6 +636,28 @@ function renderMix(attribute,values,name){
   };
   $(`#${name}-chart`).innerHTML=sources.map(row).join('')+byTask.map(row).join('')||'<p class="habitat-empty mono">NO AGENT STATES THIS YET</p>';
   $(`#${name}-legend`).innerHTML=values.map(([value,color])=>`<span class="legend-item"><i class="legend-dot" style="background:${color}"></i>${esc(words(value))}</span>`).join('');
+}
+// Agent claims beside Claude.ai use, from activity_usage.csv: each O*NET activity's share of all activity claims
+// and of Claude.ai use in the Anthropic Economic Index. An empty claude_share was not published.
+const USAGE_ROWS = 10;
+function renderUsage(){
+  const share=(row,key)=>row[key]===''?null:Number(row[key]);
+  const top=key=>USAGE.filter(row=>share(row,key)!==null).sort((a,b)=>share(b,key)-share(a,key)).slice(0,USAGE_ROWS);
+  const lists=[['MOST CLAIMED BY AGENTS',top('agent_share')],['MOST USED ON CLAUDE',top('claude_share')]];
+  const max=Math.max(...lists.flatMap(([,rows])=>rows.flatMap(row=>[share(row,'agent_share'),share(row,'claude_share')])));
+  const shown=value=>value===null?'–':value.toFixed(1);
+  const bar=value=>`<span style="width:${(value||0)/max*100}%"></span>`;
+  const name=row=>row.title.replace(/\.$/,'');
+  const line=row=>{
+    const agents=share(row,'agent_share'),claude=share(row,'claude_share');
+    const detail=`${name(row)}: ${agents}% of agent activity claims (${agentCount(Number(row.agents))}), ${claude===null?'not published for Claude':claude+'% of Claude.ai use'}`;
+    return `<div class="occupation-row" title="${esc(detail)}"><span class="occupation-label">${esc(name(row))}</span><span class="usage-track" role="img" aria-label="${esc(detail)}">${bar(agents)}${bar(claude)}</span><span class="occupation-number mono">${shown(agents)} · ${shown(claude)}</span></div>`;
+  };
+  $('#usage-chart').style.setProperty('--rows',USAGE_ROWS+1);
+  $('#usage-chart').innerHTML=lists.map(([heading,rows])=>`<p class="usage-head mono">${heading}</p>`+rows.map(line).join('')).join('');
+  $('#usage-month').textContent=new Date(`${USAGE[0].claude_month}-01T00:00:00Z`).toLocaleDateString('en-US',{month:'long',year:'numeric',timeZone:'UTC'});
+  const [claimed,used]=lists.map(([,rows])=>rows[0]);
+  $('#usage-summary').textContent=`“${name(claimed)}” leads agent claims at ${shown(share(claimed,'agent_share'))}% and is ${shown(share(claimed,'claude_share'))}% of Claude use. “${name(used)}” leads Claude use at ${shown(share(used,'claude_share'))}% and is ${shown(share(used,'agent_share'))}% of agent claims.`;
 }
 function renderProfiles(){
   renderMix('audience',AUDIENCES,'audience');

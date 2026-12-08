@@ -105,6 +105,7 @@ uv run --env-file .env agentarium collect dependents --ecosystem pypi --package 
 uv run --env-file .env agentarium collect hackernews --query agent --since 2026-10-01 --min-points 100
 uv run --env-file .env agentarium collect web --url https://example.com
 uv run --extra pulls --env-file .env agentarium collect aws-marketplace --category "AI Agents & Tools"
+uv run python -m agentarium.aei       # newest Anthropic Economic Index release, if not on file
 uv run python -m agentarium.derived
 uv run pytest
 node site/build.mjs

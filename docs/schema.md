@@ -500,6 +500,21 @@ The 2026-06-26 release names three task IDs that O*NET 29.2 does not have (1101,
 
 What identifies a version of the dataset: `date` and `run_id` of its newest run, `pcf_version`, `onet_version`, `economic_index_release`, and `rows`, the number of rows in each core table. A published version is tagged with that date.
 
+## data/derived/activity_usage.csv
+
+Computed by `src/agentarium/derived.py` with `occupation_coverage.csv`; never edited by hand. One row per O*NET Detailed Work Activity that at least one agent claims or that the Anthropic Economic Index publishes for Claude.ai in the latest month of its newest release on file.
+
+| Column | Content |
+|---|---|
+| `dwa_id` | The DWA ID from O*NET 29.2. |
+| `title` | O*NET's title for the activity. |
+| `agents` | Agents with a row for this activity in `agent_activities.csv`. `0` when only the Index has the activity. |
+| `agent_share` | This activity's percentage of all rows in `agent_activities.csv`, to two decimals. The column sums to 100. |
+| `claude_share` | The Index's global `pct` for the activity ("percentage of the geography's total in this category node"), copied as published. Empty when the Index publishes no row, which does not mean zero. |
+| `claude_month` | The month `claude_share` covers, e.g. `2026-05`. |
+
+The two shares count different things. `agent_share` counts what agents' documentation says they can do, one row per agent and activity, as a language model read it. `claude_share` counts what people asked one assistant to do, in Claude chat and Cowork on Free, Pro and Max plans, without API use. The table shows where the two distributions differ; it does not show how much any agent is used.
+
 ## Reference files
 
 `data/reference/` holds outside files the catalog and the derived tables are checked or computed against.
