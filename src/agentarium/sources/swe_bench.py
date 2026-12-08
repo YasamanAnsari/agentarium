@@ -11,16 +11,10 @@ import tempfile
 from collections import Counter
 from pathlib import Path
 
-from agentarium.sources import save_raw
+from agentarium.sources import address, save_raw
 
 REPO = "https://github.com/SWE-bench/experiments"
 TREE_URL = REPO + "/tree/main/evaluation/{split}/{submission}"
-
-
-def address(url: str) -> str:
-    """A URL reduced for comparison: lowercased, https, without www., trailing slash or .git."""
-    url = url.strip().lower().replace("http://", "https://", 1).replace("://www.", "://", 1)
-    return url.rstrip("/").removesuffix(".git")
 
 
 def checkout(folder: Path) -> Path:
@@ -41,14 +35,16 @@ def resolved_count(resolved: object, where: str) -> int:
     raise ValueError(f"{where}: 'resolved' is neither a list of instances nor a count")
 
 
-def results(agents: list[dict[str, str]]) -> tuple[list[dict[str, str]], Counter[str]]:
-    """agent_results rows for submissions whose site equals an agent's url or source_url, and counts of the rest."""
+def results(agent_urls: list[tuple[str, str]]) -> tuple[list[dict[str, str]], Counter[str]]:
+    """agent_results rows for submissions whose site is one of the (agent_id, url) pairs, and counts of the rest.
+
+    The pairs are each agent's own address and the address of each of its listings.
+    """
     import yaml  # the optional `pulls` extra
 
     by_address: dict[str, str] = {}
-    for agent in agents:
-        for url in (agent["url"], agent["source_url"]):
-            by_address.setdefault(address(url), agent["agent_id"])
+    for agent_id, url in agent_urls:
+        by_address.setdefault(address(url), agent_id)
     rows: list[dict[str, str]] = []
     counts: Counter[str] = Counter()
     with tempfile.TemporaryDirectory() as tmp:
@@ -79,7 +75,9 @@ def results(agents: list[dict[str, str]]) -> tuple[list[dict[str, str]], Counter
                 rows.append({
                     "agent_id": agent_id,
                     "benchmark": f"swe-bench-{split}",
-                    "resolved_instances": str(count),
+                    "submission": submission,
+                    "metric": "resolved_instances",
+                    "value": str(count),
                     "date": f"{submission[:4]}-{submission[4:6]}-{submission[6:8]}",
                     "source_url": source_url,
                 })

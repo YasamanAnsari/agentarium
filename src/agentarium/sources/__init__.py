@@ -9,8 +9,7 @@ import re
 import time
 import urllib.error
 import urllib.request
-from dataclasses import dataclass
-from datetime import UTC, date, datetime
+from datetime import UTC, datetime
 from email.message import Message
 from pathlib import Path
 from typing import Any
@@ -124,14 +123,15 @@ def write_manifests(raw_dir: Path = RAW_DIR) -> None:
     """Record URL, time, size and SHA-256 of every raw file in data/raw/<source>/<date>/manifest.json.
 
     Git tracks only the manifests. Entries for files no longer on disk (a fresh clone holds
-    manifests but no raw files) are kept, so a manifest only ever grows.
+    manifests but no raw files) are kept, so a manifest only ever grows. A raw file is never
+    overwritten, so one that is already listed is not read again.
     """
     for folder in sorted(raw_dir.glob("*/*/")):
-        records = sorted(p for p in folder.glob("*.json") if p.name != MANIFEST)
-        if not records:
-            continue
         manifest_path = folder / MANIFEST
         manifest = json.loads(manifest_path.read_text(encoding="utf-8")) if manifest_path.exists() else {}
+        records = sorted(p for p in folder.glob("*.json") if p.name != MANIFEST and p.name not in manifest)
+        if not records:
+            continue
         for path in records:
             body = path.read_bytes()
             raw = json.loads(body)
@@ -142,90 +142,6 @@ def write_manifests(raw_dir: Path = RAW_DIR) -> None:
                 "url": raw["source_url"],
             }
         manifest_path.write_text(json.dumps(manifest, indent=2, sort_keys=True) + "\n", encoding="utf-8")
-
-
-@dataclass(frozen=True)
-class Candidate:
-    """One saved record, reduced to the fields the catalog copies from it."""
-
-    key: str
-    name: str
-    url: str
-    description: str
-    organization: str
-    source_url: str
-    retrieved_on: str
-    created_on: str  # repository creation date; empty for web pages
-    stars: str  # stargazer count at retrieval; empty for web pages
-    license: str  # GitHub's SPDX id for the repository; empty elsewhere
-    pricing_model: str  # AWS Marketplace pricing model types, lowercased and joined by ";"; empty elsewhere
-    text: str
-
-
-def candidate(source: str, raw: dict[str, Any]) -> Candidate:
-    """Read a saved GitHub, AWS Marketplace or web record into the catalog's fields; nothing is written by a model."""
-    retrieved_on = datetime.fromisoformat(raw["retrieved_at"]).date().isoformat()
-    if source == "github":
-        record = raw["record"]
-        homepage = (record.get("homepage") or "").strip()
-        owner = record["owner"]
-        return Candidate(
-            key=f"github:{record['id']}",
-            name=record["name"],
-            url=homepage if homepage.startswith(("http://", "https://")) else record["html_url"],
-            description=(record.get("description") or "").strip(),
-            organization=owner["login"] if owner.get("type") == "Organization" else "",
-            source_url=record["html_url"],
-            retrieved_on=retrieved_on,
-            created_on=record["created_at"][:10],
-            stars=str(record["stargazers_count"]),
-            license=(record.get("license") or {}).get("spdx_id") or "",
-            pricing_model="",
-            text=raw["text"],
-        )
-    if source == "aws":
-        record = raw["record"]
-        return Candidate(
-            key=f"aws:{record['listingId']}",
-            name=record["listingName"],
-            url=raw["source_url"],
-            description=record.get("shortDescription", "").strip(),
-            organization=record["publisher"]["displayName"],
-            source_url=raw["source_url"],
-            retrieved_on=retrieved_on,
-            created_on="",
-            stars="",
-            license="",
-            pricing_model=";".join(sorted({p["pricingModelType"].lower() for p in record.get("pricingModels", [])})),
-            text=raw["text"],
-        )
-    return Candidate(
-        key=web_key(raw["source_url"]),
-        name=raw["site_name"] or raw["title"],
-        url=raw["source_url"],
-        description=raw["description"].strip(),
-        organization="",
-        source_url=raw["source_url"],
-        retrieved_on=retrieved_on,
-        created_on="",
-        stars="",
-        license="",
-        pricing_model="",
-        text=raw["text"],
-    )
-
-
-def latest_candidates(day: date, raw_dir: Path = RAW_DIR) -> list[Candidate]:
-    """The newest saved fetch of each record on that day, across the GitHub, AWS and web raw folders."""
-    by_key: dict[str, Candidate] = {}
-    for source in ("github", "aws", "web"):
-        # Filenames are <record id>-<timestamp>.json, so sorting puts each record's newest fetch last.
-        for path in sorted((raw_dir / source / day.isoformat()).glob("*.json")):
-            if path.name == MANIFEST:
-                continue
-            found = candidate(source, json.loads(path.read_text(encoding="utf-8")))
-            by_key[found.key] = found
-    return list(by_key.values())
 
 
 def github_repo(url: str) -> str | None:
@@ -258,3 +174,9 @@ def web_key(url: str) -> str:
     parts = urlsplit(url.strip())
     host = (parts.hostname or "").lower().removeprefix("www.")
     return f"web:{host}{parts.path.lower().rstrip('/')}"
+
+
+def address(url: str) -> str:
+    """A URL reduced for comparison: lowercased, https, without www., trailing slash or .git."""
+    url = url.strip().lower().replace("http://", "https://", 1).replace("://www.", "://", 1)
+    return url.rstrip("/").removesuffix(".git")

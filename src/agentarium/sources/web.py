@@ -5,7 +5,6 @@ from __future__ import annotations
 import hashlib
 import urllib.error
 from html.parser import HTMLParser
-from pathlib import Path
 from urllib.parse import urlsplit
 from urllib.robotparser import RobotFileParser
 
@@ -77,8 +76,8 @@ def _decode(body: bytes, charset: str | None) -> str:
         return body.decode("utf-8", errors="replace")
 
 
-def fetch(url: str) -> Path:
-    """Save one page's HTML, title, meta description and visible text."""
+def fetch(url: str) -> str:
+    """Save one page's HTML, title, meta description and visible text. Returns its address after redirects."""
     _check_robots(url)
     body, headers, final_url = request(url, max_bytes=MAX_BYTES)
     if headers.get_content_type() != "text/html":
@@ -98,5 +97,5 @@ def fetch(url: str) -> Path:
         "html": html,
         "text": "\n".join([description, *page.chunks] if description else page.chunks),
     }
-    record_id = hashlib.sha256(final_url.encode()).hexdigest()[:16]
-    return save_raw("web", record_id, payload)
+    save_raw("web", hashlib.sha256(final_url.encode()).hexdigest()[:16], payload)
+    return final_url

@@ -10,27 +10,31 @@ from pathlib import Path
 
 import pytest
 
-from agentarium import sources
+from agentarium import cli, sources
 from agentarium.sources import (
-    candidate,
+    address,
+    gaia,
     github_repo,
     is_product_link,
+    publishers,
     web_key,
     write_manifests,
 )
 from agentarium.sources.awesome_lists import extract_links
-from agentarium.sources.aws_marketplace import listing_text
+from agentarium.sources.aws_marketplace import is_public, listing_text
 from agentarium.sources.github import SEARCH_CAP, star_ranges
-from agentarium.sources.packages import without_repeats
-from agentarium.sources.swe_bench import address, resolved_count
+from agentarium.sources.packages import add_once
+from agentarium.sources.publishers import copyright_lines
+from agentarium.sources.swe_bench import resolved_count
 
 
-def test_a_package_in_several_channels_is_one_row() -> None:
-    row = {"agent_id": "ag_a", "ecosystem": "nixpkgs", "package": "pentestgpt", "downloads_last_month": "",
-           "source_url": "https://packages.ecosyste.ms/x"}
-    assert without_repeats([row, dict(row), row | {"package": "other"}], "r") == [row, row | {"package": "other"}]
+def test_a_package_in_several_channels_is_one_entry() -> None:
+    packages: dict[tuple[str, str], int | None] = {}
+    for name, downloads in (("pentestgpt", None), ("pentestgpt", None), ("other", 5)):
+        add_once(packages, ("nixpkgs", name), downloads)
+    assert packages == {("nixpkgs", "pentestgpt"): None, ("nixpkgs", "other"): 5}
     with pytest.raises(ValueError, match="different downloads"):
-        without_repeats([row, row | {"downloads_last_month": "5"}], "r")
+        add_once(packages, ("nixpkgs", "pentestgpt"), 5)
 
 
 def test_resolved_is_a_list_of_instances_or_a_count() -> None:
@@ -47,24 +51,56 @@ def test_submission_sites_compare_as_addresses() -> None:
     assert address("https://refact.ai/blog") != address("https://refact.ai")
 
 
-def test_aws_listing_becomes_a_candidate() -> None:
+def test_aws_listing_text_is_the_sellers_own_words() -> None:
     listing = {
-        "listingId": "prodview-qizrc6sk6fb7a",
-        "listingName": "AI Agent Starter Pack",
-        "publisher": {"displayName": "Tech 42", "sellerProfileId": "seller-1"},
         "shortDescription": " Deploy agents. ",
         "longDescription": "It files tickets.",
         "highlights": ["Pre-built agent templates", " "],
         "useCases": [{"useCase": {"displayName": "Support", "description": "Answers customers.", "value": "x"}}],
-        "pricingModels": [{"pricingModelType": "USAGE"}, {"pricingModelType": "CONTRACT"}],
     }
-    url = "https://aws.amazon.com/marketplace/pp/prodview-qizrc6sk6fb7a"
-    text = listing_text(listing)
-    assert text == "Deploy agents.\n\nIt files tickets.\n\nPre-built agent templates\n\nSupport: Answers customers."
-    found = candidate("aws", {"retrieved_at": "2026-11-12T06:20:00+00:00", "source_url": url,
-                              "record": listing, "text": text})
-    assert (found.key, found.organization, found.description) == ("aws:prodview-qizrc6sk6fb7a", "Tech 42", "Deploy agents.")
-    assert (found.url, found.pricing_model, found.stars, found.license) == (url, "contract;usage", "", "")
+    assert listing_text(listing) == (
+        "Deploy agents.\n\nIt files tickets.\n\nPre-built agent templates\n\nSupport: Answers customers."
+    )
+
+
+def test_an_aws_page_is_public_only_when_it_shows_the_listing(monkeypatch: pytest.MonkeyPatch) -> None:
+    pages = {
+        "shown": (b'<title data-rh="true">Tech 42 &amp; Co Agent | AWS Marketplace</title>', "https://aws.amazon.com/marketplace/pp/shown"),
+        "missing": (b"<title>AWS Marketplace</title>", "https://aws.amazon.com/marketplace/pp/missing"),
+        "login": (b"<title>Tech 42 &amp; Co Agent</title>", "https://signin.aws.amazon.com/signin"),
+    }
+    monkeypatch.setattr("agentarium.sources.aws_marketplace.request",
+                        lambda url: (*pages[url.rsplit("/", 1)[1]][:1], Message(), pages[url.rsplit("/", 1)[1]][1]))
+    assert is_public("shown", "Tech 42 & Co Agent")
+    assert not is_public("missing", "Tech 42 & Co Agent")
+    assert not is_public("login", "Tech 42 & Co Agent")
+
+
+def test_a_license_gives_its_copyright_lines_and_not_its_template() -> None:
+    mit = "MIT License\n\nCopyright (c) 2024 Example Inc.\nCopyright (c) 2024 Example Inc.\n\nPermission is hereby granted"
+    apache = ("      copyright notice that is included in or attached to the work\n"
+              "   Copyright [yyyy] [name of copyright owner]\n")
+    assert copyright_lines(mit) == ["Copyright (c) 2024 Example Inc."]
+    assert copyright_lines(apache) == []
+    assert copyright_lines("© 2023 Sam Lee\n(c) 2021-2025 Lab X") == ["© 2023 Sam Lee", "(c) 2021-2025 Lab X"]
+
+
+def test_a_seller_page_counts_only_when_aws_shows_the_seller(monkeypatch: pytest.MonkeyPatch, tmp_path: Path) -> None:
+    pages = {
+        "seller-1": b'<title>Tech 42 Seller Profile | AWS Marketplace</title><meta name="description" content="Tech 42 builds agents.">',
+        "seller-x": b"<title>AWS Marketplace</title>",
+    }
+    html = Message()
+    html["Content-Type"] = "text/html; charset=utf-8"
+    monkeypatch.setattr("agentarium.sources.publishers._check_robots", lambda url: None)
+    monkeypatch.setattr("agentarium.sources.publishers.request",
+                        lambda url, max_bytes: (pages[url.rsplit("=", 1)[1]], html, url))
+    monkeypatch.setattr("agentarium.sources.RAW_DIR", tmp_path)
+    saved = json.loads(publishers.seller_profile("seller-1").read_text(encoding="utf-8"))
+    assert saved["sections"] == [{"basis": "seller_profile_text", "url": publishers.SELLER_URL.format("seller-1"),
+                                  "text": "Tech 42 builds agents."}]
+    with pytest.raises(sources.SkipRecord):
+        publishers.seller_profile("seller-x")
 
 
 def test_github_repo_urls() -> None:
@@ -155,3 +191,48 @@ def test_api_requests_retry_a_dropped_connection(monkeypatch: pytest.MonkeyPatch
     with pytest.raises(ConnectionResetError):
         sources.request("https://example.com/page")
     assert len(calls) == 1, "a product page is not retried"
+
+
+def test_each_saved_record_is_logged_once_with_its_search(tmp_path: Path) -> None:
+    log = tmp_path / "staging" / "discoveries.csv"
+    for argv, saved in (
+        (["collect", "github", "--query", "topic:ai-agents", "--min-stars", "500"], ["github:1", "github:2", "github:1"]),
+        (["collect", "dependents", "--ecosystem", "pypi", "--package", "crewai", "--min-stars", "1000"], ["github:2"]),
+        (["collect", "hackernews", "--query", "agent", "--since", "2026-11-01", "--min-points", "100"], ["web:example.com"]),
+        (["collect", "awesome-list", "--repo", "e2b-dev/awesome-ai-agents"], []),
+    ):
+        cli.write_discoveries(cli._parser().parse_args(argv), saved, log)
+    rows = [line.split(",")[1:] for line in log.read_text(encoding="utf-8").splitlines()]
+    assert rows == [
+        ["channel", "query", "listing_key"],
+        ["github", "topic:ai-agents stars>=500", "github:1"],
+        ["github", "topic:ai-agents stars>=500", "github:2"],
+        ["dependents", "pypi:crewai stars>=1000", "github:2"],
+        ["hackernews", "agent points>=100", "web:example.com"],
+    ]
+
+
+def test_a_gaia_row_is_a_result_only_by_address(monkeypatch: pytest.MonkeyPatch) -> None:
+    def row(model: str, url: str, date: str = "2026-01-02") -> dict[str, object]:
+        return {"model": model, "url": url, "date": date,
+                "score": 0.5, "score_level1": 0.75, "score_level2": 0.5, "score_level3": 0.0}
+
+    board = {"validation": [], "test": [
+        row("Helper v2", "https://GitHub.com/acme/helper/"),
+        row("Helper", ""),
+        row("Other", "https://example.org"),
+        row("Twice", "https://github.com/acme/helper"), row("Twice", "https://github.com/acme/helper"),
+    ]}
+    monkeypatch.setattr(gaia, "leaderboard", board.__getitem__)
+    monkeypatch.setattr(gaia, "save_raw", lambda *args: None)
+    rows, review, counts = gaia.results(
+        [("ag_1", "https://github.com/acme/helper")], [("ag_1", "helper", "https://github.com/acme/helper")])
+    assert rows == [
+        {"agent_id": "ag_1", "benchmark": "gaia-test", "submission": "Helper v2", "metric": metric, "value": value,
+         "date": "2026-01-02", "source_url": gaia.SOURCE_URL}
+        for metric, value in (("score", "0.5"), ("score_level1", "0.75"), ("score_level2", "0.5"), ("score_level3", "0.0"))
+    ]
+    assert review == [{"agent_id_a": "ag_1", "name_a": "helper", "url_a": "https://github.com/acme/helper",
+                       "agent_id_b": "", "name_b": "Helper", "url_b": "", "reason": "gaia_name"}]
+    assert counts == {"matched": 1, "matched by name only, for review": 1, "unmatched": 1,
+                      "left out: no name, or several rows with one name and date": 2}

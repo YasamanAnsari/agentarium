@@ -1,17 +1,23 @@
 'use strict';
 
 // Every record comes from the catalog's CSV files, which the build copies into data/.
-const TASK_STYLES = {
-  analyze_data: {color:'#bb8c27',species:'Nautilus',shape:'nautilus',short:'Data'},
-  browse_web: {color:'#3fa6c9',species:'Pufferfish',shape:'puffer',short:'Web'},
-  handle_customer_support: {color:'#c05a88',species:'Dolphin',shape:'dolphin',short:'Support'},
-  operate_computer: {color:'#579362',species:'Crab',shape:'crab',short:'Computer'},
-  research_topic: {color:'#208f9e',species:'Manta ray',shape:'manta',short:'Research'},
-  review_code: {color:'#d07a3c',species:'Jellyfish',shape:'jelly',short:'Review'},
-  write_code: {color:'#8064d2',species:'Octopus',shape:'octopus',short:'Code'},
-  write_document: {color:'#3e7ec8',species:'Clownfish',shape:'clownfish',short:'Docs'}
+// One colour per category of the APQC Process Classification Framework, by hierarchy ID. Shapes repeat.
+const CATEGORY_STYLES = {
+  '1.0': {color:'#208f9e',species:'Manta ray',shape:'manta',short:'Strategy'},
+  '2.0': {color:'#3e7ec8',species:'Clownfish',shape:'clownfish',short:'Products'},
+  '3.0': {color:'#d07a3c',species:'Pufferfish',shape:'puffer',short:'Marketing and sales'},
+  '4.0': {color:'#579362',species:'Crab',shape:'crab',short:'Supply chain'},
+  '5.0': {color:'#9a6b4f',species:'Dolphin',shape:'dolphin',short:'Service delivery'},
+  '6.0': {color:'#c05a88',species:'Jellyfish',shape:'jelly',short:'Customer service'},
+  '7.0': {color:'#a3a13c',species:'Nautilus',shape:'nautilus',short:'Human capital'},
+  '8.0': {color:'#8064d2',species:'Octopus',shape:'octopus',short:'IT'},
+  '9.0': {color:'#bb8c27',species:'Nautilus',shape:'nautilus',short:'Finance'},
+  '10.0': {color:'#6f7fa8',species:'Crab',shape:'crab',short:'Assets'},
+  '11.0': {color:'#c44f4f',species:'Pufferfish',shape:'puffer',short:'Risk and compliance'},
+  '12.0': {color:'#4bb0a0',species:'Manta ray',shape:'manta',short:'External relations'},
+  '13.0': {color:'#b06fc4',species:'Clownfish',shape:'clownfish',short:'Business capabilities'}
 };
-const NO_TASK = {color:'#7f8ea3',species:'Minnow',shape:'minnow',short:'None'};
+const NO_CATEGORY = {color:'#7f8ea3',species:'Minnow',shape:'minnow',short:'No process'};
 const NONE = 'none';
 const SHAPES = {
   octopus:'M46 58C42 38 51 17 78 16C104 15 115 36 112 58C106 74 50 74 46 58ZM54 67C52 80 32 82 31 94M65 69C63 84 50 87 49 100M77 70V101M89 69C95 85 106 86 107 99M101 66C108 79 126 80 130 94M58 46H98V61H58Z',
@@ -24,28 +30,36 @@ const SHAPES = {
   jelly:'M40 58C40 22 120 22 120 58C110 64 50 64 40 58ZM52 62C48 76 58 86 52 102M68 63C70 80 62 90 68 106M84 63C82 80 90 90 84 106M100 62C104 76 94 86 100 102M62 42H98V56H62Z',
   minnow:'M30 55C50 32 104 32 124 55C104 78 50 78 30 55ZM124 55L146 40V70ZM70 34L80 22L92 34M60 46H92V62H60Z'
 };
-const AGENT_COLUMNS = ['agent_id','name','url','description','organization','source_url','first_seen','created_on','stars','main_task','license','pricing_model'];
+const AGENT_COLUMNS = ['agent_id','name','url','description','publisher','source_url','first_seen','created_on','stars','primary','license','pricing_model'];
 const PUBLISHERS = [['Organization','#4779be'],['Personal account','#8b67cc'],['Product website','#239ba4'],['Marketplace listing','#c9874a']];
-const MARKETPLACE = 'https://aws.amazon.com/marketplace/';
 const HABITAT_SIZE = 36;
-let TASKS = [];
+let CATEGORIES = [];
+let COVERAGE = [];
 let DATA = [];
-let CLAIMS = 0;
+let STATEMENTS = 0;
+let LABELS = 0;
 let ACTIVITY_TITLES = new Map();
+let ONET_TASKS = new Map();
+let INDUSTRIES = new Map();
 let OCCUPATIONS = [];
+// O*NET's Job Zone titles: how much preparation the work of an occupation needs.
+const JOB_ZONES = {1:'little or no preparation',2:'some preparation',3:'medium preparation',4:'considerable preparation',5:'extensive preparation'};
+const PUBLISHER_BASES = {
+  github_organization_account:'a GitHub organization account',github_user_account:'a GitHub user account',
+  web_page_only:'a product website only',no_evidence:'no passage on its own pages',
+  seller_profile_text:'its AWS Marketplace seller profile',github_profile_text:'its GitHub profile',license_copyright:'the copyright line of its LICENSE'
+};
 const $ = s=>document.querySelector(s);
 const $$ = s=>Array.from(document.querySelectorAll(s));
 const esc = value=>String(value).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 const pad = n=>String(n).padStart(2,'0');
 const agentCount = n=>`${n} agent${n===1?'':'s'}`;
 
-function styleFor(taskId){
-  if(!taskId||taskId===NONE)return NO_TASK;
-  return TASK_STYLES[taskId]||{...NO_TASK,species:'Fish',short:taskName(taskId)};
-}
-const taskName = taskId=>taskId===NONE?'No documented task':(TASKS.find(t=>t.task_id===taskId)?.name||taskId);
-function fishSVG(taskId){
-  const s=styleFor(taskId);
+const styleFor = id=>CATEGORY_STYLES[id]||NO_CATEGORY;
+const categoryName = id=>id===NONE?'No process label':(CATEGORIES.find(c=>c.hierarchy_id===id)?.name||id);
+const shortName = id=>styleFor(id).short;
+function fishSVG(id){
+  const s=styleFor(id);
   return `<svg viewBox="0 0 160 110" fill="none" style="color:${s.color}" aria-hidden="true"><path d="${SHAPES[s.shape]}" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M65 53h6m7 0h6" stroke="currentColor" stroke-width="2.5"/><circle cx="131" cy="91" r="2" fill="currentColor" opacity=".45"/></svg>`;
 }
 
@@ -65,49 +79,67 @@ function parseCsv(text,path){
   const [header,...body]=rows;
   return body.map(r=>Object.fromEntries(header.map((h,i)=>[h,r[i]??''])));
 }
-async function fetchTable(path){
+const fetchTable = async path=>parseCsv(await (await fetchOk(path)).text(),path);
+const groupBy=(rows,key)=>{const map=new Map();for(const row of rows){if(!map.has(row[key]))map.set(row[key],[]);map.get(row[key]).push(row);}return map;};
+async function fetchOk(path){
   const response=await fetch(path,{cache:'no-cache'});
   if(!response.ok)throw new Error(`${path}: HTTP ${response.status}`);
-  return parseCsv(await response.text(),path);
+  return response;
 }
-function publisherOf(agent){
-  const source=new URL(agent.source_url);
-  if(agent.source_url.startsWith(MARKETPLACE))return {kind:'Marketplace listing',name:agent.organization};
-  if(source.hostname!=='github.com')return {kind:'Product website',name:agent.organization||source.hostname.replace(/^www\./,'')};
-  return {kind:agent.organization?'Organization':'Personal account',name:agent.organization||source.pathname.split('/')[1]};
-}
-const groupBy=(rows,key)=>{const map=new Map();for(const row of rows){if(!map.has(row[key]))map.set(row[key],[]);map.get(row[key]).push(row);}return map;};
 async function loadCatalog(){
-  const tables=['agents','tasks','agent_tasks','agent_attributes','agent_activities','agent_packages','agent_results','occupation_coverage'];
-  const [[agents,tasks,links,attributes,activities,packages,results,occupations],dwaText]=await Promise.all([
-    Promise.all(tables.map(t=>fetchTable(`data/${t}.csv`))),
-    fetch('data/onet_dwa_reference.txt',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(`O*NET activities: HTTP ${r.status}`);return r.text();})
+  const names=['agents','listings','github_repos','aws_listings','publishers','processes','attributes','agent_tasks','agent_processes','agent_attributes','agent_activities','agent_occupations','agent_packages','agent_metrics','agent_results','occupation_coverage','agent_occupation_labels','process_coverage','task_usage'];
+  const [tables,dwaText,release]=await Promise.all([
+    Promise.all(names.map(t=>fetchTable(`data/${t}.csv`))),
+    fetchOk('data/onet_dwa_reference.txt').then(r=>r.text()),
+    fetchOk('data/release.json').then(r=>r.json())
   ]);
-  TASKS=tasks;
-  CLAIMS=links.length;
-  OCCUPATIONS=occupations;
+  const t=Object.fromEntries(names.map((name,i)=>[name,tables[i]]));
+  CATEGORIES=t.processes.filter(p=>p.level==='1');
+  COVERAGE=t.process_coverage;
+  STATEMENTS=t.agent_tasks.length;
+  LABELS=t.agent_processes.length;
+  OCCUPATIONS=t.occupation_coverage;
+  $('#release-date').textContent=`RELEASE ${release.date}`;
   // O*NET's tab-separated file: Element ID, IWA ID, DWA ID, DWA Title.
   ACTIVITY_TITLES=new Map(dwaText.split(/\r?\n/).slice(1).filter(Boolean).map(line=>line.split('\t')).map(f=>[f[2],f[3]]));
-  const order=new Map(tasks.map((t,i)=>[t.task_id,i]));
-  const byAgent=groupBy(links,'agent_id'),attributesOf=groupBy(attributes,'agent_id'),activitiesOf=groupBy(activities,'agent_id');
-  const packagesOf=groupBy(packages,'agent_id'),resultsOf=groupBy(results,'agent_id');
-  DATA=agents.map(agent=>{
-    const claims=(byAgent.get(agent.agent_id)||[]).sort((a,b)=>order.get(a.task_id)-order.get(b.task_id));
-    const publisher=publisherOf(agent);
-    return {...agent,id:agent.agent_id,claims,taskIds:claims.map(c=>c.task_id),kind:publisher.kind,publisher:publisher.name,
-      attributes:attributesOf.get(agent.agent_id)||[],activities:activitiesOf.get(agent.agent_id)||[],
-      packages:(packagesOf.get(agent.agent_id)||[]).sort((a,b)=>(Number(b.downloads_last_month)||0)-(Number(a.downloads_last_month)||0)),
-      results:(resultsOf.get(agent.agent_id)||[]).sort((a,b)=>b.date.localeCompare(a.date))};
+  const processOf=new Map(t.processes.map(p=>[p.pcf_id,p])),publisherOf=new Map(t.publishers.map(p=>[p.publisher_id,p]));
+  const repoOf=new Map(t.github_repos.map(r=>[r.listing_key,r])),awsOf=new Map(t.aws_listings.map(r=>[r.listing_key,r]));
+  const of=name=>groupBy(t[name],'agent_id');
+  const listingsOf=of('listings'),statementsOf=of('agent_tasks'),labelsOf=of('agent_processes'),attributesOf=of('agent_attributes');
+  const activitiesOf=of('agent_activities'),packagesOf=of('agent_packages'),metricsOf=of('agent_metrics'),resultsOf=of('agent_results');
+  const occupationsOf=of('agent_occupations'),occupationLabelOf=new Map(t.agent_occupation_labels.map(l=>[l.agent_id,l]));
+  ONET_TASKS=new Map(t.task_usage.map(task=>[task.onet_task_id,task.statement]));
+  // Each industry's definition starts "NAICS 2022 sector <code>, <title>:".
+  INDUSTRIES=new Map(t.attributes.filter(a=>a.attribute==='industry').map(a=>[a.value,a.definition.match(/^NAICS 2022 sector [\d-]+, ([^:]+):/)?.[1]||words(a.value)]));
+  DATA=t.agents.map(agent=>{
+    const mine=map=>map.get(agent.agent_id)||[];
+    const listings=mine(listingsOf),identity=listings.find(l=>l.match_rule==='identity');
+    const repo=listings.map(l=>repoOf.get(l.listing_key)).find(Boolean),aws=listings.map(l=>awsOf.get(l.listing_key)).find(Boolean);
+    const publisher=publisherOf.get(agent.publisher_id);
+    const kind=identity.channel==='aws'?'Marketplace listing':identity.channel==='web'?'Product website':publisher.type==='organization'?'Organization':'Personal account';
+    // The newest month a source reported the metric for.
+    const latest=metric=>mine(metricsOf).filter(m=>m.metric===metric).sort((a,b)=>b.month.localeCompare(a.month))[0];
+    const labels=mine(labelsOf).map(l=>({...l,process:processOf.get(l.pcf_id)}));
+    const categories=labels.filter(l=>l.level==='1').sort((a,b)=>(a.role==='primary'?0:1)-(b.role==='primary'?0:1)||Number(b.confidence)-Number(a.confidence));
+    return {...agent,id:agent.agent_id,source_url:identity.url,listings,kind,publisher:publisher.name,publisherRow:publisher,
+      occupations:mine(occupationsOf),occupationLabel:occupationLabelOf.get(agent.agent_id),
+      created_on:repo?.created_on||'',license:repo?.license||'',pricing_model:aws?.pricing_models||'',
+      stars:latest('stars')?.value||'',downloads:latest('downloads_last_month'),
+      statements:mine(statementsOf).sort((a,b)=>Number(a.task_no)-Number(b.task_no)),
+      categories,groups:labels.filter(l=>l.level==='2'),categoryIds:categories.map(l=>l.process.hierarchy_id),
+      primary:categories.find(l=>l.role==='primary')?.process.hierarchy_id||'',
+      attributes:mine(attributesOf),activities:mine(activitiesOf),packages:mine(packagesOf),
+      results:mine(resultsOf).sort((a,b)=>b.date.localeCompare(a.date))};
   });
 }
 const isMarketplace = d=>d.kind==='Marketplace listing';
-// Tasks that at least one agent claims, in vocabulary order, then agents with no task.
-function presentTasks(){
-  const ids=TASKS.map(t=>t.task_id).filter(id=>DATA.some(d=>d.taskIds.includes(id)));
-  return DATA.some(d=>!d.taskIds.length)?[...ids,NONE]:ids;
+// Categories that at least one agent is labeled with, in PCF order, then agents with no process label.
+function presentCategories(){
+  const ids=CATEGORIES.map(c=>c.hierarchy_id).filter(id=>DATA.some(d=>d.categoryIds.includes(id)));
+  return DATA.some(d=>!d.categoryIds.length)?[...ids,NONE]:ids;
 }
-const agentsWith = taskId=>taskId==='All'?DATA:taskId===NONE?DATA.filter(d=>!d.taskIds.length):DATA.filter(d=>d.taskIds.includes(taskId));
-const mainTask = d=>d.main_task||NONE;
+const agentsWith = id=>id==='All'?DATA:id===NONE?DATA.filter(d=>!d.categoryIds.length):DATA.filter(d=>d.categoryIds.includes(id));
+const primaryOf = d=>d.primary||NONE;
 const starsOf = d=>Number(d.stars)||0;
 const starLabel = n=>n>=1e6?(n/1e6).toFixed(1).replace(/\.0$/,'')+'M':n>=1000?(n/1000).toFixed(n>=10000?0:1).replace(/\.0$/,'')+'k':String(n);
 // Position of an agent's stars between the catalog's least and most starred agents, on a log scale.
@@ -137,8 +169,8 @@ function navigateToSection(index){
   window.scrollTo({top:section.offsetTop,behavior:reducedQuery.matches?'auto':'smooth'});
 }
 
-// Colour a creature by the task being filtered on, so every fish in a filtered view matches the chip.
-const shownTask = d=>activeSpecies!=='All'&&d.taskIds.includes(activeSpecies)?activeSpecies:mainTask(d);
+// Colour a creature by the category being filtered on, so every fish in a filtered view matches the chip.
+const shownCategory = d=>activeSpecies!=='All'&&d.categoryIds.includes(activeSpecies)?activeSpecies:primaryOf(d);
 function setSpecies(fn){
   activeSpecies=fn;
   $$('.species-chip').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.function===fn)));
@@ -158,17 +190,17 @@ function renderCreatures(){
     const grow=starShare(d)**1.4;
     // Marketplace listings have no stars, so they swim at one fixed size with a dashed outline.
     const size=isMarketplace(d)?(narrow?64:96):narrow?36+124*grow:48+232*grow;
-    const task=shownTask(d),style=styleFor(task);
+    const category=shownCategory(d),style=styleFor(category);
     const stars=starsOf(d)?` · ★ ${starLabel(starsOf(d))}`:isMarketplace(d)?' · marketplace listing':'';
-    return `<div class="creature-lane ${reverse?'reverse':''}" data-function="${esc(task)}" style="--y:${2+(i*23)%72}%;--duration:${duration}s;--delay:${-progress*duration}s;--static-x:${x}%;--size:${size.toFixed(1)}px;--bob-duration:${3.1+i%5*.5}s;--bob-delay:${-i*.7}s;--creature-color:${style.color}"><button class="creature${isMarketplace(d)?' marketplace':''}" data-agent="${esc(d.id)}" aria-label="Inspect ${esc(d.name)}, ${esc(taskName(task))}, ${esc(style.species)}${starsOf(d)?`, ${starsOf(d)} GitHub stars`:isMarketplace(d)?', AWS Marketplace listing':''}">${fishSVG(task)}<span class="creature-label">${esc(d.name)}${stars}</span></button></div>`;
-  }).join(''):`<p class="habitat-empty mono">${DATA.length?'NO AGENTS CLAIM THIS TASK':'THE DAILY COLLECTION HAS NOT PUBLISHED ANY AGENTS YET'}</p>`;
+    return `<div class="creature-lane ${reverse?'reverse':''}" data-function="${esc(category)}" style="--y:${2+(i*23)%72}%;--duration:${duration}s;--delay:${-progress*duration}s;--static-x:${x}%;--size:${size.toFixed(1)}px;--bob-duration:${3.1+i%5*.5}s;--bob-delay:${-i*.7}s;--creature-color:${style.color}"><button class="creature${isMarketplace(d)?' marketplace':''}" data-agent="${esc(d.id)}" aria-label="Inspect ${esc(d.name)}, ${esc(categoryName(category))}${starsOf(d)?`, ${starsOf(d)} GitHub stars`:isMarketplace(d)?', AWS Marketplace listing':''}">${fishSVG(category)}<span class="creature-label">${esc(d.name)}${stars}</span></button></div>`;
+  }).join(''):`<p class="habitat-empty mono">${DATA.length?'NO AGENT HAS THIS CATEGORY':'THE DAILY COLLECTION HAS NOT PUBLISHED ANY AGENTS YET'}</p>`;
   $$('.creature').forEach(b=>b.addEventListener('click',()=>showSpecimen(b.dataset.agent)));
   $('#habitat-count').textContent=shown.length;
-  $('#habitat-pool').textContent=`OF ${pool.length} ${activeSpecies==='All'?'IN THE CATALOG':'WITH THIS TASK'}`;
+  $('#habitat-pool').textContent=`OF ${pool.length} ${activeSpecies==='All'?'IN THE CATALOG':'WITH THIS CATEGORY'}`;
   $('#habitat-shuffle').hidden=pool.length<=HABITAT_SIZE;
 }
 function renderHabitat(){
-  $('#species-filters').innerHTML=['All',...presentTasks()].map(fn=>`<button class="species-chip" data-function="${esc(fn)}" aria-pressed="${fn==='All'}" style="--species-color:${fn==='All'?'#c3d9df':styleFor(fn).color}"><span class="color-dot"></span>${esc(fn==='All'?'All':taskName(fn))}</button>`).join('');
+  $('#species-filters').innerHTML=['All',...presentCategories()].map(fn=>`<button class="species-chip" data-function="${esc(fn)}" title="${esc(fn==='All'?'Every agent':categoryName(fn))}" aria-pressed="${fn==='All'}" style="--species-color:${fn==='All'?'#c3d9df':styleFor(fn).color}"><span class="color-dot"></span>${esc(fn==='All'?'All':shortName(fn))}</button>`).join('');
   $$('.species-chip').forEach(b=>b.addEventListener('click',()=>setSpecies(b.dataset.function)));
   renderCreatures();
 }
@@ -194,41 +226,57 @@ function creationYears(){
   return buckets;
 }
 function renderFigures(){
-  const tasks=presentTasks();
-  const order=tasks.slice().sort((a,b)=>agentsWith(b).length-agentsWith(a).length);
+  const tasks=presentCategories();
+  // Largest first; agents with no process label are not a category, so they come last.
+  const order=tasks.slice().sort((a,b)=>(a===NONE)-(b===NONE)||agentsWith(b).length-agentsWith(a).length);
   const max=Math.max(1,...order.map(t=>agentsWith(t).length));
-  $('#findings-tag').textContent=`${DATA.length} AGENTS · ${CLAIMS} QUOTED CLAIMS`;
-  $('#function-chart').innerHTML=order.map(t=>{const n=agentsWith(t).length;return `<button class="bar-row" data-function="${esc(t)}" aria-label="Explore ${esc(taskName(t))}: ${agentCount(n)}"><span class="bar-label">${fishSVG(t)}<span>${esc(taskName(t))}</span></span><span class="bar-track"><span class="bar-fill" style="--bar-color:${styleFor(t).color};width:${n/max*100}%"></span></span><span class="bar-number">${n}</span></button>`;}).join('');
+  $('#findings-tag').textContent=`${DATA.length} AGENTS · ${LABELS} PROCESS LABELS`;
+  $('#function-chart').innerHTML=order.map(t=>{const n=agentsWith(t).length;return `<button class="bar-row" data-function="${esc(t)}" aria-label="Explore ${esc(categoryName(t))}: ${agentCount(n)}" title="${esc(categoryName(t))}: primary for ${agentsWith(t).filter(d=>primaryOf(d)===t).length}"><span class="bar-label">${fishSVG(t)}<span>${esc(shortName(t))}</span></span><span class="bar-track"><span class="bar-fill" style="--bar-color:${styleFor(t).color};width:${n/max*100}%"></span></span><span class="bar-number">${n}</span></button>`;}).join('');
   $('#function-axis').innerHTML=`<span>0</span><span>${agentCount(max)}</span>`;
   $$('.bar-row').forEach(b=>b.addEventListener('click',()=>{setSpecies(b.dataset.function);navigateToSection(1);}));
-  const top=order[0];
-  $('#function-highlight').innerHTML=top?fishSVG(top)+`<span><strong>${esc(taskName(top))} / ${esc(styleFor(top).species)}</strong>The most documented task: ${agentsWith(top).length} of ${agentCount(DATA.length)}.</span>`:'';
+  $('#function-chart').classList.toggle('dense',order.length>9);
+  const top=order.find(t=>t!==NONE);
+  $('#function-highlight').innerHTML=top?fishSVG(top)+`<span><strong>${esc(categoryName(top))}</strong>The most common category: ${agentsWith(top).length} of ${agentCount(DATA.length)}.</span>`:'';
   const years=creationYears();
   const perYear=year=>DATA.filter(d=>d.created_on&&year.has(d));
   const yearMax=Math.max(1,...years.map(y=>perYear(y).length));
   $('#time-chart').innerHTML=years.map(year=>{
     const agents=perYear(year);
     return `<div class="time-column" style="--total-height:${agents.length/yearMax*85}%" role="img" aria-label="${year.label}: ${agentCount(agents.length)} created">${tasks.map(t=>{
-      const n=agents.filter(d=>mainTask(d)===t).length;
-      return n?`<div class="time-segment" title="${year.label} · ${esc(taskName(t))}: ${n}" style="height:${n/yearMax*85}%;background:${styleFor(t).color}"></div>`:'';
+      const n=agents.filter(d=>primaryOf(d)===t).length;
+      return n?`<div class="time-segment" title="${year.label} · ${esc(categoryName(t))}: ${n}" style="height:${n/yearMax*85}%;background:${styleFor(t).color}"></div>`:'';
     }).join('')}<span class="cohort-total">${agents.length}</span></div>`;
   }).join('');
   $('#time-labels').innerHTML=years.map(y=>`<span>${esc(y.label)}</span>`).join('');
-  $('#time-legend').innerHTML=tasks.map(t=>`<span class="legend-item"><i class="legend-dot" style="background:${styleFor(t).color}"></i>${esc(taskName(t))}</span>`).join('');
+  $('#time-legend').innerHTML=legend(tasks);
   $('#owner-chart').innerHTML=tasks.map(t=>{
     const agents=agentsWith(t);
-    return `<div class="owner-row"><span class="owner-row-label">${esc(taskName(t))}</span><div class="owner-track" role="img" aria-label="${esc(taskName(t))} publishers: ${PUBLISHERS.map(([kind])=>kind+' '+Math.round(agents.filter(d=>d.kind===kind).length/agents.length*100)+'%').join(', ')}">${PUBLISHERS.map(([kind,color])=>{
+    return `<div class="owner-row"><span class="owner-row-label">${esc(shortName(t))}</span><div class="owner-track" role="img" aria-label="${esc(categoryName(t))} publishers: ${PUBLISHERS.map(([kind])=>kind+' '+Math.round(agents.filter(d=>d.kind===kind).length/agents.length*100)+'%').join(', ')}">${PUBLISHERS.map(([kind,color])=>{
       const n=agents.filter(d=>d.kind===kind).length;
       return n?`<span class="owner-segment" style="flex:${n};background:${color}" title="${esc(kind)}: ${n} of ${agents.length}"></span>`:'';
-    }).join('')}</div></div>`;
+    }).join('')}</div><span class="mix-count mono">${agents.length}</span></div>`;
   }).join('');
   $('#owner-legend').innerHTML=PUBLISHERS.map(([kind,color])=>`<span class="legend-item"><i class="legend-dot" style="background:${color}"></i>${esc(kind)}</span>`).join('');
+}
+
+const legend = ids=>ids.map(id=>`<span class="legend-item"><i class="legend-dot" style="background:${styleFor(id).color}"></i>${esc(shortName(id))}</span>`).join('');
+// The process groups most agents are labeled with, from data/process_coverage.csv.
+const GROUP_ROWS = 14;
+function renderProcessGroups(){
+  const groups=COVERAGE.filter(p=>p.level==='2').map(p=>({...p,agents:Number(p.agents_primary)+Number(p.agents_secondary)})).filter(p=>p.agents);
+  const top=groups.sort((a,b)=>b.agents-a.agents).slice(0,GROUP_ROWS),max=Math.max(1,...top.map(p=>p.agents));
+  $('#process-tag').textContent=`${groups.length} of ${COVERAGE.filter(p=>p.level==='2').length} process groups have an agent.`;
+  $('#process-chart').style.setProperty('--rows',Math.ceil(top.length/2));
+  $('#process-chart').innerHTML=top.map(p=>{
+    const color=styleFor(p.hierarchy_id.split('.')[0]+'.0').color;
+    return `<div class="occupation-row" title="${esc(p.hierarchy_id)} ${esc(p.name)}: primary for ${p.agents_primary}, secondary for ${p.agents_secondary}"><span class="occupation-label">${esc(p.hierarchy_id)} ${esc(p.name)}</span><span class="occupation-track"><span style="width:${p.agents/max*100}%;background:${color}"></span></span><span class="occupation-number mono">${p.agents}</span></div>`;
+  }).join('')||'<p class="habitat-empty mono">NO PROCESS LABELS YET</p>';
 }
 
 function getFiltered(){
   const q=$('#catalog-search').value.trim().toLowerCase();
   const fn=$('#catalog-function').value;
-  const text=d=>[d.name,d.description,d.publisher,d.kind,...d.taskIds,...d.taskIds.map(taskName)].join(' ').toLowerCase();
+  const text=d=>[d.name,d.description,d.publisher,d.kind,...d.categoryIds,...d.categoryIds.map(categoryName)].join(' ').toLowerCase();
   const byName=(a,b)=>a.name.localeCompare(b.name);
   const compare={stars:(a,b)=>starsOf(a)-starsOf(b),created:(a,b)=>a.created_on.localeCompare(b.created_on),name:()=>0}[sortBy];
   return agentsWith(fn).filter(d=>!q||text(d).includes(q)).sort((a,b)=>sortDirection*(compare(a,b)||byName(a,b)));
@@ -238,8 +286,8 @@ function renderTable(){
   const totalPages=Math.max(1,Math.ceil(filtered.length/pageSize));
   page=Math.min(page,totalPages-1);
   const rows=filtered.slice(page*pageSize,(page+1)*pageSize);
-  $('#catalog-body').innerHTML=rows.map(d=>{const color=styleFor(mainTask(d)).color;return `<tr style="--row-color:${color}"><td><button class="agent-link" data-agent="${esc(d.id)}">${fishSVG(mainTask(d))}${esc(d.name)}</button></td><td><span class="function-badge" style="--badge-color:${color}">${{'Product website':'Website','Marketplace listing':'AWS'}[d.kind]||'GitHub'}</span></td><td>${d.taskIds.map(t=>`<span class="task-tag">${esc(t)}</span>`).join('')||'<span class="task-tag">none</span>'}</td><td>${esc(d.publisher)}</td><td>${starsOf(d)?esc(starLabel(starsOf(d))):'—'}</td><td>${esc(d.created_on||'—')}</td></tr>`;}).join('');
-  $('#empty-state').textContent=DATA.length?'No agents match this search. Try another name or task.':'The daily collection has not published any agents yet.';
+  $('#catalog-body').innerHTML=rows.map(d=>{const color=styleFor(primaryOf(d)).color;return `<tr style="--row-color:${color}"><td><button class="agent-link" data-agent="${esc(d.id)}">${fishSVG(primaryOf(d))}${esc(d.name)}</button></td><td><span class="function-badge" style="--badge-color:${color}">${{'Product website':'Website','Marketplace listing':'AWS'}[d.kind]||'GitHub'}</span></td><td>${d.categoryIds.map(id=>`<span class="task-tag" title="${esc(categoryName(id))}">${esc(id)} ${esc(shortName(id))}</span>`).join('')||'<span class="task-tag">none</span>'}</td><td>${esc(d.publisher)}</td><td>${starsOf(d)?esc(starLabel(starsOf(d))):'—'}</td><td>${esc(d.created_on||'—')}</td></tr>`;}).join('');
+  $('#empty-state').textContent=DATA.length?'No agents match this search. Try another name or category.':'The daily collection has not published any agents yet.';
   $('#empty-state').hidden=filtered.length>0;
   $('#catalog-count').textContent=filtered.length?`${page*pageSize+1}–${Math.min((page+1)*pageSize,filtered.length)} OF ${filtered.length} AGENTS`:'0 AGENTS';
   $('#page-number').textContent=`${page+1} / ${totalPages}`;
@@ -257,25 +305,51 @@ const words=value=>value.replaceAll('_',' ');
 function profileRows(d){
   const one=name=>d.attributes.find(a=>a.attribute===name)?.value;
   const tools=d.attributes.filter(a=>a.attribute==='tool_class').map(a=>words(a.value));
-  const top=d.packages.find(p=>p.downloads_last_month);
+  const industries=d.attributes.filter(a=>a.attribute==='industry').map(a=>INDUSTRIES.get(a.value));
+  const more=d.listings.filter(l=>l.match_rule!=='identity');
+  const zone=d.occupationLabel?.job_zone_primary,low=d.occupationLabel?.job_zone_min,high=d.occupationLabel?.job_zone_max;
+  const p=d.publisherRow;
   const rows=[
+    ['Publisher type',esc(`${words(p.type)}, from ${PUBLISHER_BASES[p.type_basis]}`)],
+    ['Industry',industries.length&&esc(industries.join(', '))],
+    ['Preparation level',zone&&esc(`Job Zone ${zone}, ${JOB_ZONES[zone]}, for its primary occupation${low!==high?`; ${low} to ${high} across its occupations`:''}`)],
     ['Autonomy',one('autonomy')&&esc(words(one('autonomy')))],
     ['Audience',one('audience')&&esc(words(one('audience')))],
     ['Tools',tools.length&&esc(tools.join(', '))],
     ['Pricing model',d.pricing_model&&esc(d.pricing_model.split(';').join(', '))],
     ['License',d.license&&esc(d.license)],
-    ['Downloads',top&&`${Number(top.downloads_last_month).toLocaleString('en-US')} last month · ${esc(top.ecosystem)} ${sourceLink(top.source_url,top.package)}${d.packages.length>1?` · ${d.packages.length-1} more package${d.packages.length>2?'s':''} name this repository`:''}`],
-    ['SWE-bench',d.results.length&&d.results.map(r=>sourceLink(r.source_url,`${r.benchmark.replace('swe-bench-','')}: ${r.resolved_instances} resolved · ${r.date}`)).join('<br>')]
+    ['Also listed at',more.length&&more.map(l=>sourceLink(l.url,shortUrl(l.url))).join('<br>')],
+    ['Downloads',d.downloads&&`${Number(d.downloads.value).toLocaleString('en-US')} in the month to ${esc(d.downloads.month)}, over the ${d.packages.length} package${d.packages.length===1?'':'s'} that name this repository`],
+    // The per-level GAIA scores stay in agent_results.csv.
+    ['Benchmarks',d.results.length&&d.results.filter(r=>!r.metric.startsWith('score_level')).map(r=>sourceLink(r.source_url,`${r.benchmark} · ${r.submission} · ${words(r.metric)} ${r.value} · ${r.date}`)).join('<br>')]
   ];
   return rows.filter(([,value])=>value).map(([label,value])=>`<div><dt>${label}</dt><dd>${value}</dd></div>`).join('');
 }
 function showSpecimen(id){
   const d=DATA.find(d=>d.id===id);if(!d)return;
-  const task=shownTask(d);
-  const claims=d.claims.length?`<ol class="evidence-list">${d.claims.map(c=>quoted(`<span class="task-tag">${esc(c.task_id)}</span> <strong>${esc(taskName(c.task_id))}</strong>${c.task_id===d.main_task?' <span class="task-tag main-tag">MAIN TASK</span>':''}`,c,styleFor(c.task_id).color)).join('')}</ol>`:'<p class="specimen-summary">The text the collection saved supported none of the tasks in the vocabulary.</p>';
+  const category=shownCategory(d);
+  const statement=no=>d.statements.find(t=>t.task_no===no);
+  // A label with the task statement it points at.
+  const supported=(head,label,color)=>{const t=statement(label.task_no);return quoted(head,{evidence_quote:t.statement,source_url:t.source_url},color);};
+  const processes=d.categories.length?`<ol class="evidence-list">${d.categories.map(c=>{
+    const id=c.process.hierarchy_id,color=styleFor(id).color;
+    const head=`<span class="task-tag">${esc(id)}</span> <strong>${esc(c.process.name)}</strong> <span class="task-tag${c.role==='primary'?' main-tag':''}">${esc(c.role.toUpperCase())}</span> <span class="task-tag">CONFIDENCE ${esc(c.confidence)}</span>`;
+    const groups=d.groups.filter(g=>g.process.parent_pcf_id===c.pcf_id).map(g=>supported(`<span class="task-tag">${esc(g.process.hierarchy_id)}</span> <strong>${esc(g.process.name)}</strong>`,g,color)).join('');
+    return supported(head,c,color)+(groups&&`<li class="process-groups"><ol class="evidence-list">${groups}</ol></li>`);
+  }).join('')}</ol>`:'<p class="specimen-summary">The text the collection saved supported no process label.</p>';
+  const statements=d.statements.length?`<div class="specimen-tasks"><h3>TASK STATEMENTS · ${d.statements.length}</h3><ol class="evidence-list">${d.statements.map(t=>quoted(`<span class="task-tag">${esc(t.task_no)}</span> <span class="task-tag">${t.origin==='source'?'LISTED BY THE SOURCE':'FOUND IN THE TEXT'}</span>`,{evidence_quote:t.statement,source_url:t.source_url},'#9caac1')).join('')}</ol></div>`:'';
   const profile=d.attributes.length?`<div class="specimen-tasks"><h3>HOW IT WORKS · ${d.attributes.length}</h3><ol class="evidence-list">${d.attributes.map(a=>quoted(`<span class="task-tag">${esc(a.attribute)}</span> <strong>${esc(words(a.value))}</strong>`,a,'#7f8ea3')).join('')}</ol></div>`:'';
   const activities=d.activities.length?`<div class="specimen-tasks"><h3>WORK ACTIVITIES · O*NET 29.2 · ${d.activities.length}</h3><ol class="evidence-list">${d.activities.map(a=>quoted(`<span class="task-tag">${esc(a.dwa_id)}</span> <strong>${esc(ACTIVITY_TITLES.get(a.dwa_id)||a.dwa_id)}</strong>`,a,'#3fa6c9')).join('')}</ol></div>`:'';
-  $('#specimen-details').innerHTML=`<div class="specimen-hero">${fishSVG(task)}<div><p class="eyebrow">${esc(d.id)} / ${esc(styleFor(task).species)}</p><h2 id="specimen-title">${esc(d.name)}</h2></div></div><p class="specimen-summary">${esc(d.description)}</p><dl class="specimen-data"><div><dt>Homepage</dt><dd>${sourceLink(d.url,shortUrl(d.url))}</dd></div><div><dt>Source</dt><dd>${sourceLink(d.source_url,shortUrl(d.source_url))}</dd></div><div><dt>Publisher</dt><dd>${esc(d.publisher)} · ${esc(d.kind)}</dd></div>${d.created_on?`<div><dt>Repository created</dt><dd>${esc(d.created_on)}</dd></div>`:''}${starsOf(d)?`<div><dt>GitHub stars</dt><dd>${starsOf(d).toLocaleString('en-US')}</dd></div>`:''}${profileRows(d)}</dl><div class="specimen-tasks"><h3>DOCUMENTED TASKS · ${d.claims.length}</h3>${claims}</div>${profile}${activities}<p class="specimen-disclaimer">Each quote is copied word for word from the source text the daily collection saved. It records what the project says it does, not a measured capability. Downloads and SWE-bench results are measured by their sources.</p>`;
+  // Each occupation, primary first, with every agent task paired with one of the occupation's O*NET tasks.
+  const byOccupation=groupBy(d.occupations.slice().sort((a,b)=>(a.role==='primary'?0:1)-(b.role==='primary'?0:1)),'onet_soc_code');
+  const occupations=byOccupation.size?`<div class="specimen-tasks"><h3>OCCUPATIONS · O*NET 29.2 · ${byOccupation.size}</h3><ol class="evidence-list">${[...byOccupation].map(([code,pairs])=>{
+    const o=OCCUPATIONS.find(row=>row.soc_code===code.slice(0,7));
+    const head=`<span class="task-tag">${esc(code)}</span> <strong>${esc(o?.title||code)}</strong> <span class="task-tag${pairs[0].role==='primary'?' main-tag':''}">${esc(pairs[0].role.toUpperCase())}</span>${o?.job_zone?` <span class="task-tag">JOB ZONE ${esc(o.job_zone)}</span>`:''}`;
+    const matched=pairs.map(pair=>{const t=statement(pair.task_no);return quoted(`<span class="task-tag">${esc(pair.task_no)}</span> Matches the O*NET task <strong>${esc(ONET_TASKS.get(pair.onet_task_id)||pair.onet_task_id)}</strong>`,{evidence_quote:t.statement,source_url:t.source_url},'#3e7ec8');}).join('');
+    return `<li style="--evidence-color:#3e7ec8">${head}</li><li class="process-groups"><ol class="evidence-list">${matched}</ol></li>`;
+  }).join('')}</ol></div>`:'';
+  const publisher=d.publisherRow.evidence_quote?`<div class="specimen-tasks"><h3>PUBLISHER TYPE</h3><ol class="evidence-list">${quoted(`<strong>${esc(d.publisher)}</strong> <span class="task-tag">${esc(d.publisherRow.type.toUpperCase())}</span>`,d.publisherRow,'#4779be')}</ol></div>`:'';
+  $('#specimen-details').innerHTML=`<div class="specimen-hero">${fishSVG(category)}<div><p class="eyebrow">${esc(d.id)} / ${esc(shortName(category))}</p><h2 id="specimen-title">${esc(d.name)}</h2></div></div><p class="specimen-summary">${esc(d.description)}</p><dl class="specimen-data"><div><dt>Homepage</dt><dd>${sourceLink(d.url,shortUrl(d.url))}</dd></div><div><dt>Source</dt><dd>${sourceLink(d.source_url,shortUrl(d.source_url))}</dd></div><div><dt>Publisher</dt><dd>${esc(d.publisher)} · ${esc(d.kind)}</dd></div>${d.created_on?`<div><dt>Repository created</dt><dd>${esc(d.created_on)}</dd></div>`:''}${starsOf(d)?`<div><dt>GitHub stars</dt><dd>${starsOf(d).toLocaleString('en-US')}</dd></div>`:''}${profileRows(d)}</dl><div class="specimen-tasks"><h3>PROCESSES · APQC PCF 8.0 · ${d.categories.length+d.groups.length}</h3>${processes}</div>${statements}${profile}${activities}${occupations}${publisher}<p class="specimen-disclaimer">Each quote is copied from the source text the collection saved. It records what the project says it does, not a measured capability. A process label says which business process the stated tasks are steps of. A Job Zone is the preparation the occupation's work needs, not a seniority of the agent. Downloads and benchmark results are measured by their sources.</p>`;
   $('#specimen-dialog').showModal();
 }
 
@@ -308,7 +382,7 @@ function updateScroll(){
   $('#level-number').textContent=`${String(closest+1).padStart(2,'0')} / ${pad(sections.length)}`;
   $('#next-label').textContent=closest===sections.length-1?'OVERVIEW ↑':'CONTINUE ↓';
   $('#next-depth').setAttribute('aria-label',closest===sections.length-1?'Return to overview':'Continue to '+sections[closest+1].dataset.label);
-  const ids=['surface','habitat','functions','functions','functions','functions','functions','catalog','method'];
+  const ids=['surface','habitat','functions','functions','functions','functions','functions','functions','catalog','method'];
   $$('.site-header nav a').forEach(a=>{if(a.hash==='#'+ids[closest])a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});
 }
 
@@ -397,10 +471,10 @@ function applyMotion(){
 
 function renderCatalog(){
   $('#overview-agents').textContent=pad(DATA.length);
-  $('#overview-tasks').textContent=pad(TASKS.length);
-  $('#overview-claims').textContent=pad(CLAIMS);
-  presentTasks().forEach(t=>{const option=document.createElement('option');option.value=t;option.textContent=taskName(t);$('#catalog-function').append(option);});
-  renderHabitat();renderFigures();renderObservationField();renderOccupations();renderGroups();renderProfiles();renderTable();
+  $('#overview-tasks').textContent=pad(STATEMENTS);
+  $('#overview-claims').textContent=pad(LABELS);
+  presentCategories().forEach(id=>{const option=document.createElement('option');option.value=id;option.textContent=id===NONE?categoryName(id):`${id} ${categoryName(id)}`;$('#catalog-function').append(option);});
+  renderHabitat();renderFigures();renderProcessGroups();renderObservationField();renderOccupations();renderGroups();renderProfiles();renderTable();
 }
 function showLoadError(error){
   $('#creatures').innerHTML='<p class="habitat-empty mono">THE CATALOG COULD NOT BE LOADED. PLEASE RELOAD THE PAGE.</p>';
@@ -421,7 +495,7 @@ for(const [key,first] of [['name',1],['stars',-1],['created',-1]])$(`#sort-${key
 $('#download-csv').addEventListener('click',downloadCSV);
 $('#wage-plot').addEventListener('click',e=>{const c=e.target.closest('circle[data-soc]');if(c)showOccupation(c);});
 $('#wage-plot').addEventListener('keydown',e=>{const c=e.target.closest('circle[data-soc]');if(c&&(e.key==='Enter'||e.key===' ')){e.preventDefault();showOccupation(c);}});
-$('#schema-button').addEventListener('click',()=>$('#schema-dialog').showModal());
+$$('[data-dialog]').forEach(b=>b.addEventListener('click',()=>$('#'+b.dataset.dialog).showModal()));
 $$('dialog').forEach(dialog=>{
   dialog.querySelector('.dialog-close').addEventListener('click',()=>dialog.close());
   dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();}});
@@ -440,7 +514,7 @@ window.addEventListener('popstate',()=>{const target=document.getElementById(loc
 window.addEventListener('scroll',updateScroll,{passive:true});
 window.addEventListener('resize',resize,{passive:true});
 
-// Scatter of every GitHub agent: repository creation date across, stars up on a log scale, colour = main task.
+// Scatter of every GitHub agent: repository creation date across, stars up on a log scale, colour = primary category.
 function renderObservationField(){
   const svg=document.querySelector('#field-plot');if(!svg)return;
   const left=58,right=522,top=22,bottom=300;
@@ -448,7 +522,7 @@ function renderObservationField(){
   const yearOf=d=>{const t=new Date(d.created_on+'T00:00:00Z');return t.getUTCFullYear()+(t-Date.UTC(t.getUTCFullYear(),0,1))/31557600000;};
   const axis='fill="#7f94ad" font-size="12" font-family="monospace"';
   $('#field-count').textContent=`${agentCount(plotted.length)}`;
-  let html='<title>Agents by repository creation date and GitHub stars</title><desc>One point per agent. Horizontal position is the year its repository was created; vertical position is its GitHub stars on a log scale; colour is its main task. Select a point to inspect the agent.</desc>';
+  let html='<title>Agents by repository creation date and GitHub stars</title><desc>One point per agent. Horizontal position is the year its repository was created; vertical position is its GitHub stars on a log scale; colour is its primary process category. Select a point to inspect the agent.</desc>';
   if(!plotted.length){
     svg.innerHTML=html+`<text x="290" y="165" text-anchor="middle" ${axis}>NO AGENTS PUBLISHED YET</text>`;
     return;
@@ -465,10 +539,10 @@ function renderObservationField(){
   if(band)html+=`<line x1="${left+band-5}" y1="${top}" x2="${left+band-5}" y2="${bottom}" stroke="#c9d9ec" opacity=".25" stroke-dasharray="2 3"/><text x="${left+(band-10)/2}" y="${bottom+18}" text-anchor="middle" ${axis}>≤${split-1}</text>`;
   for(let year=split;year<lastYear;year++)html+=`<text x="${x(year+.5)}" y="${bottom+18}" text-anchor="middle" ${axis}>${year}</text>`;
   html+=`<text x="${left}" y="${top-8}" ${axis} letter-spacing="1">↑ GITHUB STARS</text><text x="${right}" y="${bottom+38}" text-anchor="end" ${axis} letter-spacing="1">REPOSITORY CREATED →</text>`;
-  $('#field-legend').innerHTML=presentTasks().map(t=>`<span class="legend-item"><i class="legend-dot" style="background:${styleFor(t).color}"></i>${esc(taskName(t))}</span>`).join('');
+  $('#field-legend').innerHTML=legend(presentCategories());
   for(const d of plotted){
-    const cx=x(yearOf(d)).toFixed(1),cy=y(starsOf(d)).toFixed(1),style=styleFor(mainTask(d));
-    html+=`<a href="#" class="observation-point" data-agent="${esc(d.id)}" aria-label="Inspect ${esc(d.name)}, ${starsOf(d)} stars, created ${esc(d.created_on)}"><title>${esc(d.name)} · ★ ${starLabel(starsOf(d))} · ${esc(d.created_on)} · ${esc(taskName(mainTask(d)))}</title><circle cx="${cx}" cy="${cy}" r="5" fill="transparent"/><circle cx="${cx}" cy="${cy}" r="2.6" fill="${style.color}" opacity=".85"/></a>`;
+    const cx=x(yearOf(d)).toFixed(1),cy=y(starsOf(d)).toFixed(1),style=styleFor(primaryOf(d));
+    html+=`<a href="#" class="observation-point" data-agent="${esc(d.id)}" aria-label="Inspect ${esc(d.name)}, ${starsOf(d)} stars, created ${esc(d.created_on)}"><title>${esc(d.name)} · ★ ${starLabel(starsOf(d))} · ${esc(d.created_on)} · ${esc(categoryName(primaryOf(d)))}</title><circle cx="${cx}" cy="${cy}" r="5" fill="transparent"/><circle cx="${cx}" cy="${cy}" r="2.6" fill="${style.color}" opacity=".85"/></a>`;
   }
   svg.innerHTML=html;
   svg.querySelectorAll('a').forEach(a=>a.addEventListener('click',event=>{event.preventDefault();showSpecimen(a.dataset.agent);}));
@@ -516,7 +590,7 @@ function showOccupation(circle){
   $$('#wage-plot circle.selected').forEach(c=>c.classList.remove('selected'));
   circle.classList.add('selected');
   circle.parentNode.append(circle);
-  $('#wage-detail').innerHTML=`<strong>${esc(o.title)}</strong> (SOC ${esc(o.soc_code)}) · $${Number(o.annual_mean_wage).toLocaleString('en-US')} mean wage · ${Number(o.employment).toLocaleString('en-US')} employed · ${o.tasks_claimed} of ${o.tasks} tasks claimed (${percent(shareOf(o))}) by ${agentCount(Number(o.agents))}`;
+  $('#wage-detail').innerHTML=`<strong>${esc(o.title)}</strong> (SOC ${esc(o.soc_code)}) · $${Number(o.annual_mean_wage).toLocaleString('en-US')} mean wage · ${Number(o.employment).toLocaleString('en-US')} employed · ${o.tasks_claimed} of ${o.tasks} tasks claimed (${percent(shareOf(o))}) by ${agentCount(Number(o.agents))} · ${o.tasks_matched} matched directly to an agent task · Job Zone ${esc(o.job_zone)}`;
 }
 
 // Titles of the 2018 Standard Occupational Classification major groups, by the first two digits of a SOC code.
@@ -550,7 +624,7 @@ const AUTONOMY_LEVELS = [['operator','#c9d8ec'],['collaborator','#9dbbe0'],['con
 function renderMix(attribute,values,name){
   const valueOf=d=>d.attributes.find(a=>a.attribute===attribute)?.value;
   const sources=[['All agents',DATA],['GitHub and websites',DATA.filter(d=>!isMarketplace(d))],['AWS Marketplace',DATA.filter(isMarketplace)]];
-  const byTask=presentTasks().map(t=>[taskName(t),DATA.filter(d=>mainTask(d)===t)]);
+  const byTask=presentCategories().map(t=>[shortName(t),DATA.filter(d=>primaryOf(d)===t)]);
   const row=([label,agents],i,list)=>{
     const counts=values.map(([value])=>agents.filter(d=>valueOf(d)===value).length);
     const total=counts.reduce((sum,n)=>sum+n,0);
@@ -564,4 +638,14 @@ function renderMix(attribute,values,name){
 function renderProfiles(){
   renderMix('audience',AUDIENCES,'audience');
   renderMix('autonomy',AUTONOMY_LEVELS,'autonomy');
+  renderIndustries();
+}
+// Agents per NAICS sector, from agent_attributes.csv; an agent can name more than one.
+function renderIndustries(){
+  const counts=new Map();
+  for(const d of DATA)for(const a of d.attributes)if(a.attribute==='industry')counts.set(a.value,(counts.get(a.value)||0)+1);
+  const rows=[...counts].sort((a,b)=>b[1]-a[1]),max=Math.max(1,...rows.map(([,n])=>n));
+  $('#industry-tag').textContent=`${DATA.filter(d=>d.attributes.some(a=>a.attribute==='industry')).length} of ${agentCount(DATA.length)} name one.`;
+  $('#industry-chart').style.setProperty('--rows',Math.ceil(rows.length/2));
+  $('#industry-chart').innerHTML=rows.map(([value,n])=>`<div class="occupation-row" title="${esc(INDUSTRIES.get(value))}: ${agentCount(n)}"><span class="occupation-label">${esc(INDUSTRIES.get(value))}</span><span class="occupation-track"><span style="width:${n/max*100}%"></span></span><span class="occupation-number mono">${n}</span></div>`).join('')||'<p class="habitat-empty mono">NO AGENT NAMES AN INDUSTRY YET</p>';
 }

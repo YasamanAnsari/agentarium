@@ -254,3 +254,12 @@ dialog .eyebrow{color:#788aa1}
 .wage-plot circle.selected{stroke:#24374c;stroke-width:2;fill-opacity:.85}
 .wage-detail{min-height:2.6em;margin:0 0 6px;font-size:12px;line-height:1.6;color:#536276}
 .wage-detail strong{color:#24374c;font-weight:600}
+.strip-buttons{display:flex;gap:12px;flex-wrap:wrap}
+.function-story .outline-button{margin-top:22px}
+.function-chart.dense{gap:9px;padding:16px 0 10px}
+.function-chart.dense .bar-row{grid-template-columns:178px 1fr 34px}
+.function-chart.dense .bar-label svg{width:22px;height:18px}
+.function-chart.dense .bar-label span{white-space:nowrap}
+.function-chart.dense .bar-track{height:10px}
+.evidence-list li.process-groups{border:0;padding-left:22px}
+.evidence-list li.process-groups .evidence-list{margin-top:0}
